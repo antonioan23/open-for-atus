@@ -1,8 +1,8 @@
 declare global {
-  const OPENCODE_VERSION: string
-  const OPENCODE_CHANNEL: string
+  const ATUS_VERSION: string
+  const ATUS_CHANNEL: string
 }
 
-export const InstallationVersion = typeof OPENCODE_VERSION === "string" ? OPENCODE_VERSION : "local"
-export const InstallationChannel = typeof OPENCODE_CHANNEL === "string" ? OPENCODE_CHANNEL : "local"
+export const InstallationVersion = typeof ATUS_VERSION === "string" ? ATUS_VERSION : "local"
+export const InstallationChannel = typeof ATUS_CHANNEL === "string" ? ATUS_CHANNEL : "local"
 export const InstallationLocal = InstallationChannel === "local"

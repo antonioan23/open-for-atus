@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@opencode-ai/plugin",
+  "name": "@open-for-atus/plugin",
   "version": "1.17.3",
   "type": "module",
   "license": "MIT",
@@ -17,7 +17,7 @@
     "dist"
   ],
   "dependencies": {
-    "@opencode-ai/sdk": "workspace:*",
+    "@open-for-atus/sdk": "workspace:*",
     "effect": "catalog:",
     "zod": "catalog:"
   },

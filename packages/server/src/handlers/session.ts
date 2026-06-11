@@ -1,4 +1,4 @@
-import { SessionV2 } from "@opencode-ai/core/session"
+import { SessionV2 } from "@open-for-atus/core/session"
 import { DateTime, Effect } from "effect"
 import { HttpApiBuilder, HttpApiSchema } from "effect/unstable/httpapi"
 import { Api } from "../api"
@@ -10,7 +10,7 @@ import {
   SessionNotFoundError,
   UnknownError,
 } from "../errors"
-import { AbsolutePath } from "@opencode-ai/core/schema"
+import { AbsolutePath } from "@open-for-atus/core/schema"
 
 const DefaultSessionsLimit = 50
 

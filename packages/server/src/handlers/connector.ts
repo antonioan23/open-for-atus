@@ -1,4 +1,4 @@
-import { Connector } from "@opencode-ai/core/connector"
+import { Connector } from "@open-for-atus/core/connector"
 import { Effect } from "effect"
 import { HttpApiBuilder, HttpApiSchema } from "effect/unstable/httpapi"
 import { Api } from "../api"

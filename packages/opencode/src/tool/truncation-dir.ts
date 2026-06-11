@@ -1,4 +1,4 @@
 import path from "path"
-import { Global } from "@opencode-ai/core/global"
+import { Global } from "@open-for-atus/core/global"
 
 export const TRUNCATION_DIR = path.join(Global.Path.data, "tool-output")

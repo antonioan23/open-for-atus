@@ -49,7 +49,7 @@ interface ListenerServer {
 }
 
 class ListenerServerService extends Context.Service<ListenerServerService, ListenerServer>()(
-  "@opencode/ListenerServer",
+  "@open-for-atus/ListenerServer",
 ) {}
 
 export const Default = lazy(() => {

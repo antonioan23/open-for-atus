@@ -1,4 +1,4 @@
-export * as OpenCode from "./opencode"
+export * as Atus from "./atus"
 
 import { Context, Effect, Layer } from "effect"
 import { Catalog } from "../catalog"
@@ -21,7 +21,7 @@ export interface Interface {
 }
 
 /** Intentional public native API for Effect applications embedding OpenCode. */
-export class Service extends Context.Service<Service, Interface>()("@opencode/public/OpenCode") {}
+export class Service extends Context.Service<Service, Interface>()("@open-for-atus/public/OpenCode") {}
 
 class SessionModelValidation extends Context.Service<
   SessionModelValidation,
@@ -30,7 +30,7 @@ class SessionModelValidation extends Context.Service<
       input: Session.SwitchModelInput & { readonly location: Session.Info["location"] },
     ) => Effect.Effect<void, Session.ModelUnavailableError | Session.VariantUnavailableError>
   }
->()("@opencode/public/OpenCode/SessionModelValidation") {}
+>()("@open-for-atus/public/OpenCode/SessionModelValidation") {}
 
 const ApplicationToolsLayer = ApplicationTools.layer
 const LocationServicesLayer = LocationServiceMap.layer.pipe(Layer.provide(ApplicationToolsLayer))

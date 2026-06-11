@@ -1,19 +1,19 @@
 interface ImportMetaEnv {
-  readonly OPENCODE_CHANNEL: string
+  readonly ATUS_CHANNEL: string
 }
 
 interface ImportMeta {
   readonly env: ImportMetaEnv
 }
 
-declare module "virtual:opencode-server" {
+declare module "virtual:open-for-atus-server" {
   export namespace Server {
-    export const listen: typeof import("../../../opencode/dist/types/src/node").Server.listen
-    export type Listener = import("../../../opencode/dist/types/src/node").Server.Listener
+    export const listen: typeof import("../../../open-for-atus/dist/types/src/node").Server.listen
+    export type Listener = import("../../../open-for-atus/dist/types/src/node").Server.Listener
   }
   export namespace Config {
-    export const get: typeof import("../../../opencode/dist/types/src/node").Config.get
-    export type Info = import("../../../opencode/dist/types/src/node").Config.Info
+    export const get: typeof import("../../../open-for-atus/dist/types/src/node").Config.get
+    export type Info = import("../../../open-for-atus/dist/types/src/node").Config.Info
   }
-  export const bootstrap: typeof import("../../../opencode/dist/types/src/node").bootstrap
+  export const bootstrap: typeof import("../../../open-for-atus/dist/types/src/node").bootstrap
 }

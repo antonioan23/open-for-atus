@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { CommandV2 } from "@opencode-ai/core/command"
-import { Location } from "@opencode-ai/core/location"
-import { CommandPlugin } from "@opencode-ai/core/plugin/command"
-import { AbsolutePath } from "@opencode-ai/core/schema"
+import { CommandV2 } from "@open-for-atus/core/command"
+import { Location } from "@open-for-atus/core/location"
+import { CommandPlugin } from "@open-for-atus/core/plugin/command"
+import { AbsolutePath } from "@open-for-atus/core/schema"
 import { location } from "../fixture/location"
 import { testEffect } from "../lib/effect"
 

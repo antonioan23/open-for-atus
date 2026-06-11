@@ -1,5 +1,5 @@
 /// <reference path="../env.d.ts" />
-import { tool } from "@opencode-ai/plugin"
+import { tool } from "@open-for-atus/plugin"
 
 const TEAM = {
   tui: ["kommander", "simonklee"],
@@ -46,7 +46,7 @@ Provide the team that should own the issue. This tool picks a random assignee fr
   },
   async execute(args) {
     const issue = getIssueNumber()
-    const owner = "anomalyco"
+    const owner = "atusclube"
     const repo = "opencode"
     const assignee = pick(TEAM[args.team])
 

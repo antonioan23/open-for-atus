@@ -8,10 +8,10 @@ new sst.cloudflare.x.SolidStart("Teams", {
   path: "packages/enterprise",
   buildCommand: "bun run build:cloudflare",
   environment: {
-    OPENCODE_STORAGE_ADAPTER: "r2",
-    OPENCODE_STORAGE_ACCOUNT_ID: sst.cloudflare.DEFAULT_ACCOUNT_ID,
-    OPENCODE_STORAGE_ACCESS_KEY_ID: SECRET.R2AccessKey.value,
-    OPENCODE_STORAGE_SECRET_ACCESS_KEY: SECRET.R2SecretKey.value,
-    OPENCODE_STORAGE_BUCKET: storage.name,
+    ATUS_STORAGE_ADAPTER: "r2",
+    ATUS_STORAGE_ACCOUNT_ID: sst.cloudflare.DEFAULT_ACCOUNT_ID,
+    ATUS_STORAGE_ACCESS_KEY_ID: SECRET.R2AccessKey.value,
+    ATUS_STORAGE_SECRET_ACCESS_KEY: SECRET.R2SecretKey.value,
+    ATUS_STORAGE_BUCKET: storage.name,
   },
 })

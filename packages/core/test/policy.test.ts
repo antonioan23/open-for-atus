@@ -1,8 +1,8 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { Location } from "@opencode-ai/core/location"
-import { Policy } from "@opencode-ai/core/policy"
-import { AbsolutePath } from "@opencode-ai/core/schema"
+import { Location } from "@open-for-atus/core/location"
+import { Policy } from "@open-for-atus/core/policy"
+import { AbsolutePath } from "@open-for-atus/core/schema"
 import { location } from "./fixture/location"
 import { testEffect } from "./lib/effect"
 

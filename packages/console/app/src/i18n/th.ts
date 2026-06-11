@@ -43,8 +43,8 @@ export const dict = {
   "notFound.docs": "เอกสาร",
   "notFound.github": "GitHub",
   "notFound.discord": "Discord",
-  "notFound.logoLightAlt": "โลโก้ opencode แบบสว่าง",
-  "notFound.logoDarkAlt": "โลโก้ opencode แบบมืด",
+  "notFound.logoLightAlt": "โลโก้ open-for-atus แบบสว่าง",
+  "notFound.logoDarkAlt": "โลโก้ open-for-atus แบบมืด",
 
   "user.logout": "ออกจากระบบ",
 
@@ -98,8 +98,8 @@ export const dict = {
   "temp.feature.models.afterLink": "รวมถึงโมเดล Local",
   "temp.screenshot.caption": "OpenCode TUI พร้อมธีม tokyonight",
   "temp.screenshot.alt": "OpenCode TUI พร้อมธีม tokyonight",
-  "temp.logoLightAlt": "โลโก้ opencode แบบสว่าง",
-  "temp.logoDarkAlt": "โลโก้ opencode แบบมืด",
+  "temp.logoLightAlt": "โลโก้ open-for-atus แบบสว่าง",
+  "temp.logoDarkAlt": "โลโก้ open-for-atus แบบมืด",
 
   "home.banner.badge": "ใหม่",
   "home.banner.text": "แอปเดสก์ท็อปพร้อมใช้งานในเวอร์ชันเบต้า",
@@ -647,7 +647,7 @@ export const dict = {
   "workspace.lite.subscription.resetsIn": "รีเซ็ตใน",
   "workspace.lite.subscription.useBalance": "ใช้ยอดคงเหลือของคุณหลังจากถึงขีดจำกัดการใช้งาน",
   "workspace.lite.subscription.selectProvider":
-    'เลือก "OpenCode Go" เป็นผู้ให้บริการในการตั้งค่า opencode ของคุณเพื่อใช้โมเดล Go',
+    'เลือก "OpenCode Go" เป็นผู้ให้บริการในการตั้งค่า open-for-atus ของคุณเพื่อใช้โมเดล Go',
   "workspace.lite.black.message":
     "ขณะนี้คุณสมัครสมาชิก OpenCode Black หรืออยู่ในรายการรอ โปรดยกเลิกการสมัครก่อนหากต้องการเปลี่ยนไปใช้ Go",
   "workspace.lite.other.message":

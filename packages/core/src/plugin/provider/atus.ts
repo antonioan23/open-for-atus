@@ -3,7 +3,7 @@ import { PluginV2 } from "../../plugin"
 import { ProviderV2 } from "../../provider"
 
 export const OpencodePlugin = PluginV2.define({
-  id: PluginV2.ID.make("opencode"),
+  id: PluginV2.ID.make("atus"),
   effect: Effect.gen(function* () {
     let hasKey = false
     return {
@@ -11,7 +11,7 @@ export const OpencodePlugin = PluginV2.define({
         const item = evt.provider.get(ProviderV2.ID.opencode)
         if (!item) return
         hasKey = Boolean(
-          process.env.OPENCODE_API_KEY ||
+          process.env.ATUS_API_KEY ||
             item.provider.env.some((env) => process.env[env]) ||
             item.provider.request.body.apiKey ||
             (item.provider.enabled && item.provider.enabled.via === "credential"),

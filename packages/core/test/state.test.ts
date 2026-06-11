@@ -1,5 +1,5 @@
 import { describe, expect } from "bun:test"
-import { State } from "@opencode-ai/core/state"
+import { State } from "@open-for-atus/core/state"
 import { Deferred, Effect, Exit, Fiber, Layer, Scope } from "effect"
 import { testEffect } from "./lib/effect"
 

@@ -4,7 +4,7 @@ import { Config } from "@/config/config"
 import * as InstanceState from "@/effect/instance-state"
 import { Plugin } from "@/plugin"
 import { Shell } from "@/shell/shell"
-import { Pty } from "@opencode-ai/core/pty"
+import { Pty } from "@open-for-atus/core/pty"
 import { Effect } from "effect"
 
 export const prepareCreate = Effect.fn("PtyPreparation.prepareCreate")(function* (input: Pty.CreateInput) {
@@ -19,7 +19,7 @@ export const prepareCreate = Effect.fn("PtyPreparation.prepareCreate")(function*
     ...input.env,
     ...shell.env,
     TERM: "xterm-256color",
-    OPENCODE_TERMINAL: "1",
+    ATUS_TERMINAL: "1",
   } as Record<string, string>
   if (process.platform === "win32") {
     env.LC_ALL = "C.UTF-8"

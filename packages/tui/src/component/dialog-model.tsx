@@ -42,8 +42,8 @@ export function DialogModel(props: { providerID?: string }) {
             title: model.name,
             description: provider.name,
             category,
-            disabled: provider.id === "opencode" && model.id.includes("-nano"),
-            footer: model.cost[0]?.input === 0 && provider.id === "opencode" ? "Free" : undefined,
+            disabled: provider.id === "open-for-atus" && model.id.includes("-nano"),
+            footer: model.cost[0]?.input === 0 && provider.id === "open-for-atus" ? "Free" : undefined,
             onSelect: () => {
               onSelect(provider.id, model.id)
             },
@@ -65,7 +65,7 @@ export function DialogModel(props: { providerID?: string }) {
       filter((model) => model.status !== "deprecated"),
       filter((model) => (props.providerID ? model.providerID === props.providerID : true)),
       sortBy(
-        (model) => model.providerID !== "opencode",
+        (model) => model.providerID !== "open-for-atus",
         (model) => data.location.provider.list()?.find((provider) => provider.id === model.providerID)?.name ?? "",
         [(model) => model.time.released, "desc"],
       ),
@@ -79,8 +79,8 @@ export function DialogModel(props: { providerID?: string }) {
         category: connected()
           ? data.location.provider.list()?.find((provider) => provider.id === model.providerID)?.name
           : undefined,
-        disabled: !model.enabled || (model.providerID === "opencode" && model.id.includes("-nano")),
-        footer: model.cost[0]?.input === 0 && model.providerID === "opencode" ? "Free" : undefined,
+        disabled: !model.enabled || (model.providerID === "open-for-atus" && model.id.includes("-nano")),
+        footer: model.cost[0]?.input === 0 && model.providerID === "open-for-atus" ? "Free" : undefined,
         onSelect() {
           onSelect(model.providerID, model.id)
         },

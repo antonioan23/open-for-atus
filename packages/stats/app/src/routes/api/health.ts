@@ -1,5 +1,5 @@
-import { AppConfig } from "@opencode-ai/stats-core/config"
-import { runtime } from "@opencode-ai/stats-core/runtime"
+import { AppConfig } from "@open-for-atus/stats-core/config"
+import { runtime } from "@open-for-atus/stats-core/runtime"
 import { Effect } from "effect"
 
 export async function GET() {

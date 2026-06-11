@@ -28002,11 +28002,11 @@
   },
   "opencode-go": {
     "id": "opencode-go",
-    "env": ["OPENCODE_API_KEY"],
+    "env": ["ATUS_API_KEY"],
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://opencode.ai/zen/go/v1",
+    "api": "https://atus.hostclube.com/zen/go/v1",
     "name": "OpenCode Go",
-    "doc": "https://opencode.ai/docs/zen",
+    "doc": "https://atus.hostclube.com/docs/zen",
     "models": {
       "minimax-m2.7": {
         "id": "minimax-m2.7",
@@ -57812,11 +57812,11 @@
   },
   "opencode": {
     "id": "opencode",
-    "env": ["OPENCODE_API_KEY"],
+    "env": ["ATUS_API_KEY"],
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://opencode.ai/zen/v1",
+    "api": "https://atus.hostclube.com/zen/v1",
     "name": "OpenCode Zen",
-    "doc": "https://opencode.ai/docs/zen",
+    "doc": "https://atus.hostclube.com/docs/zen",
     "models": {
       "minimax-m2.7": {
         "id": "minimax-m2.7",

@@ -1,8 +1,8 @@
 import { Config } from "@/config/config"
-import { ConfigV1 } from "@opencode-ai/core/v1/config/config"
-import { EventV2 } from "@opencode-ai/core/event"
+import { ConfigV1 } from "@open-for-atus/core/v1/config/config"
+import { EventV2 } from "@open-for-atus/core/event"
 import { InstanceDisposed } from "@/server/event"
-import "@opencode-ai/core/account"
+import "@open-for-atus/core/account"
 import "@/server/event"
 import { Schema } from "effect"
 import { HttpApi, HttpApiEndpoint, HttpApiError, HttpApiGroup, HttpApiSchema, OpenApi } from "effect/unstable/httpapi"
@@ -129,8 +129,8 @@ export const GlobalApi = HttpApi.make("global").add(
       }).annotateMerge(
         OpenApi.annotations({
           identifier: "global.upgrade",
-          summary: "Upgrade opencode",
-          description: "Upgrade opencode to the specified version or latest if not specified.",
+          summary: "Upgrade open-for-atus",
+          description: "Upgrade open-for-atus to the specified version or latest if not specified.",
         }),
       ),
     )

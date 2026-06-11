@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Duration, Effect, Exit, Layer, Scope } from "effect"
 import * as TestClock from "effect/testing/TestClock"
-import { Connector } from "@opencode-ai/core/connector"
-import { Credential } from "@opencode-ai/core/credential"
-import { EventV2 } from "@opencode-ai/core/event"
+import { Connector } from "@open-for-atus/core/connector"
+import { Credential } from "@open-for-atus/core/credential"
+import { EventV2 } from "@open-for-atus/core/event"
 import { it } from "./lib/effect"
 
 const layer = Connector.locationLayer.pipe(

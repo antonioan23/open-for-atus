@@ -1,5 +1,5 @@
 #!/usr/bin/env bun
-import { Script } from "@opencode-ai/script"
+import { Script } from "@open-for-atus/script"
 import { $ } from "bun"
 import { fileURLToPath } from "url"
 

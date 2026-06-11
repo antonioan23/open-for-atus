@@ -1,6 +1,6 @@
-import { EventV2 } from "@opencode-ai/core/event"
+import { EventV2 } from "@open-for-atus/core/event"
 import { Schema } from "effect"
-import { NamedError } from "@opencode-ai/core/util/error"
+import { NamedError } from "@open-for-atus/core/util/error"
 import { Process } from "@/util/process"
 
 const SUPPORTED_IDES = [
@@ -37,14 +37,14 @@ export function ide() {
 }
 
 export function alreadyInstalled() {
-  return process.env["OPENCODE_CALLER"] === "vscode" || process.env["OPENCODE_CALLER"] === "vscode-insiders"
+  return process.env["ATUS_CALLER"] === "vscode" || process.env["ATUS_CALLER"] === "vscode-insiders"
 }
 
 export async function install(ide: (typeof SUPPORTED_IDES)[number]["name"]) {
   const cmd = SUPPORTED_IDES.find((i) => i.name === ide)?.cmd
   if (!cmd) throw new Error(`Unknown IDE: ${ide}`)
 
-  const p = await Process.run([cmd, "--install-extension", "sst-dev.opencode"], {
+  const p = await Process.run([cmd, "--install-extension", "sst-dev.open-for-atus"], {
     nothrow: true,
   })
   const stdout = p.stdout.toString()

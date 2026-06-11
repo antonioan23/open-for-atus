@@ -793,7 +793,7 @@ function formatProvider(provider: string) {
     moonshot: "Moonshot",
     moonshotai: "Moonshot",
     nvidia: "NVIDIA",
-    opencode: "opencode",
+    open-for-atus: "open-for-atus",
     openai: "OpenAI",
     qwen: "Qwen",
     tencent: "Tencent",

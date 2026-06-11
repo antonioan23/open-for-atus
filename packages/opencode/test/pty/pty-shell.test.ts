@@ -3,7 +3,7 @@ import { Effect, Layer } from "effect"
 import { Config } from "../../src/config/config"
 import { Plugin } from "../../src/plugin"
 import { PtyPreparation } from "../../src/pty-preparation"
-import { Pty } from "@opencode-ai/core/pty"
+import { Pty } from "@open-for-atus/core/pty"
 import { Shell } from "../../src/shell/shell"
 import { testEffect } from "../lib/effect"
 
@@ -96,7 +96,7 @@ describe("pty environment preparation", () => {
       expect(prepared.env.INPUT).toBe("plugin")
       expect(prepared.env.FROM_PLUGIN).toBe("plugin")
       expect(prepared.env.TERM).toBe("xterm-256color")
-      expect(prepared.env.OPENCODE_TERMINAL).toBe("1")
+      expect(prepared.env.ATUS_TERMINAL).toBe("1")
     }),
   )
 })

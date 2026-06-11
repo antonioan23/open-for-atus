@@ -1,9 +1,9 @@
 import type { APIEvent } from "@solidjs/start/server"
-import { ZenData } from "@opencode-ai/console-core/model.js"
-import { and, Database, eq, isNull } from "@opencode-ai/console-core/drizzle/index.js"
-import { KeyTable } from "@opencode-ai/console-core/schema/key.sql.js"
-import { WorkspaceTable } from "@opencode-ai/console-core/schema/workspace.sql.js"
-import { ModelTable } from "@opencode-ai/console-core/schema/model.sql.js"
+import { ZenData } from "@open-for-atus/console-core/model.js"
+import { and, Database, eq, isNull } from "@open-for-atus/console-core/drizzle/index.js"
+import { KeyTable } from "@open-for-atus/console-core/schema/key.sql.js"
+import { WorkspaceTable } from "@open-for-atus/console-core/schema/workspace.sql.js"
+import { ModelTable } from "@open-for-atus/console-core/schema/model.sql.js"
 import { buildOptionsResponse, buildModelsResponse } from "~/routes/zen/util/modelsHandler"
 
 export async function OPTIONS(_input: APIEvent) {

@@ -1,12 +1,12 @@
 {
-  "name": "opencode",
-  "displayName": "opencode",
+  "name": "open-for-atus",
+  "displayName": "open-for-atus",
   "description": "opencode for VS Code",
   "version": "1.17.3",
   "publisher": "sst-dev",
   "repository": {
     "type": "git",
-    "url": "https://github.com/anomalyco/opencode"
+    "url": "https://github.com/atusclube/opencode"
   },
   "license": "MIT",
   "icon": "images/icon.png",
