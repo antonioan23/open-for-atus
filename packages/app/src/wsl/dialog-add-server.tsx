@@ -66,10 +66,10 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
     if (!distro) return null
     return (current()?.installed ?? []).find((item) => item.name === distro) ?? null
   })
-  const open-for-atusCheck = createMemo(() => {
+  const atusCheck = createMemo(() => {
     const distro = selectedDistro()
     if (!distro) return null
-    return current()?.open-for-atusChecks[distro] ?? null
+    return current()?.atusChecks[distro] ?? null
   })
   const wslReady = createMemo(() => !!current()?.runtime?.available && !current()?.pendingRestart)
   const distroReady = createMemo(() => {
@@ -78,8 +78,8 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
     if (selectedInstalled()?.version === 1) return false
     return probe.canExecute && probe.hasBash && probe.hasCurl
   })
-  const open-for-atusReady = createMemo(() => {
-    const check = open-for-atusCheck()
+  const atusReady = createMemo(() => {
+    const check = atusCheck()
     return !!check?.resolvedPath && !check.error
   })
   const distroWarningProbe = createMemo(() => {
@@ -117,7 +117,7 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
     const job = current()?.job
     return job?.kind === "install-open-for-atus" && job.distro === selectedDistro()
   })
-  const allReady = createMemo(() => wslReady() && distroReady() && open-for-atusReady())
+  const allReady = createMemo(() => wslReady() && distroReady() && atusReady())
   const addDisabled = createMemo(() => {
     const job = current()?.job
     if (!job) return store.adding
@@ -147,7 +147,7 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
       return { key: `probe-distro:${distro}`, run: () => api.probeDistro(distro) }
     }
     if (!distro || !distroReady()) return null
-    if (!state.open-for-atusChecks[distro]) {
+    if (!state.atusChecks[distro]) {
       return { key: `probe-open-for-atus:${distro}`, run: () => api.probeOpencode(distro) }
     }
     return null
@@ -197,7 +197,7 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
     return language.t("wsl.onboarding.pickDistro")
   })
 
-  const open-for-atusMessage = createMemo(() => {
+  const atusMessage = createMemo(() => {
     const state = current()
     if (!state) return language.t("wsl.onboarding.checkingOpencode")
     const distro = selectedDistro()
@@ -211,13 +211,13 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
         ? language.t("wsl.onboarding.checkingOpencodeIn", { distro })
         : language.t("wsl.onboarding.checkingOpencode")
     }
-    if (open-for-atusCheck()?.error) return open-for-atusCheck()!.error
-    if (open-for-atusCheck()?.matchesDesktop === false) {
+    if (atusCheck()?.error) return atusCheck()!.error
+    if (atusCheck()?.matchesDesktop === false) {
       return distro
         ? language.t("wsl.onboarding.updateOpencodeIn", { distro })
         : language.t("wsl.onboarding.updateOpencode")
     }
-    if (open-for-atusReady()) {
+    if (atusReady()) {
       return distro
         ? language.t("wsl.onboarding.open-for-atusReadyIn", { distro })
         : language.t("wsl.onboarding.open-for-atusReady")
@@ -297,9 +297,9 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
                   : index > activeIndex
                     ? "locked"
                     : "warning"
-                : open-for-atusCheck()?.matchesDesktop === false
+                : atusCheck()?.matchesDesktop === false
                   ? "warning"
-                  : open-for-atusReady()
+                  : atusReady()
                     ? "done"
                     : index > activeIndex
                       ? "locked"
@@ -551,7 +551,7 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
                         {language.t("wsl.onboarding.refresh")}
                       </Button>
                     </Show>
-                    <Show when={!open-for-atusReady() || open-for-atusCheck()?.matchesDesktop === false}>
+                    <Show when={!atusReady() || atusCheck()?.matchesDesktop === false}>
                       <Button
                         variant="secondary"
                         size="large"
@@ -561,15 +561,15 @@ export function DialogAddWslServer(props: DialogWslServerProps = {}) {
                         <Show when={installingOpencode()}>
                           <Spinner class="size-4 shrink-0" />
                         </Show>
-                        {open-for-atusCheck()?.resolvedPath
+                        {atusCheck()?.resolvedPath
                           ? language.t("wsl.onboarding.updateOpencode")
                           : language.t("wsl.onboarding.installOpencode")}
                       </Button>
                     </Show>
                   </div>
                 </div>
-                <div class="text-12-regular text-text-weak whitespace-pre-wrap break-words">{open-for-atusMessage()}</div>
-                <Show when={open-for-atusCheck()?.matchesDesktop === false ? open-for-atusCheck() : null}>
+                <div class="text-12-regular text-text-weak whitespace-pre-wrap break-words">{atusMessage()}</div>
+                <Show when={atusCheck()?.matchesDesktop === false ? atusCheck() : null}>
                   {(check) => (
                     <div class="rounded-md border border-border-weak-base px-3 py-3 flex flex-col gap-1">
                       <div class="text-12-regular text-text-weak">

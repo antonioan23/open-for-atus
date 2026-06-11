@@ -17,8 +17,8 @@ export async function spawnWslSidecar(
   distro: string,
   opts: { onLine?: (line: WslCommandLine) => void; healthTimeoutMs?: number } = {},
 ): Promise<WslSidecar> {
-  const open-for-atus = await resolveWslOpencode(distro)
-  if (!open-for-atus) throw new Error(`OpenCode is not installed in ${distro}`)
+  const atus = await resolveWslOpencode(distro)
+  if (!atus) throw new Error(`OpenCode is not installed in ${distro}`)
 
   const port = await allocatePort()
   const password = randomUUID()
@@ -34,7 +34,7 @@ export async function spawnWslSidecar(
     `export ATUS_SERVER_USERNAME=${shellEscape(username)}`,
     `export ATUS_SERVER_PASSWORD=${shellEscape(password)}`,
     'export XDG_STATE_HOME="$HOME/.local/state"',
-    `exec ${shellEscape(open-for-atus)} --print-logs --log-level ${app.isPackaged ? "WARN" : "INFO"} serve --hostname 0.0.0.0 --port ${port}`,
+    `exec ${shellEscape(atus)} --print-logs --log-level ${app.isPackaged ? "WARN" : "INFO"} serve --hostname 0.0.0.0 --port ${port}`,
   ].join("\n")
   const child = spawn("wsl", wslArgs(["bash", "-se"], distro), {
     stdio: ["pipe", "pipe", "pipe"],

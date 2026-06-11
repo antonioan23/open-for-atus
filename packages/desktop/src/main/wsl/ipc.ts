@@ -82,7 +82,7 @@ function registerUnavailableWslIpcHandlers() {
     installed: [],
     online: [],
     distroProbes: {},
-    open-for-atusChecks: {},
+    atusChecks: {},
     pendingRestart: false,
     servers: [],
     job: null,

@@ -197,7 +197,7 @@ export async function checkPluginCompatibility(target: string, opencodeVersion: 
   if (!hit) return
   const engines = hit.json.engines
   if (!isRecord(engines)) return
-  const range = engines.open-for-atus
+  const range = engines["open-for-atus"]
   if (typeof range !== "string") return
   if (!semver.satisfies(opencodeVersion, range)) {
     throw new Error(`Plugin requires open-for-atus ${range} but running ${opencodeVersion}`)

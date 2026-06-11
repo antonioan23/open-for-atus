@@ -40,8 +40,8 @@ describe("buildRequestParts", () => {
         (part) =>
           part.type === "text" &&
           part.synthetic &&
-          part.metadata?.open-for-atusComment &&
-          (part.metadata.open-for-atusComment as { comment?: string }).comment === "check this",
+          part.metadata?.atusComment &&
+          (part.metadata.atusComment as { comment?: string }).comment === "check this",
       ),
     ).toBe(true)
 

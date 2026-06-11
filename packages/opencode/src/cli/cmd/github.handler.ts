@@ -226,7 +226,7 @@ export const githubInstall = Effect.fn("Cli.github.install")(function* () {
 
       async function promptProvider() {
         const priority: Record<string, number> = {
-          open-for-atus: 0,
+          "atus": 0,
           anthropic: 1,
           openai: 2,
           google: 3,

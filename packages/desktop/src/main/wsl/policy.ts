@@ -6,14 +6,14 @@ export function wslServerIdToRestart(servers: WslServerItem[], distro: string) {
 
 export function clearWslDistroState(
   distroProbes: Record<string, WslDistroProbe>,
-  open-for-atusChecks: Record<string, WslOpencodeCheck>,
+  atusChecks: Record<string, WslOpencodeCheck>,
   distro: string,
 ) {
   const nextDistroProbes = { ...distroProbes }
-  const nextOpencodeChecks = { ...open-for-atusChecks }
+  const nextOpencodeChecks = { ...atusChecks }
   delete nextDistroProbes[distro]
   delete nextOpencodeChecks[distro]
-  return { distroProbes: nextDistroProbes, open-for-atusChecks: nextOpencodeChecks }
+  return { distroProbes: nextDistroProbes, atusChecks: nextOpencodeChecks }
 }
 
 export function wslTerminalArgs(distro?: string | null) {

@@ -84,8 +84,8 @@ export function WslServerSettings(props: {
       <For each={props.servers()}>
         {(item) => {
           const key = ServerConnection.Key.make(item.config.id)
-          const check = () => wsl.data?.open-for-atusChecks[item.config.distro]
-          const open-for-atusAction = () => wslOpencodeAction(check())
+          const check = () => wsl.data?.atusChecks[item.config.distro]
+          const atusAction = () => wslOpencodeAction(check())
           const busy = () => wsl.data?.job?.kind === "install-open-for-atus" && wsl.data.job.distro === item.config.distro
           return (
             <div class="settings-v2-servers-row">
@@ -107,7 +107,7 @@ export function WslServerSettings(props: {
                 <Show when={props.controller.canDefault() && props.controller.defaultKey() === key}>
                   <Tag>{language.t("dialog.server.status.default")}</Tag>
                 </Show>
-                <Show when={open-for-atusAction()}>
+                <Show when={atusAction()}>
                   {(label) => (
                     <ButtonV2
                       size="small"

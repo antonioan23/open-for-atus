@@ -162,7 +162,7 @@ const RECORDED_SCENARIOS = [
   {
     id: "opencode-proxy",
     name: "OpenCode proxy",
-    providerID: ProviderV2.ID.open-for-atus,
+    providerID: ProviderV2.ID.opencode,
     modelID: "gpt-5.2-codex",
     cassette: "session/native-zen-tool-loop",
     protocol: "openai-responses",
@@ -170,7 +170,7 @@ const RECORDED_SCENARIOS = [
     canRecord: () => Boolean(process.env.ATUS_RECORD_CONSOLE_TOKEN && process.env.ATUS_RECORD_ZEN_ORG_ID),
     config: (model) =>
       providerConfig({
-        providerID: ProviderV2.ID.open-for-atus,
+        providerID: ProviderV2.ID.opencode,
         name: "OpenCode Zen",
         env: ["ATUS_CONSOLE_TOKEN"],
         npm: "@ai-sdk/openai-compatible",

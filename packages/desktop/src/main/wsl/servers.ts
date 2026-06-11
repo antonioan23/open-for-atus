@@ -121,8 +121,8 @@ export function createWslServersController(
 
   const setOpencodeCheck = (distro: string, check: WslOpencodeCheck) => {
     setState({
-      open-for-atusChecks: {
-        ...state.open-for-atusChecks,
+      atusChecks: {
+        ...state.atusChecks,
         [distro]: check,
       },
     })
@@ -133,7 +133,7 @@ export function createWslServersController(
     const version = resolved
       ? await (options?.readCommandVersion ?? readWslCommandVersion)(resolved, distro, opts)
       : null
-    return open-for-atusCheck(distro, resolved, version, appVersion)
+    return atusCheck(distro, resolved, version, appVersion)
   }
 
   const refreshOpencodeCheck = async (distro: string, opts?: { signal?: AbortSignal }) => {
@@ -347,7 +347,7 @@ export function createWslServersController(
           throw new Error(summarize(result.stderr || result.stdout) || "OpenCode installation failed")
         }
         await refreshOpencodeCheck(name, { signal: abort.signal })
-        expectOpencodeVersion(state.open-for-atusChecks[name]?.version ?? null, appVersion, name)
+        expectOpencodeVersion(state.atusChecks[name]?.version ?? null, appVersion, name)
         const id = wslServerIdToRestart(state.servers, name)
         if (id) await startServer(id)
       })
@@ -382,7 +382,7 @@ export function createWslServersController(
       persistServers(remaining)
       setState({
         servers: state.servers.filter((item) => item.config.id !== id),
-        ...(distro ? clearWslDistroState(state.distroProbes, state.open-for-atusChecks, distro) : {}),
+        ...(distro ? clearWslDistroState(state.distroProbes, state.atusChecks, distro) : {}),
       })
     },
 
@@ -408,7 +408,7 @@ function initialState(): WslServersState {
     installed: [],
     online: [],
     distroProbes: {},
-    open-for-atusChecks: {},
+    atusChecks: {},
     pendingRestart: false,
     servers: [],
     job: null,
@@ -444,7 +444,7 @@ function normalizePersistedServer(value: unknown): WslServerConfig[] {
   ]
 }
 
-function open-for-atusCheck(
+function atusCheck(
   distro: string,
   resolvedPath: string | null,
   version: string | null,

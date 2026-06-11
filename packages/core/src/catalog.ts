@@ -295,7 +295,7 @@ export const layer = Layer.effect(
           if (!record) return Option.none<ModelV2.Info>()
           const provider = project(record.provider, yield* active())
 
-          if (providerID === ProviderV2.ID.open-for-atus) {
+          if (providerID === ProviderV2.ID.opencode) {
             const gpt5Nano = record.models.get(ModelV2.ID.make("gpt-5-nano"))
             if (gpt5Nano?.enabled && gpt5Nano.status === "active") return Option.some(resolve(gpt5Nano, provider))
           }

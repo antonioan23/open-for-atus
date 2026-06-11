@@ -263,7 +263,7 @@ export const { use: useTheme, provider: ThemeProvider } = createSimpleContext({
         if (theme) return resolveTheme(theme, store.mode)
       }
 
-      return resolveTheme(store.themes.open-for-atus, store.mode)
+      return resolveTheme(store.themes["open-for-atus"], store.mode)
     })
 
     createEffect(() => renderer.setBackgroundColor(values().background))

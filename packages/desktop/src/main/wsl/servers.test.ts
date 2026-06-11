@@ -58,7 +58,7 @@ test("clears cached distro probes when removing a WSL server", () => {
       },
       "Debian",
     ),
-  ).toEqual({ distroProbes: {}, open-for-atusChecks: {} })
+  ).toEqual({ distroProbes: {}, atusChecks: {} })
 })
 
 test("opens terminals for distro names containing spaces", () => {
@@ -120,7 +120,7 @@ test("ignores stale background OpenCode checks after removing a WSL server", asy
   await new Promise((resolve) => setTimeout(resolve, 0))
 
   expect(controller.getState().servers).toEqual([])
-  expect(controller.getState().open-for-atusChecks).toEqual({})
+  expect(controller.getState().atusChecks).toEqual({})
 })
 
 test("ignores stale startup OpenCode checks after removing a WSL server", async () => {
@@ -139,7 +139,7 @@ test("ignores stale startup OpenCode checks after removing a WSL server", async 
   await new Promise((resolve) => setTimeout(resolve, 0))
 
   expect(controller.getState().servers).toEqual([])
-  expect(controller.getState().open-for-atusChecks).toEqual({})
+  expect(controller.getState().atusChecks).toEqual({})
 })
 
 async function waitFor(check: () => boolean) {

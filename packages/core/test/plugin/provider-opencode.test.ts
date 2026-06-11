@@ -203,7 +203,7 @@ describe("OpencodePlugin", () => {
   it.effect("prefers gpt-5-nano as the opencode small model", () =>
     Effect.gen(function* () {
       const catalog = yield* Catalog.Service
-      const providerID = ProviderV2.ID.open-for-atus
+      const providerID = ProviderV2.ID.opencode
 
       const transform = yield* catalog.transform()
       yield* transform((catalog) => {
