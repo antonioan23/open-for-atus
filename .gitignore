@@ -8,6 +8,7 @@ node_modules
 .vscode
 .codex
 *~
+*.tgz
 playground
 tmp
 dist

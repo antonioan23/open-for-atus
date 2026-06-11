@@ -13,15 +13,15 @@ console.log("- Bot token present:", !!process.env.SLACK_BOT_TOKEN)
 console.log("- Signing secret present:", !!process.env.SLACK_SIGNING_SECRET)
 console.log("- App token present:", !!process.env.SLACK_APP_TOKEN)
 
-console.log("🚀 Starting open-for-atus server...")
-const open-for-atus = await createOpencode({
+console.log("🚀 Starting atus server...")
+const atus = await createOpencode({
   port: 0,
 })
 console.log("✅ Opencode server ready")
 
 const sessions = new Map<string, { client: any; server: any; sessionId: string; channel: string; thread: string }>()
 void (async () => {
-  const events = await open-for-atus.client.event.subscribe()
+  const events = await atus.client.event.subscribe()
   for await (const event of events.stream) {
     if (event.type === "message.part.updated") {
       const part = event.properties.part
@@ -73,7 +73,7 @@ app.message(async ({ message, say }) => {
 
   if (!session) {
     console.log("🆕 Creating new open-for-atus session...")
-    const { client, server } = open-for-atus
+    const { client, server } = atus
 
     const createResult = await client.session.create({
       body: { title: `Slack thread ${thread}` },
