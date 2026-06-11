@@ -4,8 +4,8 @@ import { RGBA, type BoxRenderable } from "@opentui/core"
 import { testRender, useRenderer } from "@opentui/solid"
 import { createSignal } from "solid-js"
 import { createDefaultOpenTuiKeymap } from "@opentui/keymap/opentui"
-import type { QuestionRequest } from "@open-for-atus/sdk/v2"
-import { OpencodeKeymapProvider, registerOpencodeKeymap } from "@open-for-atus/tui/keymap"
+import type { QuestionRequest } from "@hostclube/sdk/v2"
+import { OpencodeKeymapProvider, registerOpencodeKeymap } from "@hostclube/tui/keymap"
 import {
   RUN_COMMAND_PANEL_ROWS,
   RUN_SUBAGENT_PANEL_ROWS,

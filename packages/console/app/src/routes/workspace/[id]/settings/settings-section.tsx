@@ -2,10 +2,10 @@ import { json, action, useParams, useSubmission, createAsync, query } from "@sol
 import { createEffect, Show } from "solid-js"
 import { createStore } from "solid-js/store"
 import { withActor } from "~/context/auth.withActor"
-import { Workspace } from "@open-for-atus/console-core/workspace.js"
+import { Workspace } from "@hostclube/console-core/workspace.js"
 import styles from "./settings-section.module.css"
-import { Database, eq } from "@open-for-atus/console-core/drizzle/index.js"
-import { WorkspaceTable } from "@open-for-atus/console-core/schema/workspace.sql.js"
+import { Database, eq } from "@hostclube/console-core/drizzle/index.js"
+import { WorkspaceTable } from "@hostclube/console-core/schema/workspace.sql.js"
 import { useI18n } from "~/context/i18n"
 import { formError, localizeError } from "~/lib/form-error"
 

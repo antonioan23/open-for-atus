@@ -1,5 +1,5 @@
-import { Actor } from "@open-for-atus/console-core/actor.js"
-import { Referral } from "@open-for-atus/console-core/referral.js"
+import { Actor } from "@hostclube/console-core/actor.js"
+import { Referral } from "@hostclube/console-core/referral.js"
 import { getRequestEvent } from "solid-js/web"
 
 const REFERRAL_COOKIE = "oc_referral"

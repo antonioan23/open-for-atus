@@ -65,18 +65,18 @@ beforeAll(async () => {
     useSearchParams: () => [{}, () => undefined],
   }))
 
-  mock.module("@open-for-atus/sdk/v2/client", () => ({
+  mock.module("@hostclube/sdk/v2/client", () => ({
     createOpencodeClient: (input: { directory: string }) => {
       createdClients.push(input.directory)
       return clientFor(input.directory)
     },
   }))
 
-  mock.module("@open-for-atus/ui/toast", () => ({
+  mock.module("@hostclube/ui/toast", () => ({
     showToast: () => 0,
   }))
 
-  mock.module("@open-for-atus/core/util/encode", () => ({
+  mock.module("@hostclube/core/util/encode", () => ({
     base64Encode: (value: string) => value,
   }))
 

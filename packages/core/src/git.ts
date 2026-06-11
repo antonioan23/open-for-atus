@@ -74,7 +74,7 @@ export interface Interface {
   readonly worktreeList: (repo: Repo) => Effect.Effect<AbsolutePath[], WorktreeError>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/GitV2") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/GitV2") {}
 
 export const layer = Layer.effect(
   Service,

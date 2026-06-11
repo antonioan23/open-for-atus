@@ -1,8 +1,8 @@
 import { For, Show, createMemo } from "solid-js"
 import { createStore } from "solid-js/store"
-import { Button } from "@open-for-atus/ui/button"
-import { DockTray } from "@open-for-atus/ui/dock-surface"
-import { IconButton } from "@open-for-atus/ui/icon-button"
+import { Button } from "@hostclube/ui/button"
+import { DockTray } from "@hostclube/ui/dock-surface"
+import { IconButton } from "@hostclube/ui/icon-button"
 import { useLanguage } from "@/context/language"
 
 export function SessionFollowupDock(props: {

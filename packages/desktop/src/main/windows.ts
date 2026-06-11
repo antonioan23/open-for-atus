@@ -1,6 +1,6 @@
 import windowState from "electron-window-state"
-import { resolveThemeVariant } from "@open-for-atus/ui/theme/resolve"
-import type { DesktopTheme } from "@open-for-atus/ui/theme/types"
+import { resolveThemeVariant } from "@hostclube/ui/theme/resolve"
+import type { DesktopTheme } from "@hostclube/ui/theme/types"
 import oc2ThemeJson from "../../../ui/src/theme/themes/oc-2.json"
 import { app, BrowserWindow, dialog, net, nativeImage, nativeTheme, protocol } from "electron"
 import { dirname, isAbsolute, join, relative, resolve } from "node:path"

@@ -1,4 +1,4 @@
-import { PermissionV1 } from "@open-for-atus/core/v1/permission"
+import { PermissionV1 } from "@hostclube/core/v1/permission"
 import { expect } from "bun:test"
 import { Effect } from "effect"
 import { Agent } from "../../src/agent/agent"

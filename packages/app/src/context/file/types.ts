@@ -1,4 +1,4 @@
-import type { FileContent } from "@open-for-atus/sdk/v2"
+import type { FileContent } from "@hostclube/sdk/v2"
 
 export type FileSelection = {
   startLine: number

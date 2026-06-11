@@ -1,5 +1,5 @@
 import { describe, expect } from "bun:test"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { Effect, Layer } from "effect"
 import path from "path"
 import { resetDatabase } from "../fixture/db"

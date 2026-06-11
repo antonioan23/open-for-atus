@@ -1,8 +1,8 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { Location } from "@open-for-atus/core/location"
-import { Policy } from "@open-for-atus/core/policy"
-import { AbsolutePath } from "@open-for-atus/core/schema"
+import { Location } from "@hostclube/core/location"
+import { Policy } from "@hostclube/core/policy"
+import { AbsolutePath } from "@hostclube/core/schema"
 import { location } from "./fixture/location"
 import { testEffect } from "./lib/effect"
 

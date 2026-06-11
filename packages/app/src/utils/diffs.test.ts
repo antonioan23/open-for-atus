@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test"
-import type { SnapshotFileDiff } from "@open-for-atus/sdk/v2"
-import type { Message } from "@open-for-atus/sdk/v2/client"
+import type { SnapshotFileDiff } from "@hostclube/sdk/v2"
+import type { Message } from "@hostclube/sdk/v2/client"
 import { diffs, message } from "./diffs"
 
 const item = {

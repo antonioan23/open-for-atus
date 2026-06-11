@@ -1,8 +1,8 @@
 import { Component, For, Show } from "solid-js"
-import { FileIcon } from "@open-for-atus/ui/file-icon"
-import { IconButton } from "@open-for-atus/ui/icon-button"
-import { Tooltip } from "@open-for-atus/ui/tooltip"
-import { getDirectory, getFilename, getFilenameTruncated } from "@open-for-atus/core/util/path"
+import { FileIcon } from "@hostclube/ui/file-icon"
+import { IconButton } from "@hostclube/ui/icon-button"
+import { Tooltip } from "@hostclube/ui/tooltip"
+import { getDirectory, getFilename, getFilenameTruncated } from "@hostclube/core/util/path"
 import type { ContextItem } from "@/context/prompt"
 
 type PromptContextItem = ContextItem & { key: string }

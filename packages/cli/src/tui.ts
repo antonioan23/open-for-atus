@@ -1,7 +1,7 @@
-import { run } from "@open-for-atus/tui"
-import { TuiConfig } from "@open-for-atus/tui/config"
+import { run } from "@hostclube/tui"
+import { TuiConfig } from "@hostclube/tui/config"
 import { Effect } from "effect"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 
 export function runTui(transport: { url: string; headers: RequestInit["headers"] }) {
   const config = TuiConfig.resolve({}, { terminalSuspend: false })

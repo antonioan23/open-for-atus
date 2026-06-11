@@ -1,5 +1,5 @@
 {
-  "name": "@open-for-atus/console-mail",
+  "name": "@hostclube/console-mail",
   "version": "1.17.3",
   "dependencies": {
     "@jsx-email/all": "2.2.3",

@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
 import { FetchHttpClient } from "effect/unstable/http"
-import { CrossSpawnSpawner } from "@open-for-atus/core/cross-spawn-spawner"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { EffectFlock } from "@open-for-atus/core/util/effect-flock"
+import { CrossSpawnSpawner } from "@hostclube/core/cross-spawn-spawner"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { EffectFlock } from "@hostclube/core/util/effect-flock"
 import path from "path"
 import { pathToFileURL } from "url"
 import { EventV2Bridge } from "../../src/event-v2-bridge"
@@ -17,8 +17,8 @@ import { testEffect } from "../lib/effect"
 import { AccountTest } from "../fake/account"
 import { AuthTest } from "../fake/auth"
 import { NpmTest } from "../fake/npm"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
 
 const configLayer = Config.layer.pipe(
   Layer.provide(EffectFlock.defaultLayer),

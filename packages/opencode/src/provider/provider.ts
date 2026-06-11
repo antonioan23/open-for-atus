@@ -1,33 +1,33 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import os from "os"
-import { ConfigV1 } from "@open-for-atus/core/v1/config/config"
+import { ConfigV1 } from "@hostclube/core/v1/config/config"
 import fuzzysort from "fuzzysort"
 import { Config } from "@/config/config"
 import { mapValues, mergeDeep, omit, pickBy, sortBy } from "remeda"
 import { NoSuchModelError, type Provider as SDK } from "ai"
-import { Npm } from "@open-for-atus/core/npm"
-import { Hash } from "@open-for-atus/core/util/hash"
+import { Npm } from "@hostclube/core/npm"
+import { Hash } from "@hostclube/core/util/hash"
 import { Plugin } from "../plugin"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { type LanguageModelV3 } from "@ai-sdk/provider"
-import { ModelsDev } from "@open-for-atus/core/models-dev"
+import { ModelsDev } from "@hostclube/core/models-dev"
 import { Auth } from "../auth"
 import { Env } from "../env"
-import { InstallationVersion } from "@open-for-atus/core/installation/version"
+import { InstallationVersion } from "@hostclube/core/installation/version"
 import { iife } from "@/util/iife"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 import path from "path"
 import { pathToFileURL } from "url"
 import { Effect, Layer, Context, Schema, Types } from "effect"
 import { EffectBridge } from "@/effect/bridge"
 import { InstanceState } from "@/effect/instance-state"
 import { EffectPromise } from "@/effect/promise"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { isRecord } from "@/util/record"
-import { optionalOmitUndefined } from "@open-for-atus/core/schema"
+import { optionalOmitUndefined } from "@hostclube/core/schema"
 import { ProviderTransform } from "./transform"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
 import { ModelStatus } from "./model-status"
 import { RuntimeFlags } from "@/effect/runtime-flags"
 import { ProviderError } from "./error"
@@ -129,7 +129,7 @@ const BUNDLED_PROVIDERS: Record<string, () => Promise<(opts: any) => BundledSDK>
   "@ai-sdk/alibaba": () => import("@ai-sdk/alibaba").then((m) => m.createAlibaba),
   "gitlab-ai-provider": () => import("gitlab-ai-provider").then((m) => m.createGitLab),
   "@ai-sdk/github-copilot": () =>
-    import("@open-for-atus/core/github-copilot/copilot-provider").then((m) => m.createOpenaiCompatible),
+    import("@hostclube/core/github-copilot/copilot-provider").then((m) => m.createOpenaiCompatible),
   "venice-ai-sdk-provider": () => import("venice-ai-sdk-provider").then((m) => m.createVenice),
 }
 
@@ -1125,7 +1125,7 @@ interface State {
   varsLoaders: Record<string, CustomVarsLoader>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Provider") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Provider") {}
 
 export const use = serviceUse(Service)
 

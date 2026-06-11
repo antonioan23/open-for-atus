@@ -1,5 +1,5 @@
-import type { SnapshotFileDiff, VcsFileDiff } from "@open-for-atus/sdk/v2"
-import type { Message } from "@open-for-atus/sdk/v2/client"
+import type { SnapshotFileDiff, VcsFileDiff } from "@hostclube/sdk/v2"
+import type { Message } from "@hostclube/sdk/v2/client"
 
 type Diff = SnapshotFileDiff | VcsFileDiff
 

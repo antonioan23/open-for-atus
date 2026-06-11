@@ -1,1 +1,1 @@
-export * from "@open-for-atus/tui/logo"
+export * from "@hostclube/tui/logo"

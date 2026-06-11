@@ -1,5 +1,5 @@
-import type { Event } from "@open-for-atus/sdk/v2/client"
-import { createSimpleContext } from "@open-for-atus/ui/context"
+import type { Event } from "@hostclube/sdk/v2/client"
+import { createSimpleContext } from "@hostclube/ui/context"
 import { createGlobalEmitter } from "@solid-primitives/event-bus"
 import { makeEventListener } from "@solid-primitives/event-listener"
 import { batch, onCleanup, onMount } from "solid-js"

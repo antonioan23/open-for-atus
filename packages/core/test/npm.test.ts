@@ -3,10 +3,10 @@ import path from "path"
 import { describe, expect, test } from "bun:test"
 import { NodeFileSystem } from "@effect/platform-node"
 import { Effect, Layer, Option } from "effect"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { Global } from "@open-for-atus/core/global"
-import { Npm } from "@open-for-atus/core/npm"
-import { EffectFlock } from "@open-for-atus/core/util/effect-flock"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { Global } from "@hostclube/core/global"
+import { Npm } from "@hostclube/core/npm"
+import { EffectFlock } from "@hostclube/core/util/effect-flock"
 import { tmpdir } from "./fixture/tmpdir"
 
 const win = process.platform === "win32"
@@ -30,8 +30,8 @@ const npmLayer = (cache: string) =>
 
 describe("Npm.sanitize", () => {
   test("keeps normal scoped package specs unchanged", () => {
-    expect(Npm.sanitize("@open-for-atus/acme")).toBe("@open-for-atus/acme")
-    expect(Npm.sanitize("@open-for-atus/acme@1.0.0")).toBe("@open-for-atus/acme@1.0.0")
+    expect(Npm.sanitize("@hostclube/acme")).toBe("@hostclube/acme")
+    expect(Npm.sanitize("@hostclube/acme@1.0.0")).toBe("@hostclube/acme@1.0.0")
     expect(Npm.sanitize("prettier")).toBe("prettier")
   })
 

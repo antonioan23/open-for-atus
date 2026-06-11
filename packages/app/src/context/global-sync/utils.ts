@@ -1,5 +1,5 @@
-import type { Agent, Project, ProviderListResponse } from "@open-for-atus/sdk/v2/client"
-import { NormalizedProviderListResponse } from "@open-for-atus/ui/context"
+import type { Agent, Project, ProviderListResponse } from "@hostclube/sdk/v2/client"
+import { NormalizedProviderListResponse } from "@hostclube/ui/context"
 export { pathKey as directoryKey, type PathKey as DirectoryKey } from "@/utils/path-key"
 
 export const cmp = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)

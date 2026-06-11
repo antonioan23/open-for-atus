@@ -1,4 +1,4 @@
-import type { TuiPlugin, TuiPluginApi } from "@open-for-atus/plugin/tui"
+import type { TuiPlugin, TuiPluginApi } from "@hostclube/plugin/tui"
 import type { BuiltinTuiPlugin } from "../builtins"
 import { createMemo, Show } from "solid-js"
 import { Tips } from "./tips-view"

@@ -29,8 +29,8 @@ import {
   type SetSessionModeRequest,
   type SetSessionModeResponse,
 } from "@agentclientprotocol/sdk"
-import { InstallationVersion } from "@open-for-atus/core/installation/version"
-import type { Message, OpencodeClient, SessionMessageResponse } from "@open-for-atus/sdk/v2"
+import { InstallationVersion } from "@hostclube/core/installation/version"
+import type { Message, OpencodeClient, SessionMessageResponse } from "@hostclube/sdk/v2"
 import { Context, Effect, Layer, ManagedRuntime } from "effect"
 import * as ACPError from "./error"
 import { buildConfigOptions, parseModelSelection } from "./config-option"
@@ -40,8 +40,8 @@ import { ACPEvent } from "./event"
 import { ACPSession } from "./session"
 import { UsageService } from "./usage"
 import { ACPProfile } from "./profile"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
 import { Provider } from "@/provider/provider"
 import type { Command } from "@/command"
 
@@ -69,7 +69,7 @@ export type Interface = {
   readonly cancel: (input: CancelNotification) => Effect.Effect<void, Error>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/ACP/Service") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/ACP/Service") {}
 
 export function make(input: {
   sdk: OpencodeClient

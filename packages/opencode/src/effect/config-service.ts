@@ -28,7 +28,7 @@ export type ServiceClass<Self, Id extends string, Service> = Context.ServiceClas
  *
  * ```ts
  * class ServerAuthConfig extends ConfigService.Service<ServerAuthConfig>()(
- *   "@open-for-atus/ServerAuthConfig",
+ *   "@hostclube/ServerAuthConfig",
  *   {
  *     password: Config.string("ATUS_SERVER_PASSWORD").pipe(Config.option),
  *     username: Config.string("ATUS_SERVER_USERNAME").pipe(Config.withDefault("open-for-atus")),

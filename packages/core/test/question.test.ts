@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Context, Deferred, Effect, Exit, Fiber, Layer, Scope } from "effect"
-import { Database } from "@open-for-atus/core/database/database"
-import { EventV2 } from "@open-for-atus/core/event"
-import { QuestionV2 } from "@open-for-atus/core/question"
-import { SessionV2 } from "@open-for-atus/core/session"
+import { Database } from "@hostclube/core/database/database"
+import { EventV2 } from "@hostclube/core/event"
+import { QuestionV2 } from "@hostclube/core/question"
+import { SessionV2 } from "@hostclube/core/session"
 import { testEffect } from "./lib/effect"
 
 const database = Database.layerFromPath(":memory:")

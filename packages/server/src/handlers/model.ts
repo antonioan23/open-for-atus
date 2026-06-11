@@ -1,5 +1,5 @@
-import { Catalog } from "@open-for-atus/core/catalog"
-import { PluginBoot } from "@open-for-atus/core/plugin/boot"
+import { Catalog } from "@hostclube/core/catalog"
+import { PluginBoot } from "@hostclube/core/plugin/boot"
 import { Effect } from "effect"
 import { HttpApiBuilder } from "effect/unstable/httpapi"
 import { Api } from "../api"

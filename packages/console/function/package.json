@@ -1,5 +1,5 @@
 {
-  "name": "@open-for-atus/console-function",
+  "name": "@hostclube/console-function",
   "version": "1.17.3",
   "$schema": "https://json.schemastore.org/package.json",
   "private": true,
@@ -20,8 +20,8 @@
     "@ai-sdk/anthropic": "3.0.82",
     "@ai-sdk/openai": "3.0.48",
     "@ai-sdk/openai-compatible": "2.0.37",
-    "@open-for-atus/console-core": "workspace:*",
-    "@open-for-atus/console-resource": "workspace:*",
+    "@hostclube/console-core": "workspace:*",
+    "@hostclube/console-resource": "workspace:*",
     "@openauthjs/openauth": "0.0.0-20250322224806",
     "ai": "catalog:",
     "zod": "catalog:"

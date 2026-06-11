@@ -2,15 +2,15 @@ import { afterEach, describe, expect, test } from "bun:test"
 import { Effect, Layer } from "effect"
 import path from "path"
 import { unlink } from "fs/promises"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 import { Filesystem } from "@/util/filesystem"
 import { Env } from "../../src/env"
 import { Provider } from "@/provider/provider"
 
 import { disposeAllInstances } from "../fixture/fixture"
 import { testEffect } from "../lib/effect"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
 
 const it = testEffect(Layer.mergeAll(Provider.defaultLayer, Env.defaultLayer))
 

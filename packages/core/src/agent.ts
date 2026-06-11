@@ -71,7 +71,7 @@ export interface Interface {
   readonly all: () => Effect.Effect<Info[]>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/Agent") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/Agent") {}
 
 enableMapSet()
 

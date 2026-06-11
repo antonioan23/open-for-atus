@@ -1,10 +1,10 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { AgentV2 } from "@open-for-atus/core/agent"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { SkillPlugin } from "@open-for-atus/core/plugin/skill"
-import { SkillV2 } from "@open-for-atus/core/skill"
-import { SkillDiscovery } from "@open-for-atus/core/skill/discovery"
+import { AgentV2 } from "@hostclube/core/agent"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { SkillPlugin } from "@hostclube/core/plugin/skill"
+import { SkillV2 } from "@hostclube/core/skill"
+import { SkillDiscovery } from "@hostclube/core/skill/discovery"
 import { testEffect } from "../lib/effect"
 
 const it = testEffect(

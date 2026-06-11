@@ -1,4 +1,4 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { Plugin } from "../plugin"
 import { Format } from "../format"
 import { LSP } from "@/lsp/lsp"

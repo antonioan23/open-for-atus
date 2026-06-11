@@ -1,8 +1,8 @@
 import { Schema, Struct } from "effect"
-import { ProjectV2 } from "@open-for-atus/core/project"
+import { ProjectV2 } from "@hostclube/core/project"
 import type { InstanceContext } from "@/project/instance-context"
-import { WorkspaceV2 } from "@open-for-atus/core/workspace"
-import type { DeepMutable } from "@open-for-atus/core/schema"
+import { WorkspaceV2 } from "@hostclube/core/workspace"
+import type { DeepMutable } from "@hostclube/core/schema"
 
 export const WorkspaceInfo = Schema.Struct({
   id: WorkspaceV2.ID,

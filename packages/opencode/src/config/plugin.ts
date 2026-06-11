@@ -1,5 +1,5 @@
-import { Glob } from "@open-for-atus/core/util/glob"
-import { ConfigPluginV1 } from "@open-for-atus/core/v1/config/plugin"
+import { Glob } from "@hostclube/core/util/glob"
+import { ConfigPluginV1 } from "@hostclube/core/v1/config/plugin"
 import { pathToFileURL } from "url"
 import { isPathPluginSpec, parsePluginSpecifier, resolvePathPluginTarget } from "@/plugin/shared"
 import path from "path"

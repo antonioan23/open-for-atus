@@ -1,4 +1,4 @@
-import type { ProjectV2 } from "@open-for-atus/core/project"
+import type { ProjectV2 } from "@hostclube/core/project"
 import type { WorkspaceAdapter, WorkspaceAdapterEntry } from "../types"
 import { WorktreeAdapter } from "./worktree"
 

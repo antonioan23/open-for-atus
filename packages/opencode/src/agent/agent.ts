@@ -1,7 +1,7 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { PermissionV1 } from "@open-for-atus/core/v1/permission"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { PermissionV1 } from "@hostclube/core/v1/permission"
 import { Config } from "@/config/config"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { Provider } from "@/provider/provider"
 
 import { generateObject, streamObject, type ModelMessage } from "ai"
@@ -16,7 +16,7 @@ import PROMPT_SUMMARY from "./prompt/summary.txt"
 import PROMPT_TITLE from "./prompt/title.txt"
 import { Permission } from "@/permission"
 import { mergeDeep, pipe, sortBy, values } from "remeda"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 import path from "path"
 import { Plugin } from "@/plugin"
 import { Skill } from "../skill"
@@ -24,13 +24,13 @@ import { Effect, Context, Layer, Schema } from "effect"
 import { InstanceState } from "@/effect/instance-state"
 import * as Option from "effect/Option"
 import * as OtelTracer from "@effect/opentelemetry/Tracer"
-import { AbsolutePath, type DeepMutable } from "@open-for-atus/core/schema"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { LocationServiceMap } from "@open-for-atus/core/location-layer"
-import { PluginBoot } from "@open-for-atus/core/plugin/boot"
-import { Reference } from "@open-for-atus/core/reference"
-import { Location } from "@open-for-atus/core/location"
+import { AbsolutePath, type DeepMutable } from "@hostclube/core/schema"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
+import { LocationServiceMap } from "@hostclube/core/location-layer"
+import { PluginBoot } from "@hostclube/core/plugin/boot"
+import { Reference } from "@hostclube/core/reference"
+import { Location } from "@hostclube/core/location"
 
 export const Info = Schema.Struct({
   name: Schema.String,
@@ -81,7 +81,7 @@ export interface Interface {
 
 type State = Omit<Interface, "generate">
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Agent") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Agent") {}
 
 export const use = serviceUse(Service)
 

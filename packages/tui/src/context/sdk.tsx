@@ -1,6 +1,6 @@
-import { createOpencodeClient } from "@open-for-atus/sdk/v2"
-import type { GlobalEvent } from "@open-for-atus/sdk/v2"
-import { Flag } from "@open-for-atus/core/flag/flag"
+import { createOpencodeClient } from "@hostclube/sdk/v2"
+import type { GlobalEvent } from "@hostclube/sdk/v2"
+import { Flag } from "@hostclube/core/flag/flag"
 import { createSimpleContext } from "./helper"
 import { batch, onCleanup, onMount } from "solid-js"
 

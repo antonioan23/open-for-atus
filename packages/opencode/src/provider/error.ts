@@ -1,8 +1,8 @@
 import { APICallError } from "ai"
 import { STATUS_CODES } from "http"
 import { iife } from "@/util/iife"
-import type { ProviderV2 } from "@open-for-atus/core/provider"
-import { isContextOverflow } from "@open-for-atus/llm"
+import type { ProviderV2 } from "@hostclube/core/provider"
+import { isContextOverflow } from "@hostclube/llm"
 
 export class HeaderTimeoutError extends Error {
   public override readonly name = "ProviderHeaderTimeoutError"

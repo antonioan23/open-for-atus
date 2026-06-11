@@ -1,5 +1,5 @@
-import type { WorkspaceV2 } from "@open-for-atus/core/workspace"
-import { Flag } from "@open-for-atus/core/flag/flag"
+import type { WorkspaceV2 } from "@hostclube/core/workspace"
+import { Flag } from "@hostclube/core/flag/flag"
 import { Effect, Scope } from "effect"
 
 /**

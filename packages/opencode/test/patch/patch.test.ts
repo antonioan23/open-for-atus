@@ -4,7 +4,7 @@ import * as fs from "fs/promises"
 import * as path from "path"
 import { tmpdir } from "os"
 import { Patch } from "../../src/patch"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { testEffect } from "../lib/effect"
 
 const it = testEffect(FSUtil.defaultLayer)

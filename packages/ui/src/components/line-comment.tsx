@@ -1,5 +1,5 @@
-import { useFilteredList } from "@open-for-atus/ui/hooks"
-import { getDirectory, getFilename } from "@open-for-atus/core/util/path"
+import { useFilteredList } from "@hostclube/ui/hooks"
+import { getDirectory, getFilename } from "@hostclube/core/util/path"
 import { createSignal, For, onMount, Show, splitProps, type JSX } from "solid-js"
 import { Button } from "./button"
 import { FileIcon } from "./file-icon"

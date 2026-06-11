@@ -1,7 +1,7 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { VenicePlugin } from "@open-for-atus/core/plugin/provider/venice"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { VenicePlugin } from "@hostclube/core/plugin/provider/venice"
 import { fakeSelectorSdk, it, model } from "./provider-helper"
 
 describe("VenicePlugin", () => {

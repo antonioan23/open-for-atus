@@ -3,7 +3,7 @@ declare module "*.mp3" {
   export default path
 }
 
-declare module "@open-for-atus/ui/audio/*.mp3" {
+declare module "@hostclube/ui/audio/*.mp3" {
   const path: string
   export default path
 }

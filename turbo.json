@@ -13,11 +13,11 @@
       "outputs": [],
       "passThroughEnv": ["*"]
     },
-    "@open-for-atus/app#test": {
+    "@hostclube/app#test": {
       "dependsOn": ["^build"],
       "outputs": []
     },
-    "@open-for-atus/ui#test": {
+    "@hostclube/ui#test": {
       "dependsOn": ["^build"],
       "outputs": []
     }

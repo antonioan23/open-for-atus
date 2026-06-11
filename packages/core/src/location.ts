@@ -27,7 +27,7 @@ export function response<S extends Schema.Top>(data: S) {
   return Schema.Struct({ location: Info, data })
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Location") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Location") {}
 
 export const layer = (ref: Ref) =>
   Layer.effect(

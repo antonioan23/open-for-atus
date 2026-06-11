@@ -1,7 +1,7 @@
 import type { APIEvent } from "@solidjs/start/server"
-import { Database } from "@open-for-atus/console-core/drizzle/index.js"
-import { BenchmarkTable } from "@open-for-atus/console-core/schema/benchmark.sql.js"
-import { Identifier } from "@open-for-atus/console-core/identifier.js"
+import { Database } from "@hostclube/console-core/drizzle/index.js"
+import { BenchmarkTable } from "@hostclube/console-core/schema/benchmark.sql.js"
+import { Identifier } from "@hostclube/console-core/identifier.js"
 import { i18n } from "~/i18n"
 import { localeFromRequest } from "~/lib/language"
 

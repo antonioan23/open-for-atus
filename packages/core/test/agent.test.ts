@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Effect, Exit, Scope } from "effect"
-import { AgentV2 } from "@open-for-atus/core/agent"
-import { Location } from "@open-for-atus/core/location"
-import { AgentPlugin } from "@open-for-atus/core/plugin/agent"
-import { AbsolutePath } from "@open-for-atus/core/schema"
+import { AgentV2 } from "@hostclube/core/agent"
+import { Location } from "@hostclube/core/location"
+import { AgentPlugin } from "@hostclube/core/plugin/agent"
+import { AbsolutePath } from "@hostclube/core/schema"
 import { location } from "./fixture/location"
 import { testEffect } from "./lib/effect"
 

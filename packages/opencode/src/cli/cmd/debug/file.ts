@@ -1,9 +1,9 @@
 import { EOL } from "os"
 import { Effect } from "effect"
-import { FileSystem } from "@open-for-atus/core/filesystem"
-import { LocationServiceMap } from "@open-for-atus/core/location-layer"
-import { Location } from "@open-for-atus/core/location"
-import { AbsolutePath, RelativePath } from "@open-for-atus/core/schema"
+import { FileSystem } from "@hostclube/core/filesystem"
+import { LocationServiceMap } from "@hostclube/core/location-layer"
+import { Location } from "@hostclube/core/location"
+import { AbsolutePath, RelativePath } from "@hostclube/core/schema"
 import { effectCmd } from "../../effect-cmd"
 import { cmd } from "../cmd"
 

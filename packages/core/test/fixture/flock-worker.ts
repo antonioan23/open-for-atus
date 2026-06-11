@@ -1,5 +1,5 @@
 import fs from "fs/promises"
-import { Flock } from "@open-for-atus/core/util/flock"
+import { Flock } from "@hostclube/core/util/flock"
 
 type Msg = {
   key: string

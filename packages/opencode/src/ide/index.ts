@@ -1,6 +1,6 @@
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import { Schema } from "effect"
-import { NamedError } from "@open-for-atus/core/util/error"
+import { NamedError } from "@hostclube/core/util/error"
 import { Process } from "@/util/process"
 
 const SUPPORTED_IDES = [

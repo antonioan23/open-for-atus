@@ -9,8 +9,8 @@ import {
   type PluginSource,
 } from "./shared"
 import { ConfigPlugin } from "@/config/plugin"
-import { ConfigPluginV1 } from "@open-for-atus/core/v1/config/plugin"
-import { InstallationVersion } from "@open-for-atus/core/installation/version"
+import { ConfigPluginV1 } from "@hostclube/core/v1/config/plugin"
+import { InstallationVersion } from "@hostclube/core/installation/version"
 
 export namespace PluginLoader {
   // A normalized plugin declaration derived from config before any filesystem or npm work happens.

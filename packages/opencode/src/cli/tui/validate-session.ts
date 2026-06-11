@@ -1,4 +1,4 @@
-import { createOpencodeClient } from "@open-for-atus/sdk/v2"
+import { createOpencodeClient } from "@hostclube/sdk/v2"
 import { SessionID } from "@/session/schema"
 import { Schema } from "effect"
 

@@ -4,7 +4,7 @@ import {
   TuiStartupProvider,
   TuiTerminalEnvironmentProvider,
   type TuiPaths,
-} from "@open-for-atus/tui/context/runtime"
+} from "@hostclube/tui/context/runtime"
 import type { ParentProps } from "solid-js"
 
 export function TestTuiContexts(

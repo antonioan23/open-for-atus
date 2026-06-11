@@ -1,4 +1,4 @@
-import { base64Encode } from "@open-for-atus/core/util/encode"
+import { base64Encode } from "@hostclube/core/util/encode"
 
 export function acceptKey(sessionID: string, directory?: string) {
   if (!directory) return sessionID

@@ -6,7 +6,7 @@ import {
   parseDeepLink,
   parseNewSessionDeepLink,
 } from "./deep-links"
-import { type Session } from "@open-for-atus/sdk/v2/client"
+import { type Session } from "@hostclube/sdk/v2/client"
 import {
   childSessionOnPath,
   closeHomeProject,

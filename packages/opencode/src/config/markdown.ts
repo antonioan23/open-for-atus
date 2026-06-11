@@ -1,6 +1,6 @@
 import { Filesystem } from "@/util/filesystem"
-import { FrontmatterError } from "@open-for-atus/core/v1/config/error"
-import { ConfigMarkdown as ConfigMarkdownCore } from "@open-for-atus/core/config/markdown"
+import { FrontmatterError } from "@hostclube/core/v1/config/error"
+import { ConfigMarkdown as ConfigMarkdownCore } from "@hostclube/core/config/markdown"
 
 export const FILE_REGEX = /(?<![\w`])@(\.?[^\s`,.]*(?:\.[^\s`,.]+)*)/g
 export const SHELL_REGEX = /!`([^`]+)`/g

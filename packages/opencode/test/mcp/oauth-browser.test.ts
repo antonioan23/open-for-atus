@@ -117,8 +117,8 @@ const { EventV2Bridge } = await import("../../src/event-v2-bridge")
 const { Config } = await import("../../src/config/config")
 const { McpAuth } = await import("../../src/mcp/auth")
 const { McpOAuthCallback } = await import("../../src/mcp/oauth-callback")
-const { FSUtil } = await import("@open-for-atus/core/fs-util")
-const { CrossSpawnSpawner } = await import("@open-for-atus/core/cross-spawn-spawner")
+const { FSUtil } = await import("@hostclube/core/fs-util")
+const { CrossSpawnSpawner } = await import("@hostclube/core/cross-spawn-spawner")
 const mcpTest = testEffect(
   MCP.layer.pipe(
     Layer.provide(McpAuth.defaultLayer),

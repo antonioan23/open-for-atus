@@ -1,5 +1,5 @@
 import { AwsClient } from "aws4fetch"
-import { lazy } from "@open-for-atus/core/util/lazy"
+import { lazy } from "@hostclube/core/util/lazy"
 
 export namespace Storage {
   export interface Adapter {

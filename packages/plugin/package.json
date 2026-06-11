@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@open-for-atus/plugin",
+  "name": "@hostclube/plugin",
   "version": "1.17.3",
   "type": "module",
   "license": "MIT",
@@ -17,7 +17,7 @@
     "dist"
   ],
   "dependencies": {
-    "@open-for-atus/sdk": "workspace:*",
+    "@hostclube/sdk": "workspace:*",
     "effect": "catalog:",
     "zod": "catalog:"
   },

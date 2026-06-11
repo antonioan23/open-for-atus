@@ -1,11 +1,11 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import type { AuthOAuthResult, Hooks } from "@open-for-atus/plugin"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import type { AuthOAuthResult, Hooks } from "@hostclube/plugin"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { Auth } from "@/auth"
 import { InstanceState } from "@/effect/instance-state"
-import { optionalOmitUndefined } from "@open-for-atus/core/schema"
+import { optionalOmitUndefined } from "@hostclube/core/schema"
 import { Plugin } from "../plugin"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { Array as Arr, Effect, Layer, Record, Result, Context, Schema } from "effect"
 
 const When = Schema.Struct({
@@ -102,7 +102,7 @@ interface State {
   pending: Map<ProviderV2.ID, AuthOAuthResult>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/ProviderAuth") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/ProviderAuth") {}
 
 export const use = serviceUse(Service)
 

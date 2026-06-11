@@ -1,4 +1,4 @@
-import { Location } from "@open-for-atus/core/location"
+import { Location } from "@hostclube/core/location"
 import { Effect } from "effect"
 import { HttpApiBuilder } from "effect/unstable/httpapi"
 import { Api } from "../api"

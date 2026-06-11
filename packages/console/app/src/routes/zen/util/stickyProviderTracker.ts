@@ -1,5 +1,5 @@
-import { Database, eq } from "@open-for-atus/console-core/drizzle/index.js"
-import { ModelStickyProviderTable } from "@open-for-atus/console-core/schema/ip.sql.js"
+import { Database, eq } from "@hostclube/console-core/drizzle/index.js"
+import { ModelStickyProviderTable } from "@hostclube/console-core/schema/ip.sql.js"
 
 export function createStickyTracker(
   modelId: string,

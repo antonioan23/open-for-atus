@@ -1,16 +1,16 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { httpClient } from "@open-for-atus/core/effect/layer-node-platform"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { httpClient } from "@hostclube/core/effect/layer-node-platform"
 import path from "path"
-import { SessionV1 } from "@open-for-atus/core/v1/session"
+import { SessionV1 } from "@hostclube/core/v1/session"
 import { Effect, Layer, Context } from "effect"
 import { FetchHttpClient, HttpClient, HttpClientRequest } from "effect/unstable/http"
 import { Config } from "@/config/config"
 import { InstanceState } from "@/effect/instance-state"
 import { RuntimeFlags } from "@/effect/runtime-flags"
-import { Flag } from "@open-for-atus/core/flag/flag"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { Flag } from "@hostclube/core/flag/flag"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { withTransientReadRetry } from "@/util/effect-http-client"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 import type { MessageV2 } from "./message-v2"
 import type { MessageID } from "./schema"
 
@@ -43,7 +43,7 @@ export interface Interface {
   ) => Effect.Effect<{ filepath: string; content: string }[], FSUtil.Error>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Instruction") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Instruction") {}
 
 export const layer: Layer.Layer<
   Service,

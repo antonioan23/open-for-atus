@@ -4,7 +4,7 @@ const atusOrigin = /^https:\/\/([a-z0-9-]+\.)*atus\.hostclube\.com$/
 
 export type CorsOptions = { readonly cors?: ReadonlyArray<string> }
 
-export const CorsConfig = Context.Reference<CorsOptions | undefined>("@open-for-atus/ServerCorsConfig", {
+export const CorsConfig = Context.Reference<CorsOptions | undefined>("@hostclube/ServerCorsConfig", {
   defaultValue: () => undefined,
 })
 

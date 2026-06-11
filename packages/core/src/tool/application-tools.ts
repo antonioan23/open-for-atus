@@ -25,7 +25,7 @@ export interface Interface {
   readonly entries: () => ReadonlyMap<string, Entry>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/ApplicationTools") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/ApplicationTools") {}
 
 enableMapSet()
 

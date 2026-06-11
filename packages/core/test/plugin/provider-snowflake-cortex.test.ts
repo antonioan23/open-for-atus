@@ -1,8 +1,8 @@
 import { describe, expect, it as bun_it } from "bun:test"
 import { Effect } from "effect"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { SnowflakeCortexPlugin, cortexFetch } from "@open-for-atus/core/plugin/provider/snowflake-cortex"
-import { ProviderPlugins } from "@open-for-atus/core/plugin/provider"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { SnowflakeCortexPlugin, cortexFetch } from "@hostclube/core/plugin/provider/snowflake-cortex"
+import { ProviderPlugins } from "@hostclube/core/plugin/provider"
 import { expectPluginRegistered, it, model, withEnv } from "./provider-helper"
 
 describe("SnowflakeCortexPlugin", () => {

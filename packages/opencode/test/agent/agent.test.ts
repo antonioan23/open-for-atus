@@ -7,14 +7,14 @@ import { Agent } from "../../src/agent/agent"
 import { Auth } from "../../src/auth"
 import { Config } from "../../src/config/config"
 import { RuntimeFlags } from "../../src/effect/runtime-flags"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 import { Permission } from "../../src/permission"
-import { PermissionV1 } from "@open-for-atus/core/v1/permission"
+import { PermissionV1 } from "@hostclube/core/v1/permission"
 import { Plugin } from "../../src/plugin"
 import { Provider } from "../../src/provider/provider"
 import { Skill } from "../../src/skill"
 import { Truncate } from "../../src/tool/truncate"
-import { LocationServiceMap } from "@open-for-atus/core/location-layer"
+import { LocationServiceMap } from "@hostclube/core/location-layer"
 
 const agentLayer = (flags: Partial<RuntimeFlags.Info> = {}) =>
   Agent.layer.pipe(

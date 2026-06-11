@@ -5,10 +5,10 @@ import path from "path"
 import os from "os"
 import { Cause, Effect, Exit, Layer } from "effect"
 import { testEffect } from "../lib/effect"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { EffectFlock } from "@open-for-atus/core/util/effect-flock"
-import { Global } from "@open-for-atus/core/global"
-import { Hash } from "@open-for-atus/core/util/hash"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { EffectFlock } from "@hostclube/core/util/effect-flock"
+import { Global } from "@hostclube/core/global"
+import { Hash } from "@hostclube/core/util/hash"
 
 function lock(dir: string, key: string) {
   return path.join(dir, Hash.fast(key) + ".lock")

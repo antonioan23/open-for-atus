@@ -1,7 +1,7 @@
 import { describe, expect } from "bun:test"
 import { Cause, Effect, Exit, Schema, Scope } from "effect"
-import { SystemContext } from "@open-for-atus/core/system-context"
-import { SystemContextRegistry } from "@open-for-atus/core/system-context/registry"
+import { SystemContext } from "@hostclube/core/system-context"
+import { SystemContextRegistry } from "@hostclube/core/system-context/registry"
 import { testEffect } from "../lib/effect"
 
 const entry = (key: string, text: string, sourceKey = key) => ({

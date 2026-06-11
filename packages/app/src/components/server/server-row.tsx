@@ -1,4 +1,4 @@
-import { Tooltip } from "@open-for-atus/ui/tooltip"
+import { Tooltip } from "@hostclube/ui/tooltip"
 import { createResizeObserver } from "@solid-primitives/resize-observer"
 import {
   children,

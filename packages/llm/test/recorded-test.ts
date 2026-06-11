@@ -1,6 +1,6 @@
 import { NodeFileSystem } from "@effect/platform-node"
-import { HttpRecorder } from "@open-for-atus/http-recorder"
-import { HttpRecorderInternal } from "@open-for-atus/http-recorder/internal"
+import { HttpRecorder } from "@hostclube/http-recorder"
+import { HttpRecorderInternal } from "@hostclube/http-recorder/internal"
 import { Layer } from "effect"
 import { FetchHttpClient } from "effect/unstable/http"
 import * as path from "node:path"

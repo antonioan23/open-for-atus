@@ -1,4 +1,4 @@
-import { Reference } from "@open-for-atus/core/reference"
+import { Reference } from "@hostclube/core/reference"
 import { HttpApiBuilder } from "effect/unstable/httpapi"
 import { Api } from "../api"
 import { response } from "../groups/location"

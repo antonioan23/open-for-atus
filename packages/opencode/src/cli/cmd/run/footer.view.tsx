@@ -11,7 +11,7 @@
 import { useTerminalDimensions } from "@opentui/solid"
 import { For, Match, Show, Switch, createEffect, createMemo, createSignal, onCleanup } from "solid-js"
 import "opentui-spinner/solid"
-import { createColors, createFrames } from "@open-for-atus/tui/ui/spinner"
+import { createColors, createFrames } from "@hostclube/tui/ui/spinner"
 import {
   RUN_SUBAGENT_PANEL_ROWS,
   RunCommandMenuBody,
@@ -34,7 +34,7 @@ import {
   useBindings,
   useKeymapSelector,
   type OpenTuiKeymap,
-} from "@open-for-atus/tui/keymap"
+} from "@hostclube/tui/keymap"
 import type {
   FooterPromptRoute,
   FooterQueuedPrompt,

@@ -1,10 +1,10 @@
 import { EOL } from "os"
 import { Effect, Option } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { LocationServiceMap } from "@open-for-atus/core/location-layer"
-import { Location } from "@open-for-atus/core/location"
-import { PluginBoot } from "@open-for-atus/core/plugin/boot"
-import { AbsolutePath } from "@open-for-atus/core/schema"
+import { Catalog } from "@hostclube/core/catalog"
+import { LocationServiceMap } from "@hostclube/core/location-layer"
+import { Location } from "@hostclube/core/location"
+import { PluginBoot } from "@hostclube/core/plugin/boot"
+import { AbsolutePath } from "@hostclube/core/schema"
 import { effectCmd } from "../../effect-cmd"
 
 export const V2Command = effectCmd({

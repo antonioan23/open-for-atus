@@ -1,8 +1,8 @@
 import { expect, test } from "bun:test"
 import { setTimeout as sleep } from "node:timers/promises"
 import { Effect, Layer } from "effect"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { EffectFlock } from "@open-for-atus/core/util/effect-flock"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { EffectFlock } from "@hostclube/core/util/effect-flock"
 import { McpAuth } from "../../src/mcp/auth"
 
 function authFile() {

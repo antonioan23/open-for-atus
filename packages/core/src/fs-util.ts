@@ -40,7 +40,7 @@ export namespace FSUtil {
     readonly globMatch: (pattern: string, filepath: string) => boolean
   }
 
-  export class Service extends Context.Service<Service, Interface>()("@open-for-atus/FileSystem") {}
+  export class Service extends Context.Service<Service, Interface>()("@hostclube/FileSystem") {}
 
   export const use = serviceUse(Service)
 

@@ -1,6 +1,6 @@
-import type { DesktopMenuAction } from "@open-for-atus/app/desktop-menu"
-import type { WslServersPlatform } from "@open-for-atus/app/wsl/types"
-import type { UpdaterState } from "@open-for-atus/app/updater"
+import type { DesktopMenuAction } from "@hostclube/app/desktop-menu"
+import type { WslServersPlatform } from "@hostclube/app/wsl/types"
+import type { UpdaterState } from "@hostclube/app/updater"
 export type {
   WslDistroProbe,
   WslInstalledDistro,
@@ -13,7 +13,7 @@ export type {
   WslServerRuntime,
   WslServersEvent,
   WslServersState,
-} from "@open-for-atus/app/wsl/types"
+} from "@hostclube/app/wsl/types"
 
 export type ServerReadyData = {
   url: string

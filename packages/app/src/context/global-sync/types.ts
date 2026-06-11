@@ -14,8 +14,8 @@ import type {
   SnapshotFileDiff,
   Todo,
   VcsInfo,
-} from "@open-for-atus/sdk/v2/client"
-import { NormalizedProviderListResponse } from "@open-for-atus/ui/context"
+} from "@hostclube/sdk/v2/client"
+import { NormalizedProviderListResponse } from "@hostclube/ui/context"
 import type { Accessor } from "solid-js"
 import type { SetStoreFunction, Store } from "solid-js/store"
 

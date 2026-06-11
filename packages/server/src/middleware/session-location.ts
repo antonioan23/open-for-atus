@@ -1,10 +1,10 @@
-import { Database } from "@open-for-atus/core/database/database"
-import { LocationServiceMap } from "@open-for-atus/core/location-layer"
-import { Location } from "@open-for-atus/core/location"
-import { AbsolutePath } from "@open-for-atus/core/schema"
-import { SessionV2 } from "@open-for-atus/core/session"
-import { SessionTable } from "@open-for-atus/core/session/sql"
-import { WorkspaceV2 } from "@open-for-atus/core/workspace"
+import { Database } from "@hostclube/core/database/database"
+import { LocationServiceMap } from "@hostclube/core/location-layer"
+import { Location } from "@hostclube/core/location"
+import { AbsolutePath } from "@hostclube/core/schema"
+import { SessionV2 } from "@hostclube/core/session"
+import { SessionTable } from "@hostclube/core/session/sql"
+import { WorkspaceV2 } from "@hostclube/core/workspace"
 import { eq } from "drizzle-orm"
 import { Effect, Layer, Schema } from "effect"
 import { HttpRouter } from "effect/unstable/http"
@@ -17,7 +17,7 @@ export class SessionLocationMiddleware extends HttpApiMiddleware.Service<
   {
     provides: LocationServices
   }
->()("@open-for-atus/HttpApiSessionLocation", {
+>()("@hostclube/HttpApiSessionLocation", {
   error: [InvalidRequestError, SessionNotFoundError],
 }) {}
 

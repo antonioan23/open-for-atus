@@ -1,4 +1,4 @@
-import type { Event } from "@open-for-atus/sdk/v2"
+import type { Event } from "@hostclube/sdk/v2"
 import { useSDK } from "./sdk"
 
 type EventMetadata = {

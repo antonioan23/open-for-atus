@@ -6,7 +6,7 @@ import type {
   SessionStatus,
   SnapshotFileDiff,
   Todo,
-} from "@open-for-atus/sdk/v2/client"
+} from "@hostclube/sdk/v2/client"
 
 export const SESSION_CACHE_LIMIT = 40
 

@@ -1,5 +1,5 @@
-import { EventV2 } from "@open-for-atus/core/event"
-import { Location } from "@open-for-atus/core/location"
+import { EventV2 } from "@hostclube/core/event"
+import { Location } from "@hostclube/core/location"
 import { Effect, Stream } from "effect"
 import { HttpServerResponse } from "effect/unstable/http"
 import { HttpApiBuilder } from "effect/unstable/httpapi"

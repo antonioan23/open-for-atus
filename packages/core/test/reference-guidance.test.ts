@@ -1,10 +1,10 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { AbsolutePath } from "@open-for-atus/core/schema"
-import { PluginBoot } from "@open-for-atus/core/plugin/boot"
-import { Reference } from "@open-for-atus/core/reference"
-import { ReferenceGuidance } from "@open-for-atus/core/reference/guidance"
-import { SystemContext } from "@open-for-atus/core/system-context/index"
+import { AbsolutePath } from "@hostclube/core/schema"
+import { PluginBoot } from "@hostclube/core/plugin/boot"
+import { Reference } from "@hostclube/core/reference"
+import { ReferenceGuidance } from "@hostclube/core/reference/guidance"
+import { SystemContext } from "@hostclube/core/system-context/index"
 import { it } from "./lib/effect"
 
 describe("ReferenceGuidance", () => {

@@ -1,18 +1,18 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { httpClient } from "@open-for-atus/core/effect/layer-node-platform"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { httpClient } from "@hostclube/core/effect/layer-node-platform"
 import { Effect, Layer, Schema, Context, Stream } from "effect"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { FetchHttpClient, HttpClient, HttpClientRequest, HttpClientResponse } from "effect/unstable/http"
 import { withTransientReadRetry } from "@/util/effect-http-client"
 import { errorMessage } from "@/util/error"
 import { ChildProcess } from "effect/unstable/process"
-import { AppProcess } from "@open-for-atus/core/process"
+import { AppProcess } from "@hostclube/core/process"
 import path from "path"
-import { EventV2 } from "@open-for-atus/core/event"
-import { makeRuntime } from "@open-for-atus/core/effect/runtime"
+import { EventV2 } from "@hostclube/core/event"
+import { makeRuntime } from "@hostclube/core/effect/runtime"
 import semver from "semver"
-import { InstallationChannel, InstallationVersion } from "@open-for-atus/core/installation/version"
-import { NpmConfig } from "@open-for-atus/core/npm-config"
+import { InstallationChannel, InstallationVersion } from "@hostclube/core/installation/version"
+import { NpmConfig } from "@hostclube/core/npm-config"
 
 export type Method = "curl" | "npm" | "yarn" | "pnpm" | "bun" | "brew" | "scoop" | "choco" | "unknown"
 
@@ -91,7 +91,7 @@ export interface Interface {
   readonly upgrade: (method: Method, target: string) => Effect.Effect<void, UpgradeFailedError>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Installation") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Installation") {}
 
 export const use = serviceUse(Service)
 

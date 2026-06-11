@@ -3,8 +3,8 @@ import { Effect, Layer, Stream } from "effect"
 import { HttpClient, HttpClientRequest, HttpClientResponse } from "effect/unstable/http"
 import { ChildProcess, ChildProcessSpawner } from "effect/unstable/process"
 import { Installation } from "../../src/installation"
-import { InstallationChannel } from "@open-for-atus/core/installation/version"
-import { AppProcess } from "@open-for-atus/core/process"
+import { InstallationChannel } from "@hostclube/core/installation/version"
+import { AppProcess } from "@hostclube/core/process"
 import { testEffect } from "../lib/effect"
 
 const encoder = new TextEncoder()

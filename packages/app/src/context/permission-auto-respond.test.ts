@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test"
-import type { PermissionRequest, Session } from "@open-for-atus/sdk/v2/client"
-import { base64Encode } from "@open-for-atus/core/util/encode"
+import type { PermissionRequest, Session } from "@hostclube/sdk/v2/client"
+import { base64Encode } from "@hostclube/core/util/encode"
 import { autoRespondsPermission, isDirectoryAutoAccepting } from "./permission-auto-respond"
 
 const session = (input: { id: string; parentID?: string }) =>

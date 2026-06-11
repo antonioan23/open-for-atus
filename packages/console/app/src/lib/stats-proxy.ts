@@ -1,5 +1,5 @@
 import type { APIEvent } from "@solidjs/start/server"
-import { Resource } from "@open-for-atus/console-resource"
+import { Resource } from "@hostclube/console-resource"
 
 const dataPath = "/data"
 

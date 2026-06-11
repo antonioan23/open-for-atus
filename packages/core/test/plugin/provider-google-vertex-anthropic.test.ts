@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { GoogleVertexAnthropicPlugin, GoogleVertexPlugin } from "@open-for-atus/core/plugin/provider/google-vertex"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { GoogleVertexAnthropicPlugin, GoogleVertexPlugin } from "@hostclube/core/plugin/provider/google-vertex"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { fakeSelectorSdk, it, model, withEnv } from "./provider-helper"
 
 describe("GoogleVertexAnthropicPlugin", () => {

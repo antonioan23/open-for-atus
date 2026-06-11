@@ -1,4 +1,4 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { InstanceState } from "@/effect/instance-state"
 import { EffectBridge } from "@/effect/bridge"
 import type { InstanceContext } from "@/project/instance-context"
@@ -7,7 +7,7 @@ import { Effect, Layer, Context, Schema } from "effect"
 import { Config } from "@/config/config"
 import { MCP } from "../mcp"
 import { Skill } from "../skill"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import PROMPT_INITIALIZE from "./template/initialize.txt"
 import PROMPT_REVIEW from "./template/review.txt"
 
@@ -61,7 +61,7 @@ export interface Interface {
   readonly list: () => Effect.Effect<Info[]>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Command") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Command") {}
 
 export const layer = Layer.effect(
   Service,

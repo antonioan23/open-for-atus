@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test"
 import type { AudioPlayOptions, AudioSound } from "@opentui/core"
-import { createTuiAttention } from "@open-for-atus/tui/attention"
-import type { TuiConfig } from "@open-for-atus/tui/config"
+import { createTuiAttention } from "@hostclube/tui/attention"
+import type { TuiConfig } from "@hostclube/tui/config"
 
 type FocusEvent = "focus" | "blur"
 

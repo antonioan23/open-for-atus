@@ -1,4 +1,4 @@
-import { createSimpleContext } from "@open-for-atus/ui/context"
+import { createSimpleContext } from "@hostclube/ui/context"
 import { useServerSDK } from "./server-sdk"
 
 export const { use: useSDK, provider: SDKProvider } = createSimpleContext({

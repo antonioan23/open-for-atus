@@ -1,4 +1,4 @@
-import { type FilteredListProps, useFilteredList } from "@open-for-atus/ui/hooks"
+import { type FilteredListProps, useFilteredList } from "@hostclube/ui/hooks"
 import { createEffect, For, type JSX, on, Show } from "solid-js"
 import { createStore } from "solid-js/store"
 import { makeEventListener } from "@solid-primitives/event-listener"

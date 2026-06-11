@@ -1,7 +1,7 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { OpenAICompatiblePlugin } from "@open-for-atus/core/plugin/provider/openai-compatible"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { OpenAICompatiblePlugin } from "@hostclube/core/plugin/provider/openai-compatible"
 import { it, model } from "./provider-helper"
 
 describe("OpenAICompatiblePlugin", () => {

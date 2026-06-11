@@ -1,5 +1,5 @@
 import { Schema } from "effect"
-import { NamedError } from "@open-for-atus/core/util/error"
+import { NamedError } from "@hostclube/core/util/error"
 
 export const OutputLengthError = NamedError.create("MessageOutputLengthError", {})
 

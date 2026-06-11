@@ -1,4 +1,4 @@
-import type { Hooks, PluginInput } from "@open-for-atus/plugin"
+import type { Hooks, PluginInput } from "@hostclube/plugin"
 
 export async function CloudflareWorkersAuthPlugin(_input: PluginInput): Promise<Hooks> {
   const prompts = !process.env.CLOUDFLARE_ACCOUNT_ID

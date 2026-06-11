@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 
-import { Script } from "@open-for-atus/script"
+import { Script } from "@hostclube/script"
 import path from "path"
 import { fileURLToPath } from "url"
 

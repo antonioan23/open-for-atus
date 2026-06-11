@@ -1,6 +1,6 @@
 import { SessionID } from "@/session/schema"
-import { PositiveInt } from "@open-for-atus/core/schema"
-import { EventV2 } from "@open-for-atus/core/event"
+import { PositiveInt } from "@hostclube/core/schema"
+import { EventV2 } from "@hostclube/core/event"
 import { Effect, Schema } from "effect"
 
 const DEFAULT_TOAST_DURATION = 5000

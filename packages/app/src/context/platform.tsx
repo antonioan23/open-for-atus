@@ -1,4 +1,4 @@
-import { createSimpleContext } from "@open-for-atus/ui/context"
+import { createSimpleContext } from "@hostclube/ui/context"
 import type { AsyncStorage, SyncStorage } from "@solid-primitives/storage"
 import type { Accessor } from "solid-js"
 import type { DesktopMenuAction } from "../desktop-menu"

@@ -1,26 +1,26 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { and, eq, sql } from "drizzle-orm"
-import { Database } from "@open-for-atus/core/database/database"
-import { ProjectDirectoryTable, ProjectTable } from "@open-for-atus/core/project/sql"
-import { SessionTable } from "@open-for-atus/core/session/sql"
-import { WorkspaceTable } from "@open-for-atus/core/control-plane/workspace.sql"
-import { Flag } from "@open-for-atus/core/flag/flag"
+import { Database } from "@hostclube/core/database/database"
+import { ProjectDirectoryTable, ProjectTable } from "@hostclube/core/project/sql"
+import { SessionTable } from "@hostclube/core/session/sql"
+import { WorkspaceTable } from "@hostclube/core/control-plane/workspace.sql"
+import { Flag } from "@hostclube/core/flag/flag"
 import { GlobalBus } from "@/bus/global"
-import { which } from "@open-for-atus/core/util/which"
+import { which } from "@hostclube/core/util/which"
 import { Command } from "@/command"
 import { InstanceState } from "@/effect/instance-state"
 import { Effect, Layer, Scope, Context, Stream, Types, Schema } from "effect"
 import { ChildProcess, ChildProcessSpawner } from "effect/unstable/process"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { AppProcess } from "@open-for-atus/core/process"
-import { ProjectV2 } from "@open-for-atus/core/project"
-import { ProjectCopy } from "@open-for-atus/core/project/copy"
-import { CrossSpawnSpawner } from "@open-for-atus/core/cross-spawn-spawner"
-import { AbsolutePath, NonNegativeInt, optionalOmitUndefined } from "@open-for-atus/core/schema"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { AppProcess } from "@hostclube/core/process"
+import { ProjectV2 } from "@hostclube/core/project"
+import { ProjectCopy } from "@hostclube/core/project/copy"
+import { CrossSpawnSpawner } from "@hostclube/core/cross-spawn-spawner"
+import { AbsolutePath, NonNegativeInt, optionalOmitUndefined } from "@hostclube/core/schema"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { RuntimeFlags } from "@/effect/runtime-flags"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 
 const ProjectVcs = Schema.Literal("git")
 
@@ -127,7 +127,7 @@ export interface Interface {
   readonly removeSandbox: (id: ProjectV2.ID, directory: string) => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Project") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Project") {}
 
 type GitResult = { code: number; text: string; stderr: string }
 

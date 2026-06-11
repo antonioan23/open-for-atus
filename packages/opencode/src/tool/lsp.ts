@@ -6,7 +6,7 @@ import DESCRIPTION from "./lsp.txt"
 import { InstanceState } from "@/effect/instance-state"
 import { pathToFileURL } from "url"
 import { assertExternalDirectoryEffect } from "./external-directory"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { FSUtil } from "@hostclube/core/fs-util"
 
 const operations = [
   "goToDefinition",

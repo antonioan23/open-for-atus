@@ -1,23 +1,23 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { path } from "@open-for-atus/core/effect/layer-node-platform"
-import { Global } from "@open-for-atus/core/global"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { path } from "@hostclube/core/effect/layer-node-platform"
+import { Global } from "@hostclube/core/global"
 import { InstanceLayer } from "@/project/instance-layer"
 import { InstanceStore } from "@/project/instance-store"
 import { Project } from "@/project/project"
-import { Database } from "@open-for-atus/core/database/database"
+import { Database } from "@hostclube/core/database/database"
 import { eq } from "drizzle-orm"
-import { ProjectTable } from "@open-for-atus/core/project/sql"
-import type { ProjectV2 } from "@open-for-atus/core/project"
-import { Slug } from "@open-for-atus/core/util/slug"
+import { ProjectTable } from "@hostclube/core/project/sql"
+import type { ProjectV2 } from "@hostclube/core/project"
+import { Slug } from "@hostclube/core/util/slug"
 import { errorMessage } from "../util/error"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import { GlobalBus } from "@/bus/global"
 import { Git } from "@/git"
 import { Effect, Layer, Path, Schema, Scope, Context } from "effect"
 import { ChildProcess } from "effect/unstable/process"
 import { NodePath } from "@effect/platform-node"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { AppProcess } from "@open-for-atus/core/process"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { AppProcess } from "@hostclube/core/process"
 import { InstanceState } from "@/effect/instance-state"
 
 export const Event = {
@@ -141,7 +141,7 @@ export interface Interface {
   readonly reset: (input: ResetInput) => Effect.Effect<boolean, Error>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Worktree") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Worktree") {}
 
 type GitResult = { code: number; text: string; stderr: string }
 

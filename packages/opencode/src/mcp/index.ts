@@ -1,7 +1,7 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { type Tool } from "ai"
-import { ConfigV1 } from "@open-for-atus/core/v1/config/config"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { ConfigV1 } from "@hostclube/core/v1/config/config"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { Client } from "@modelcontextprotocol/sdk/client/index.js"
 import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js"
 import { SSEClientTransport } from "@modelcontextprotocol/sdk/client/sse.js"
@@ -14,23 +14,23 @@ import {
   ToolListChangedNotificationSchema,
 } from "@modelcontextprotocol/sdk/types.js"
 import { Config } from "@/config/config"
-import { ConfigMCPV1 } from "@open-for-atus/core/v1/config/mcp"
-import { NamedError } from "@open-for-atus/core/util/error"
-import { InstallationVersion } from "@open-for-atus/core/installation/version"
+import { ConfigMCPV1 } from "@hostclube/core/v1/config/mcp"
+import { NamedError } from "@hostclube/core/util/error"
+import { InstallationVersion } from "@hostclube/core/installation/version"
 import { withTimeout } from "@/util/timeout"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { McpOAuthProvider, OAUTH_CALLBACK_PATH } from "./oauth-provider"
 import { McpOAuthCallback } from "./oauth-callback"
 import { McpAuth } from "./auth"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import { TuiEvent } from "@/server/tui-event"
 import open from "open"
 import { Cause, Effect, Exit, Layer, Option, Context, Schema, Stream } from "effect"
 import { EffectBridge } from "@/effect/bridge"
 import { InstanceState } from "@/effect/instance-state"
 import { ChildProcess, ChildProcessSpawner } from "effect/unstable/process"
-import { CrossSpawnSpawner } from "@open-for-atus/core/cross-spawn-spawner"
+import { CrossSpawnSpawner } from "@hostclube/core/cross-spawn-spawner"
 import { McpCatalog } from "./catalog"
 
 const DEFAULT_TIMEOUT = 30_000
@@ -162,7 +162,7 @@ export interface Interface {
   readonly getAuthStatus: (mcpName: string) => Effect.Effect<AuthStatus>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/MCP") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/MCP") {}
 
 export const use = serviceUse(Service)
 

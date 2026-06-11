@@ -1,11 +1,11 @@
-import { Resource } from "@open-for-atus/console-resource"
-import { Actor } from "@open-for-atus/console-core/actor.js"
+import { Resource } from "@hostclube/console-resource"
+import { Actor } from "@hostclube/console-core/actor.js"
 import { action, json, query } from "@solidjs/router"
 import { withActor } from "~/context/auth.withActor"
-import { Billing } from "@open-for-atus/console-core/billing.js"
-import { and, Database, desc, eq, isNull } from "@open-for-atus/console-core/drizzle/index.js"
-import { WorkspaceTable } from "@open-for-atus/console-core/schema/workspace.sql.js"
-import { UserTable } from "@open-for-atus/console-core/schema/user.sql.js"
+import { Billing } from "@hostclube/console-core/billing.js"
+import { and, Database, desc, eq, isNull } from "@hostclube/console-core/drizzle/index.js"
+import { WorkspaceTable } from "@hostclube/console-core/schema/workspace.sql.js"
+import { UserTable } from "@hostclube/console-core/schema/user.sql.js"
 
 export function formatDateForTable(date: Date) {
   const options: Intl.DateTimeFormatOptions = {

@@ -11,8 +11,8 @@
 //     → stream.ts bridges to footer API
 //       → footer.ts queues commits and patches the footer view
 //         → OpenTUI split-footer renderer writes to terminal
-import type { OpencodeClient, PermissionRequest, QuestionRequest, ToolPart } from "@open-for-atus/sdk/v2"
-import type { TuiConfig } from "@open-for-atus/tui/config"
+import type { OpencodeClient, PermissionRequest, QuestionRequest, ToolPart } from "@hostclube/sdk/v2"
+import type { TuiConfig } from "@hostclube/tui/config"
 
 export type RunFilePart = {
   type: "file"

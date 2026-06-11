@@ -1,10 +1,10 @@
-import { SessionMessage } from "@open-for-atus/core/session/message"
-import { SessionInput } from "@open-for-atus/core/session/input"
-import { Prompt } from "@open-for-atus/core/session/prompt"
-import { SessionV2 } from "@open-for-atus/core/session"
-import { ProjectV2 } from "@open-for-atus/core/project"
-import { AbsolutePath, PositiveInt, RelativePath, withStatics } from "@open-for-atus/core/schema"
-import { WorkspaceV2 } from "@open-for-atus/core/workspace"
+import { SessionMessage } from "@hostclube/core/session/message"
+import { SessionInput } from "@hostclube/core/session/input"
+import { Prompt } from "@hostclube/core/session/prompt"
+import { SessionV2 } from "@hostclube/core/session"
+import { ProjectV2 } from "@hostclube/core/project"
+import { AbsolutePath, PositiveInt, RelativePath, withStatics } from "@hostclube/core/schema"
+import { WorkspaceV2 } from "@hostclube/core/workspace"
 import { Schema, Struct } from "effect"
 import { HttpApiEndpoint, HttpApiGroup, HttpApiSchema, OpenApi } from "effect/unstable/httpapi"
 import {
@@ -16,9 +16,9 @@ import {
   UnknownError,
 } from "../errors"
 import { SessionLocationMiddleware } from "../middleware/session-location"
-import { AgentV2 } from "@open-for-atus/core/agent"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { Location } from "@open-for-atus/core/location"
+import { AgentV2 } from "@hostclube/core/agent"
+import { ModelV2 } from "@hostclube/core/model"
+import { Location } from "@hostclube/core/location"
 
 const SessionsQueryFields = {
   workspace: WorkspaceV2.ID.pipe(Schema.optional),

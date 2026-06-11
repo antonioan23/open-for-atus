@@ -1,6 +1,6 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { SessionV1 } from "@open-for-atus/core/v1/session"
-import { ConfigV1 } from "@open-for-atus/core/v1/config/config"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { SessionV1 } from "@hostclube/core/v1/session"
+import { ConfigV1 } from "@hostclube/core/v1/config/config"
 import { Session } from "./session"
 import { SessionID, MessageID, PartID } from "./schema"
 import { Provider } from "@/provider/provider"
@@ -16,15 +16,15 @@ import { Effect, Layer, Context } from "effect"
 import * as DateTime from "effect/DateTime"
 import { InstanceState } from "@/effect/instance-state"
 import { isOverflow as overflow, usable } from "./overflow"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { RuntimeFlags } from "@/effect/runtime-flags"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { SessionEvent } from "@open-for-atus/core/session/event"
-import { SessionMessage } from "@open-for-atus/core/session/message"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { EventV2 } from "@open-for-atus/core/event"
-import { buildPrompt } from "@open-for-atus/core/session/compaction"
+import { SessionEvent } from "@hostclube/core/session/event"
+import { SessionMessage } from "@hostclube/core/session/message"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
+import { EventV2 } from "@hostclube/core/event"
+import { buildPrompt } from "@hostclube/core/session/compaction"
 
 export const Event = {
   Compacted: EventV2.define({
@@ -159,7 +159,7 @@ export interface Interface {
   }) => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/SessionCompaction") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/SessionCompaction") {}
 
 export const use = serviceUse(Service)
 

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import type { PermissionRequest } from "@open-for-atus/sdk/v2"
+import type { PermissionRequest } from "@hostclube/sdk/v2"
 import {
   createPermissionBodyState,
   permissionAlwaysLines,

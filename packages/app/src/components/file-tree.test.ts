@@ -22,15 +22,15 @@ beforeAll(async () => {
       },
     }),
   }))
-  mock.module("@open-for-atus/ui/collapsible", () => ({
+  mock.module("@hostclube/ui/collapsible", () => ({
     Collapsible: {
       Trigger: (props: { children?: unknown }) => props.children,
       Content: (props: { children?: unknown }) => props.children,
     },
   }))
-  mock.module("@open-for-atus/ui/file-icon", () => ({ FileIcon: () => null }))
-  mock.module("@open-for-atus/ui/icon", () => ({ Icon: () => null }))
-  mock.module("@open-for-atus/ui/tooltip", () => ({ Tooltip: (props: { children?: unknown }) => props.children }))
+  mock.module("@hostclube/ui/file-icon", () => ({ FileIcon: () => null }))
+  mock.module("@hostclube/ui/icon", () => ({ Icon: () => null }))
+  mock.module("@hostclube/ui/tooltip", () => ({ Tooltip: (props: { children?: unknown }) => props.children }))
   const mod = await import("./file-tree")
   shouldListRoot = mod.shouldListRoot
   shouldListExpanded = mod.shouldListExpanded

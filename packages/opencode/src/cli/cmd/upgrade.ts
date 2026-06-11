@@ -2,7 +2,7 @@ import type { Argv } from "yargs"
 import { UI } from "../ui"
 import * as prompts from "@clack/prompts"
 import { Installation } from "../../installation"
-import { InstallationVersion } from "@open-for-atus/core/installation/version"
+import { InstallationVersion } from "@hostclube/core/installation/version"
 
 export const UpgradeCommand = {
   command: "upgrade [target]",

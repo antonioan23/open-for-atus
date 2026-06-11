@@ -1,4 +1,4 @@
-import { MoveSession } from "@open-for-atus/core/control-plane/move-session"
+import { MoveSession } from "@hostclube/core/control-plane/move-session"
 import { Schema } from "effect"
 import { HttpApi, HttpApiEndpoint, HttpApiGroup, HttpApiSchema, OpenApi } from "effect/unstable/httpapi"
 import { described } from "./metadata"

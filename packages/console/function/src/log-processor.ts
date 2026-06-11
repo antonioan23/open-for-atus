@@ -1,4 +1,4 @@
-import { Resource } from "@open-for-atus/console-resource"
+import { Resource } from "@hostclube/console-resource"
 import type { TraceItem } from "@cloudflare/workers-types"
 
 export default {

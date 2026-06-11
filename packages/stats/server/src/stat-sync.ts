@@ -1,7 +1,7 @@
 import * as NodeRuntime from "@effect/platform-node/NodeRuntime"
-import { Athena } from "@open-for-atus/stats-core/athena"
-import { layer as statsLayer } from "@open-for-atus/stats-core/runtime"
-import { syncStats } from "@open-for-atus/stats-core/stat-sync"
+import { Athena } from "@hostclube/stats-core/athena"
+import { layer as statsLayer } from "@hostclube/stats-core/runtime"
+import { syncStats } from "@hostclube/stats-core/stat-sync"
 import { Cause, Effect, Layer, Schedule } from "effect"
 
 const SYNC_INTERVAL = "1 hour"

@@ -1,5 +1,5 @@
-import { getFilename } from "@open-for-atus/core/util/path"
-import { type Session } from "@open-for-atus/sdk/v2/client"
+import { getFilename } from "@hostclube/core/util/path"
+import { type Session } from "@hostclube/sdk/v2/client"
 import { pathKey } from "@/utils/path-key"
 import type { ServerConnection } from "@/context/server"
 

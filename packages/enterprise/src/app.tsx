@@ -1,16 +1,16 @@
 import { Router } from "@solidjs/router"
 import { FileRoutes } from "@solidjs/start/router"
-import { Font } from "@open-for-atus/ui/font"
+import { Font } from "@hostclube/ui/font"
 import { MetaProvider } from "@solidjs/meta"
-import { MarkedProvider } from "@open-for-atus/ui/context/marked"
-import { DialogProvider } from "@open-for-atus/ui/context/dialog"
-import { I18nProvider, type UiI18nParams } from "@open-for-atus/ui/context"
-import { dict as uiEn } from "@open-for-atus/ui/i18n/en"
-import { dict as uiZh } from "@open-for-atus/ui/i18n/zh"
+import { MarkedProvider } from "@hostclube/ui/context/marked"
+import { DialogProvider } from "@hostclube/ui/context/dialog"
+import { I18nProvider, type UiI18nParams } from "@hostclube/ui/context"
+import { dict as uiEn } from "@hostclube/ui/i18n/en"
+import { dict as uiZh } from "@hostclube/ui/i18n/zh"
 import { createEffect, createMemo, Suspense, type ParentProps } from "solid-js"
 import { getRequestEvent } from "solid-js/web"
 import "./app.css"
-import { Favicon } from "@open-for-atus/ui/favicon"
+import { Favicon } from "@hostclube/ui/favicon"
 
 function resolveTemplate(text: string, params?: UiI18nParams) {
   if (!params) return text

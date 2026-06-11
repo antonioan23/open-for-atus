@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test"
 import { Cause, Context, Effect, Exit, Layer } from "effect"
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 
 const { buildLayer: build, group, replace, replaceWithNode } = LayerNode
 const node = LayerNode.make

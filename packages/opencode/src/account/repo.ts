@@ -1,10 +1,10 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { eq } from "drizzle-orm"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { Effect, Layer, Option, Schema, Context } from "effect"
 
-import { Database } from "@open-for-atus/core/database/database"
-import { AccountStateTable, AccountTable } from "@open-for-atus/core/account/sql"
+import { Database } from "@hostclube/core/database/database"
+import { AccountStateTable, AccountTable } from "@hostclube/core/account/sql"
 import { AccessToken, AccountID, AccountRepoError, Info, OrgID, RefreshToken } from "./schema"
 import { normalizeServerUrl } from "./url"
 
@@ -35,7 +35,7 @@ export interface Interface {
   }) => Effect.Effect<void, AccountRepoError>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/AccountRepo") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/AccountRepo") {}
 
 export const use = serviceUse(Service)
 

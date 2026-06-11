@@ -1,5 +1,5 @@
-import { Flag } from "@open-for-atus/core/flag/flag"
-import { Database } from "@open-for-atus/core/database/database"
+import { Flag } from "@hostclube/core/flag/flag"
+import { Database } from "@hostclube/core/database/database"
 import { Effect } from "effect"
 import { HttpRouter, HttpServerRequest, HttpServerResponse } from "effect/unstable/http"
 import * as Fence from "@/server/shared/fence"

@@ -1,7 +1,7 @@
 import { describe, test, expect } from "bun:test"
 import path from "path"
 import fs from "fs/promises"
-import { Glob } from "@open-for-atus/core/util/glob"
+import { Glob } from "@hostclube/core/util/glob"
 import { tmpdir } from "../fixture/fixture"
 
 describe("Glob", () => {

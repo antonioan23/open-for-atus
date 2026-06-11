@@ -1,5 +1,5 @@
-import { Icon } from "@open-for-atus/ui/v2/icon"
-import { Popover } from "@open-for-atus/ui/popover"
+import { Icon } from "@hostclube/ui/v2/icon"
+import { Popover } from "@hostclube/ui/popover"
 import { createSignal, Show } from "solid-js"
 import { createStore } from "solid-js/store"
 

@@ -1,6 +1,6 @@
 /** @jsxImportSource @opentui/solid */
-import type { TuiPlugin, TuiPluginApi, TuiRouteCurrent } from "@open-for-atus/plugin/tui"
-import type { SnapshotFileDiff, VcsFileDiff } from "@open-for-atus/sdk/v2"
+import type { TuiPlugin, TuiPluginApi, TuiRouteCurrent } from "@hostclube/plugin/tui"
+import type { SnapshotFileDiff, VcsFileDiff } from "@hostclube/sdk/v2"
 import {
   TextAttributes,
   type BorderSides,

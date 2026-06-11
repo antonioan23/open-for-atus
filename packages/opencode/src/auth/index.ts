@@ -1,9 +1,9 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import path from "path"
 import { Effect, Layer, Record, Result, Schema, Context } from "effect"
-import { NonNegativeInt } from "@open-for-atus/core/schema"
-import { Global } from "@open-for-atus/core/global"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { NonNegativeInt } from "@hostclube/core/schema"
+import { Global } from "@hostclube/core/global"
+import { FSUtil } from "@hostclube/core/fs-util"
 
 export const OAUTH_DUMMY_KEY = "open-for-atus-oauth-dummy-key"
 
@@ -47,7 +47,7 @@ export interface Interface {
   readonly remove: (key: string) => Effect.Effect<void, AuthError>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Auth") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Auth") {}
 
 export const layer = Layer.effect(
   Service,

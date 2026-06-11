@@ -1,7 +1,7 @@
 import { usePlatform } from "@/context/platform"
-import { Button } from "@open-for-atus/ui/button"
-import { useDialog } from "@open-for-atus/ui/context/dialog"
-import { Dialog } from "@open-for-atus/ui/dialog"
+import { Button } from "@hostclube/ui/button"
+import { useDialog } from "@hostclube/ui/context/dialog"
+import { Dialog } from "@hostclube/ui/dialog"
 import { JSX } from "solid-js"
 
 export type DialogGoUpsellProps = {

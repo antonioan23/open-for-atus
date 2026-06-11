@@ -1,6 +1,6 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { handlePtyInput } from "@open-for-atus/core/pty/input"
+import { handlePtyInput } from "@hostclube/core/pty/input"
 import { it } from "../lib/effect"
 
 describe("pty websocket input", () => {

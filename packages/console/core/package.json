@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@open-for-atus/console-core",
+  "name": "@hostclube/console-core",
   "version": "1.17.3",
   "private": true,
   "type": "module",
@@ -8,8 +8,8 @@
   "dependencies": {
     "@aws-sdk/client-sts": "3.782.0",
     "@jsx-email/render": "1.1.1",
-    "@open-for-atus/console-mail": "workspace:*",
-    "@open-for-atus/console-resource": "workspace:*",
+    "@hostclube/console-mail": "workspace:*",
+    "@hostclube/console-resource": "workspace:*",
     "@planetscale/database": "1.19.0",
     "aws4fetch": "1.0.20",
     "drizzle-orm": "catalog:",

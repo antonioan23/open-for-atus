@@ -1,7 +1,7 @@
 import { Component, For, Match, Show, Switch } from "solid-js"
-import { FileIcon } from "@open-for-atus/ui/file-icon"
-import { Icon } from "@open-for-atus/ui/icon"
-import { getDirectory, getFilename } from "@open-for-atus/core/util/path"
+import { FileIcon } from "@hostclube/ui/file-icon"
+import { Icon } from "@hostclube/ui/icon"
+import { getDirectory, getFilename } from "@hostclube/core/util/path"
 
 export type AtOption =
   | { type: "agent"; name: string; display: string }

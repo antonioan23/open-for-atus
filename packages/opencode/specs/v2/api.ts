@@ -1,7 +1,7 @@
 // @ts-nocheck
 
-import { OpenCode } from "@open-for-atus/core"
-import { ReadTool } from "@open-for-atus/core/tools"
+import { OpenCode } from "@hostclube/core"
+import { ReadTool } from "@hostclube/core/tools"
 
 const opencode = OpenCode.make({})
 

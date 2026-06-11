@@ -68,7 +68,7 @@ export interface Interface {
   readonly commit: (input: { store: AbsolutePath; id: ID }) => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/ProjectV2") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/ProjectV2") {}
 
 export const layer = Layer.effect(
   Service,

@@ -1,11 +1,11 @@
 import { describe, expect } from "bun:test"
 import { Effect, Exit, Layer, Scope } from "effect"
-import { AbsolutePath } from "@open-for-atus/core/schema"
-import { Global } from "@open-for-atus/core/global"
-import { Reference } from "@open-for-atus/core/reference"
-import { Repository } from "@open-for-atus/core/repository"
-import { RepositoryCache } from "@open-for-atus/core/repository-cache"
-import { EventV2 } from "@open-for-atus/core/event"
+import { AbsolutePath } from "@hostclube/core/schema"
+import { Global } from "@hostclube/core/global"
+import { Reference } from "@hostclube/core/reference"
+import { Repository } from "@hostclube/core/repository"
+import { RepositoryCache } from "@hostclube/core/repository-cache"
+import { EventV2 } from "@hostclube/core/event"
 import { it } from "./lib/effect"
 
 const cache = Layer.mock(RepositoryCache.Service, {

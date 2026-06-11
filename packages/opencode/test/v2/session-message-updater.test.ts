@@ -2,12 +2,12 @@ import { expect, test } from "bun:test"
 import { Effect } from "effect"
 import * as DateTime from "effect/DateTime"
 import { SessionID } from "../../src/session/schema"
-import { EventV2 } from "@open-for-atus/core/event"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { SessionEvent } from "@open-for-atus/core/session/event"
-import { SessionMessageUpdater } from "@open-for-atus/core/session/message-updater"
-import { SessionMessage } from "@open-for-atus/core/session/message"
+import { EventV2 } from "@hostclube/core/event"
+import { ModelV2 } from "@hostclube/core/model"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { SessionEvent } from "@hostclube/core/session/event"
+import { SessionMessageUpdater } from "@hostclube/core/session/message-updater"
+import { SessionMessage } from "@hostclube/core/session/message"
 
 test.skip("step snapshots carry over to assistant messages", () => {
   const state: SessionMessageUpdater.MemoryState = { messages: [] }

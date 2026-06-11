@@ -1,5 +1,5 @@
 {
-  "name": "@open-for-atus/console-support",
+  "name": "@hostclube/console-support",
   "version": "1.17.3",
   "type": "module",
   "license": "MIT",
@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@cloudflare/vite-plugin": "1.15.2",
-    "@open-for-atus/console-core": "workspace:*",
+    "@hostclube/console-core": "workspace:*",
     "@solidjs/meta": "catalog:",
     "@solidjs/router": "catalog:",
     "@solidjs/start": "catalog:",

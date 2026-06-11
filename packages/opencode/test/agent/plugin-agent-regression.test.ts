@@ -1,6 +1,6 @@
 import { expect } from "bun:test"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { LocationServiceMap } from "@open-for-atus/core/location-layer"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { LocationServiceMap } from "@hostclube/core/location-layer"
 import { Effect, Layer } from "effect"
 import { FetchHttpClient } from "effect/unstable/http"
 import path from "path"

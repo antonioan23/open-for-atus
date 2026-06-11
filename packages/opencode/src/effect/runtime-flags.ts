@@ -13,7 +13,7 @@ const enabledByExperimental = (name: string) =>
     Config.map((flags) => Option.getOrElse(flags.enabled, () => flags.experimental)),
   )
 
-export class Service extends ConfigService.Service<Service>()("@open-for-atus/RuntimeFlags", {
+export class Service extends ConfigService.Service<Service>()("@hostclube/RuntimeFlags", {
   autoShare: bool("ATUS_AUTO_SHARE"),
   pure: bool("ATUS_PURE"),
   disableDefaultPlugins: bool("ATUS_DISABLE_DEFAULT_PLUGINS"),
@@ -76,4 +76,4 @@ export const defaultLayer = Service.defaultLayer.pipe(Layer.orDie)
 export const node = LayerNode.make(defaultLayer, [])
 
 export * as RuntimeFlags from "./runtime-flags"
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"

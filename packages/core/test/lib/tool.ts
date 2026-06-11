@@ -1,6 +1,6 @@
-import { AgentV2 } from "@open-for-atus/core/agent"
-import { SessionMessage } from "@open-for-atus/core/session/message"
-import { ToolRegistry } from "@open-for-atus/core/tool/registry"
+import { AgentV2 } from "@hostclube/core/agent"
+import { SessionMessage } from "@hostclube/core/session/message"
+import { ToolRegistry } from "@hostclube/core/tool/registry"
 import { Effect } from "effect"
 
 export const toolIdentity = {

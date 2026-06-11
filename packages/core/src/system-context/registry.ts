@@ -13,7 +13,7 @@ export interface Interface {
   readonly load: () => Effect.Effect<SystemContext.SystemContext>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/SystemContextRegistry") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/SystemContextRegistry") {}
 
 export const layer = Layer.effect(
   Service,

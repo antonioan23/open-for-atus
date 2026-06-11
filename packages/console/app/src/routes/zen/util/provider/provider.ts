@@ -1,4 +1,4 @@
-import { ZenData } from "@open-for-atus/console-core/model.js"
+import { ZenData } from "@hostclube/console-core/model.js"
 import {
   fromAnthropicChunk,
   fromAnthropicRequest,

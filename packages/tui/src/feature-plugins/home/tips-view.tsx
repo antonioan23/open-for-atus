@@ -1,4 +1,4 @@
-import type { TuiPluginApi } from "@open-for-atus/plugin/tui"
+import type { TuiPluginApi } from "@hostclube/plugin/tui"
 import { createMemo, For, type Accessor } from "solid-js"
 import { DEFAULT_THEMES, useTheme } from "../../context/theme"
 import { useCommandShortcut } from "../../keymap"

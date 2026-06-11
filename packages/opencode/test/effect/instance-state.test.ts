@@ -1,5 +1,5 @@
 import { expect } from "bun:test"
-import { CrossSpawnSpawner } from "@open-for-atus/core/cross-spawn-spawner"
+import { CrossSpawnSpawner } from "@hostclube/core/cross-spawn-spawner"
 import { $ } from "bun"
 import { Context, Deferred, Duration, Effect, Exit, Fiber, Layer } from "effect"
 import { InstanceState } from "@/effect/instance-state"

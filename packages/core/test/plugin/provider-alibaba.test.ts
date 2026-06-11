@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { createAlibaba } from "@ai-sdk/alibaba"
 import { Effect } from "effect"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { AlibabaPlugin } from "@open-for-atus/core/plugin/provider/alibaba"
+import { ModelV2 } from "@hostclube/core/model"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { AlibabaPlugin } from "@hostclube/core/plugin/provider/alibaba"
 import { it, model } from "./provider-helper"
 
 describe("AlibabaPlugin", () => {

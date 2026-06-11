@@ -1,4 +1,4 @@
-import type { GlobalEvent } from "@open-for-atus/sdk/v2"
+import type { GlobalEvent } from "@hostclube/sdk/v2"
 import type { EventSource } from "../../src/context/sdk"
 
 export const worktree = "/tmp/open-for-atus"

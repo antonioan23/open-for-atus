@@ -1,6 +1,6 @@
 import { test, expect, describe } from "bun:test"
 import { resolvePluginProviders } from "../../src/cli/cmd/providers"
-import type { Hooks } from "@open-for-atus/plugin"
+import type { Hooks } from "@hostclube/plugin"
 
 function hookWithAuth(provider: string): Hooks {
   return {

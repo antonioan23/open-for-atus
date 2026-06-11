@@ -1,9 +1,9 @@
 import { EOL } from "os"
 import { Effect } from "effect"
-import { ModelsDev } from "@open-for-atus/core/models-dev"
+import { ModelsDev } from "@hostclube/core/models-dev"
 import { effectCmd, fail } from "../effect-cmd"
 import { UI } from "../ui"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { ProviderV2 } from "@hostclube/core/provider"
 
 export const ModelsCommand = effectCmd({
   command: "models [provider]",

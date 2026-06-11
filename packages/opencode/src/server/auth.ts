@@ -1,7 +1,7 @@
 export * as ServerAuth from "./auth"
 
 import { ConfigService } from "@/effect/config-service"
-import { Flag } from "@open-for-atus/core/flag/flag"
+import { Flag } from "@hostclube/core/flag/flag"
 import { Config as EffectConfig, Context, Option, Redacted } from "effect"
 
 export type Credentials = {
@@ -14,7 +14,7 @@ export type DecodedCredentials = {
   readonly password: Redacted.Redacted
 }
 
-export class Config extends ConfigService.Service<Config>()("@open-for-atus/ServerAuthConfig", {
+export class Config extends ConfigService.Service<Config>()("@hostclube/ServerAuthConfig", {
   password: EffectConfig.string("ATUS_SERVER_PASSWORD").pipe(EffectConfig.option),
   username: EffectConfig.string("ATUS_SERVER_USERNAME").pipe(EffectConfig.withDefault("open-for-atus")),
 }) {}

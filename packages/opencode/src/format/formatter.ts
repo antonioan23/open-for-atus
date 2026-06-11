@@ -1,8 +1,8 @@
-import { Npm } from "@open-for-atus/core/npm"
+import { Npm } from "@hostclube/core/npm"
 import type { InstanceContext } from "../project/instance-context"
 import { Filesystem } from "@/util/filesystem"
 import { Process } from "@/util/process"
-import { which } from "@open-for-atus/core/util/which"
+import { which } from "@hostclube/core/util/which"
 
 export interface Context extends Pick<InstanceContext, "directory" | "worktree"> {
   experimentalOxfmt: boolean

@@ -1,1 +1,1 @@
-export * from "@open-for-atus/tui/prompt/display"
+export * from "@hostclube/tui/prompt/display"

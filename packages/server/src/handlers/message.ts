@@ -1,5 +1,5 @@
-import { SessionMessage } from "@open-for-atus/core/session/message"
-import { SessionV2 } from "@open-for-atus/core/session"
+import { SessionMessage } from "@hostclube/core/session/message"
+import { SessionV2 } from "@hostclube/core/session"
 import { Effect, Schema } from "effect"
 import { HttpApiBuilder } from "effect/unstable/httpapi"
 import { Api } from "../api"

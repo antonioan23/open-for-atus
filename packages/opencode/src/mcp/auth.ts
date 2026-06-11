@@ -1,10 +1,10 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import path from "path"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
-import { Global } from "@open-for-atus/core/global"
+import { serviceUse } from "@hostclube/core/effect/service-use"
+import { Global } from "@hostclube/core/global"
 import { Effect, Layer, Context, Option, Schema } from "effect"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { EffectFlock } from "@open-for-atus/core/util/effect-flock"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { EffectFlock } from "@hostclube/core/util/effect-flock"
 
 export const Tokens = Schema.Struct({
   accessToken: Schema.mutableKey(Schema.String),
@@ -53,7 +53,7 @@ export interface Interface {
   readonly isTokenExpired: (mcpName: string) => Effect.Effect<boolean | null>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/McpAuth") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/McpAuth") {}
 
 export const use = serviceUse(Service)
 

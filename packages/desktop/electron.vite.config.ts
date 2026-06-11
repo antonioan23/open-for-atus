@@ -1,6 +1,6 @@
 import { sentryVitePlugin } from "@sentry/vite-plugin"
 import { defineConfig } from "electron-vite"
-import appPlugin from "@open-for-atus/app/vite"
+import appPlugin from "@hostclube/app/vite"
 import * as fs from "node:fs/promises"
 
 const ATUS_SERVER_DIST = "../open-for-atus/dist/node"

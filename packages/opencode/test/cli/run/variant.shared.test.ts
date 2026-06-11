@@ -1,9 +1,9 @@
 import path from "path"
 import { NodeFileSystem } from "@effect/platform-node"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { describe, expect, test } from "bun:test"
 import { Effect, FileSystem, Layer } from "effect"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 import {
   createVariantRuntime,
   cycleVariant,

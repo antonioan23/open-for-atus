@@ -1,6 +1,6 @@
 import { Component, For, Show } from "solid-js"
-import { Icon } from "@open-for-atus/ui/icon"
-import { Tooltip } from "@open-for-atus/ui/tooltip"
+import { Icon } from "@hostclube/ui/icon"
+import { Tooltip } from "@hostclube/ui/tooltip"
 import type { ImageAttachmentPart } from "@/context/prompt"
 
 type PromptImageAttachmentsProps = {

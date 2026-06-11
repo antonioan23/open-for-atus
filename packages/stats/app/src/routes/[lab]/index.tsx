@@ -5,8 +5,8 @@ import {
   type LabUsageModelEntry,
   type ModelUsagePoint,
   type StatsLabData,
-} from "@open-for-atus/stats-core/domain/home"
-import { runtime } from "@open-for-atus/stats-core/runtime"
+} from "@hostclube/stats-core/domain/home"
+import { runtime } from "@hostclube/stats-core/runtime"
 import { createAsync, query, useParams } from "@solidjs/router"
 import { createMemo, createSignal, For, onMount, Show, type JSX } from "solid-js"
 import { getRequestEvent } from "solid-js/web"

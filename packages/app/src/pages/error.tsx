@@ -1,12 +1,12 @@
-import { TextField } from "@open-for-atus/ui/text-field"
+import { TextField } from "@hostclube/ui/text-field"
 import * as Sentry from "@sentry/solid"
-import { Logo } from "@open-for-atus/ui/logo"
-import { Button } from "@open-for-atus/ui/button"
+import { Logo } from "@hostclube/ui/logo"
+import { Button } from "@hostclube/ui/button"
 import { Component, createSignal, onMount, Show } from "solid-js"
 import { createStore } from "solid-js/store"
 import { usePlatform } from "@/context/platform"
 import { useLanguage } from "@/context/language"
-import { Icon } from "@open-for-atus/ui/icon"
+import { Icon } from "@hostclube/ui/icon"
 import { errorDescriptionKey } from "./error-description"
 
 export type InitError = {

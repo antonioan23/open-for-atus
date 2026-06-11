@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test"
-import { SessionV1 } from "@open-for-atus/core/v1/session"
-import { Ripgrep } from "@open-for-atus/core/ripgrep"
+import { SessionV1 } from "@hostclube/core/v1/session"
+import { Ripgrep } from "@hostclube/core/ripgrep"
 import { Effect, Layer } from "effect"
 import { Session } from "@/session/session"
 import { SessionPrompt } from "../../src/session/prompt"

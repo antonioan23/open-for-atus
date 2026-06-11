@@ -1,4 +1,4 @@
-import { Resource } from "@open-for-atus/console-resource"
+import { Resource } from "@hostclube/console-resource"
 
 async function login() {
   const url = Resource.SALESFORCE_INSTANCE_URL.value.replace(/\/$/, "")

@@ -1,6 +1,6 @@
-import { Location } from "@open-for-atus/core/location"
-import { Project } from "@open-for-atus/core/project"
-import { AbsolutePath } from "@open-for-atus/core/schema"
+import { Location } from "@hostclube/core/location"
+import { Project } from "@hostclube/core/project"
+import { AbsolutePath } from "@hostclube/core/schema"
 
 export function location(ref: Location.Ref, input: { projectDirectory?: AbsolutePath; vcs?: Project.Vcs } = {}) {
   return {

@@ -1,5 +1,5 @@
-import { createSimpleContext } from "@open-for-atus/ui/context"
-import { checksum } from "@open-for-atus/core/util/encode"
+import { createSimpleContext } from "@hostclube/ui/context"
+import { checksum } from "@hostclube/core/util/encode"
 import { useParams, useSearchParams } from "@solidjs/router"
 import { batch, createMemo, createRoot, getOwner, onCleanup } from "solid-js"
 import { createStore, type SetStoreFunction } from "solid-js/store"

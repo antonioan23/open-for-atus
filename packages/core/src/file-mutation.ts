@@ -63,7 +63,7 @@ export interface Interface {
   readonly remove: (input: RemoveInput) => Effect.Effect<RemoveResult, FSUtil.Error>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/FileMutation") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/FileMutation") {}
 
 /**
  * Serialize file changes by canonical target. Conditional writes compare and

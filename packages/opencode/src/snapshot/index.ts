@@ -1,14 +1,14 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { Cause, Duration, Effect, Layer, Schedule, Schema, Semaphore, Context } from "effect"
 import { ChildProcess, ChildProcessSpawner } from "effect/unstable/process"
 import { formatPatch, structuredPatch } from "diff"
 import path from "path"
-import { AppProcess } from "@open-for-atus/core/process"
+import { AppProcess } from "@hostclube/core/process"
 import { InstanceState } from "@/effect/instance-state"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { Hash } from "@open-for-atus/core/util/hash"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { Hash } from "@hostclube/core/util/hash"
 import { Config } from "@/config/config"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 
 export const Patch = Schema.Struct({
   hash: Schema.String,
@@ -52,7 +52,7 @@ export interface Interface {
   readonly diffFull: (from: string, to: string) => Effect.Effect<FileDiff[]>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Snapshot") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Snapshot") {}
 
 export const layer: Layer.Layer<Service, never, FSUtil.Service | AppProcess.Service | Config.Service> = Layer.effect(
   Service,

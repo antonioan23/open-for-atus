@@ -85,7 +85,7 @@ export interface Interface {
   }
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/Catalog") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/Catalog") {}
 
 enableMapSet()
 

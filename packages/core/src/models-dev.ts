@@ -122,7 +122,7 @@ export interface Interface {
   readonly refresh: (force?: boolean) => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/ModelsDev") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/ModelsDev") {}
 
 export const layer = Layer.effect(
   Service,

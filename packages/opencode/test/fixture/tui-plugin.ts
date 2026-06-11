@@ -1,6 +1,6 @@
-import { createOpencodeClient } from "@open-for-atus/sdk/v2"
+import { createOpencodeClient } from "@hostclube/sdk/v2"
 import { RGBA, type CliRenderer } from "@opentui/core"
-import type { HostPluginApi } from "@open-for-atus/tui/plugin/slots"
+import type { HostPluginApi } from "@hostclube/tui/plugin/slots"
 import { createTuiResolvedConfig } from "./tui-runtime"
 
 type Count = {

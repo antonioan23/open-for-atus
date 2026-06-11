@@ -1,5 +1,5 @@
-import type { NamedError } from "@open-for-atus/core/util/error"
-import { SessionV1 } from "@open-for-atus/core/v1/session"
+import type { NamedError } from "@hostclube/core/util/error"
+import { SessionV1 } from "@hostclube/core/v1/session"
 import { Cause, Clock, Duration, Effect, Schedule } from "effect"
 import { MessageV2 } from "./message-v2"
 import { iife } from "@/util/iife"

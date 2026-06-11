@@ -1,4 +1,4 @@
-import type { TuiPluginApi, TuiRouteDefinition } from "@open-for-atus/plugin/tui"
+import type { TuiPluginApi, TuiRouteDefinition } from "@hostclube/plugin/tui"
 import { createSignal } from "solid-js"
 
 type RouteEntry = {

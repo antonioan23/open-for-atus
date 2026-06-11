@@ -1,8 +1,8 @@
 import { describe, expect, mock } from "bun:test"
 import { Effect } from "effect"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { CoherePlugin } from "@open-for-atus/core/plugin/provider/cohere"
+import { ModelV2 } from "@hostclube/core/model"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { CoherePlugin } from "@hostclube/core/plugin/provider/cohere"
 import { fakeSelectorSdk, it, model } from "./provider-helper"
 
 const cohereOptions: Record<string, any>[] = []

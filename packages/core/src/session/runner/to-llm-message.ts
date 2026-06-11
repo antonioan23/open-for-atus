@@ -6,7 +6,7 @@ import {
   type ContentPart,
   type Model,
   type ProviderMetadata,
-} from "@open-for-atus/llm"
+} from "@hostclube/llm"
 import { SessionMessage } from "../message"
 import type { FileAttachment } from "../prompt"
 
@@ -144,6 +144,6 @@ ${message.recent}
   }
 }
 
-/** Translate projected V2 Session history into canonical @open-for-atus/llm context. */
+/** Translate projected V2 Session history into canonical @hostclube/llm context. */
 export const toLLMMessages = (messages: readonly SessionMessage.Message[], model: Model) =>
   messages.flatMap((message) => toLLMMessage(message, model))

@@ -1,5 +1,5 @@
-import { ModelV2 } from "@open-for-atus/core/model"
-import { Location } from "@open-for-atus/core/location"
+import { ModelV2 } from "@hostclube/core/model"
+import { Location } from "@hostclube/core/location"
 import { Schema } from "effect"
 import { HttpApiEndpoint, HttpApiGroup, OpenApi } from "effect/unstable/httpapi"
 import { ServiceUnavailableError } from "../errors"

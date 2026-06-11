@@ -1,4 +1,4 @@
-import type { AgentPart as MessageAgentPart, FilePart, Part, TextPart } from "@open-for-atus/sdk/v2"
+import type { AgentPart as MessageAgentPart, FilePart, Part, TextPart } from "@hostclube/sdk/v2"
 import type { AgentPart, FileAttachmentPart, ImageAttachmentPart, Prompt } from "@/context/prompt"
 
 type Inline =

@@ -3,8 +3,8 @@ import fs from "fs/promises"
 import { spawn } from "child_process"
 import path from "path"
 import os from "os"
-import { Flock } from "@open-for-atus/core/util/flock"
-import { Hash } from "@open-for-atus/core/util/hash"
+import { Flock } from "@hostclube/core/util/flock"
+import { Hash } from "@hostclube/core/util/hash"
 
 type Msg = {
   key: string

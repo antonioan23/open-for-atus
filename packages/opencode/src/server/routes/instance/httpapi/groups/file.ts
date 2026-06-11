@@ -1,5 +1,5 @@
-import { FileSystem } from "@open-for-atus/core/filesystem"
-import { NonNegativeInt } from "@open-for-atus/core/schema"
+import { FileSystem } from "@hostclube/core/filesystem"
+import { NonNegativeInt } from "@hostclube/core/schema"
 import { LSP } from "@/lsp/lsp"
 import { Schema } from "effect"
 import { HttpApi, HttpApiEndpoint, HttpApiGroup, OpenApi } from "effect/unstable/httpapi"

@@ -87,7 +87,7 @@ export interface Interface {
   ) => Effect.Effect<HookInput<Name> & HookOutput<Name>>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/Plugin") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/Plugin") {}
 
 export const layer = Layer.effect(
   Service,

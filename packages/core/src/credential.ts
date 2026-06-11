@@ -99,7 +99,7 @@ export interface Interface {
   readonly forConnector: (connectorID: ConnectorSchema.ID) => Effect.Effect<Info[]>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/Credential") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/Credential") {}
 
 export const legacyImportLayer = Layer.effectDiscard(
   Effect.gen(function* () {

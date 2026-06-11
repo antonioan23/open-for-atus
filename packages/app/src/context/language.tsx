@@ -1,10 +1,10 @@
 import * as i18n from "@solid-primitives/i18n"
 import { createEffect, createMemo, createResource } from "solid-js"
 import { createStore } from "solid-js/store"
-import { createSimpleContext } from "@open-for-atus/ui/context"
+import { createSimpleContext } from "@hostclube/ui/context"
 import { Persist, persisted } from "@/utils/persist"
 import { dict as en } from "@/i18n/en"
-import { dict as uiEn } from "@open-for-atus/ui/i18n/en"
+import { dict as uiEn } from "@hostclube/ui/i18n/en"
 
 export type Locale =
   | "en"
@@ -104,23 +104,23 @@ const merge = (app: Promise<Source>, ui: Promise<Source>) =>
   Promise.all([app, ui]).then(([a, b]) => ({ ...base, ...i18n.flatten({ ...a.dict, ...b.dict }) }) as Dictionary)
 
 const loaders: Record<Exclude<Locale, "en">, () => Promise<Dictionary>> = {
-  zh: () => merge(import("@/i18n/zh"), import("@open-for-atus/ui/i18n/zh")),
-  zht: () => merge(import("@/i18n/zht"), import("@open-for-atus/ui/i18n/zht")),
-  ko: () => merge(import("@/i18n/ko"), import("@open-for-atus/ui/i18n/ko")),
-  de: () => merge(import("@/i18n/de"), import("@open-for-atus/ui/i18n/de")),
-  es: () => merge(import("@/i18n/es"), import("@open-for-atus/ui/i18n/es")),
-  fr: () => merge(import("@/i18n/fr"), import("@open-for-atus/ui/i18n/fr")),
-  da: () => merge(import("@/i18n/da"), import("@open-for-atus/ui/i18n/da")),
-  ja: () => merge(import("@/i18n/ja"), import("@open-for-atus/ui/i18n/ja")),
-  pl: () => merge(import("@/i18n/pl"), import("@open-for-atus/ui/i18n/pl")),
-  ru: () => merge(import("@/i18n/ru"), import("@open-for-atus/ui/i18n/ru")),
-  uk: () => merge(import("@/i18n/uk"), import("@open-for-atus/ui/i18n/uk")),
-  ar: () => merge(import("@/i18n/ar"), import("@open-for-atus/ui/i18n/ar")),
-  no: () => merge(import("@/i18n/no"), import("@open-for-atus/ui/i18n/no")),
-  br: () => merge(import("@/i18n/br"), import("@open-for-atus/ui/i18n/br")),
-  th: () => merge(import("@/i18n/th"), import("@open-for-atus/ui/i18n/th")),
-  bs: () => merge(import("@/i18n/bs"), import("@open-for-atus/ui/i18n/bs")),
-  tr: () => merge(import("@/i18n/tr"), import("@open-for-atus/ui/i18n/tr")),
+  zh: () => merge(import("@/i18n/zh"), import("@hostclube/ui/i18n/zh")),
+  zht: () => merge(import("@/i18n/zht"), import("@hostclube/ui/i18n/zht")),
+  ko: () => merge(import("@/i18n/ko"), import("@hostclube/ui/i18n/ko")),
+  de: () => merge(import("@/i18n/de"), import("@hostclube/ui/i18n/de")),
+  es: () => merge(import("@/i18n/es"), import("@hostclube/ui/i18n/es")),
+  fr: () => merge(import("@/i18n/fr"), import("@hostclube/ui/i18n/fr")),
+  da: () => merge(import("@/i18n/da"), import("@hostclube/ui/i18n/da")),
+  ja: () => merge(import("@/i18n/ja"), import("@hostclube/ui/i18n/ja")),
+  pl: () => merge(import("@/i18n/pl"), import("@hostclube/ui/i18n/pl")),
+  ru: () => merge(import("@/i18n/ru"), import("@hostclube/ui/i18n/ru")),
+  uk: () => merge(import("@/i18n/uk"), import("@hostclube/ui/i18n/uk")),
+  ar: () => merge(import("@/i18n/ar"), import("@hostclube/ui/i18n/ar")),
+  no: () => merge(import("@/i18n/no"), import("@hostclube/ui/i18n/no")),
+  br: () => merge(import("@/i18n/br"), import("@hostclube/ui/i18n/br")),
+  th: () => merge(import("@/i18n/th"), import("@hostclube/ui/i18n/th")),
+  bs: () => merge(import("@/i18n/bs"), import("@hostclube/ui/i18n/bs")),
+  tr: () => merge(import("@/i18n/tr"), import("@hostclube/ui/i18n/tr")),
 }
 
 function loadDict(locale: Locale) {

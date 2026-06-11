@@ -1,5 +1,5 @@
 import { App } from "@slack/bolt"
-import { createOpencode, type ToolPart } from "@open-for-atus/sdk"
+import { createOpencode, type ToolPart } from "@hostclube/sdk"
 
 const app = new App({
   token: process.env.SLACK_BOT_TOKEN,

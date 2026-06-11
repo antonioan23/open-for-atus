@@ -1,5 +1,5 @@
-import { Connector } from "@open-for-atus/core/connector"
-import { Location } from "@open-for-atus/core/location"
+import { Connector } from "@hostclube/core/connector"
+import { Location } from "@hostclube/core/location"
 import { Schema } from "effect"
 import { HttpApiEndpoint, HttpApiGroup, HttpApiSchema, OpenApi } from "effect/unstable/httpapi"
 import { InvalidRequestError } from "../errors"

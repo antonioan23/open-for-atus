@@ -1,6 +1,6 @@
 import { Context } from "effect"
 import type { InstanceContext } from "@/project/instance-context"
-import type { WorkspaceV2 } from "@open-for-atus/core/workspace"
+import type { WorkspaceV2 } from "@hostclube/core/workspace"
 
 export const InstanceRef = Context.Reference<InstanceContext | undefined>("~open-for-atus/InstanceRef", {
   defaultValue: () => undefined,

@@ -1,7 +1,7 @@
 import path from "path"
 import { pathToFileURL } from "url"
 import { Effect, Schema } from "effect"
-import { Ripgrep } from "@open-for-atus/core/ripgrep"
+import { Ripgrep } from "@hostclube/core/ripgrep"
 import { Skill } from "../skill"
 import * as Tool from "./tool"
 import DESCRIPTION from "./skill.txt"

@@ -9,17 +9,17 @@ import type {
   TuiAttentionSoundName,
   TuiAttentionSoundPack,
   TuiAttentionSoundPackInfo,
-} from "@open-for-atus/plugin/tui"
+} from "@hostclube/plugin/tui"
 import { AttentionSoundName, type TuiConfig } from "./config"
 import { Schema } from "effect"
 import stripAnsi from "strip-ansi"
 import * as TuiAudio from "./audio"
-import defaultSoundPath from "@open-for-atus/ui/audio/bip-bop-01.mp3" with { type: "file" }
-import questionSoundPath from "@open-for-atus/ui/audio/bip-bop-03.mp3" with { type: "file" }
-import permissionSoundPath from "@open-for-atus/ui/audio/staplebops-06.mp3" with { type: "file" }
-import errorSoundPath from "@open-for-atus/ui/audio/nope-03.mp3" with { type: "file" }
-import doneSoundPath from "@open-for-atus/ui/audio/bip-bop-01.mp3" with { type: "file" }
-import subagentDoneSoundPath from "@open-for-atus/ui/audio/yup-01.mp3" with { type: "file" }
+import defaultSoundPath from "@hostclube/ui/audio/bip-bop-01.mp3" with { type: "file" }
+import questionSoundPath from "@hostclube/ui/audio/bip-bop-03.mp3" with { type: "file" }
+import permissionSoundPath from "@hostclube/ui/audio/staplebops-06.mp3" with { type: "file" }
+import errorSoundPath from "@hostclube/ui/audio/nope-03.mp3" with { type: "file" }
+import doneSoundPath from "@hostclube/ui/audio/bip-bop-01.mp3" with { type: "file" }
+import subagentDoneSoundPath from "@hostclube/ui/audio/yup-01.mp3" with { type: "file" }
 
 type FocusState = "unknown" | "focused" | "blurred"
 

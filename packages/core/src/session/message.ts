@@ -1,7 +1,7 @@
 export * as SessionMessage from "./message"
 
 import { Schema } from "effect"
-import { ProviderMetadata, ToolContent } from "@open-for-atus/llm"
+import { ProviderMetadata, ToolContent } from "@hostclube/llm"
 import { ModelV2 } from "../model"
 import { V2Schema } from "../v2-schema"
 import { SessionEvent } from "./event"

@@ -1,1 +1,1 @@
-export * from "@open-for-atus/tui/util/record"
+export * from "@hostclube/tui/util/record"

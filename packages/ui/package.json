@@ -1,5 +1,5 @@
 {
-  "name": "@open-for-atus/ui",
+  "name": "@hostclube/ui",
   "version": "1.17.3",
   "type": "module",
   "license": "MIT",
@@ -49,8 +49,8 @@
   },
   "dependencies": {
     "@kobalte/core": "catalog:",
-    "@open-for-atus/core": "workspace:*",
-    "@open-for-atus/sdk": "workspace:*",
+    "@hostclube/core": "workspace:*",
+    "@hostclube/sdk": "workspace:*",
     "@pierre/diffs": "catalog:",
     "@shikijs/transformers": "3.9.2",
     "@solid-primitives/bounds": "0.1.3",

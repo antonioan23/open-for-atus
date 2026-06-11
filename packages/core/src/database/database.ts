@@ -1,6 +1,6 @@
 export * as Database from "./database"
 
-import { EffectDrizzleSqlite } from "@open-for-atus/effect-drizzle-sqlite"
+import { EffectDrizzleSqlite } from "@hostclube/effect-drizzle-sqlite"
 import { layer as sqliteLayer } from "#sqlite"
 import { Context, Effect, Layer } from "effect"
 import { Global } from "../global"
@@ -17,7 +17,7 @@ export interface Interface {
   db: DatabaseShape
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/storage/Database") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/storage/Database") {}
 
 export const layer = Layer.effect(
   Service,

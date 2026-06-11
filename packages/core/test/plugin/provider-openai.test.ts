@@ -1,11 +1,11 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { Connector } from "@open-for-atus/core/connector"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { OpenAIPlugin } from "@open-for-atus/core/plugin/provider/openai"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { Connector } from "@hostclube/core/connector"
+import { ModelV2 } from "@hostclube/core/model"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { OpenAIPlugin } from "@hostclube/core/plugin/provider/openai"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { fakeSelectorSdk, it, model, provider } from "./provider-helper"
 
 function add(plugin: PluginV2.Interface, connectors: Connector.Interface) {

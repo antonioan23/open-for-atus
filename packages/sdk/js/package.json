@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@open-for-atus/sdk",
+  "name": "@hostclube/sdk",
   "version": "1.17.3",
   "type": "module",
   "license": "MIT",

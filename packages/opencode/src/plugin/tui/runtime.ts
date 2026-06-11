@@ -10,12 +10,12 @@ import {
   type TuiPluginStatus,
   type TuiSlotPlugin,
   type TuiTheme,
-} from "@open-for-atus/plugin/tui"
+} from "@hostclube/plugin/tui"
 import path from "path"
 import { fileURLToPath } from "url"
 import { TuiConfig } from "@/config/tui"
-import { errorData, errorMessage } from "@open-for-atus/tui/util/error"
-import { isRecord } from "@open-for-atus/tui/util/record"
+import { errorData, errorMessage } from "@hostclube/tui/util/error"
+import { isRecord } from "@hostclube/tui/util/record"
 import { resolveHostAttentionSoundPaths } from "@/config/tui-host-attention"
 import {
   readPackageThemes,
@@ -28,20 +28,20 @@ import {
 import { PluginLoader } from "@/plugin/loader"
 import { PluginMeta } from "@/plugin/meta"
 import { installPlugin as installModulePlugin, patchPluginConfig, readPluginManifest } from "@/plugin/install"
-import { hasTheme, upsertTheme } from "@open-for-atus/tui/context/theme"
-import { Global } from "@open-for-atus/core/global"
+import { hasTheme, upsertTheme } from "@hostclube/tui/context/theme"
+import { Global } from "@hostclube/core/global"
 import { Filesystem } from "@/util/filesystem"
 import { Process } from "@/util/process"
-import { Flock } from "@open-for-atus/core/util/flock"
-import { Flag } from "@open-for-atus/core/flag/flag"
+import { Flock } from "@hostclube/core/util/flock"
+import { Flag } from "@hostclube/core/flag/flag"
 import { internalTuiPlugins, type InternalTuiPlugin } from "./internal"
-import type { HostPluginApi, HostSlots } from "@open-for-atus/tui/plugin/slots"
+import type { HostPluginApi, HostSlots } from "@hostclube/tui/plugin/slots"
 import { ConfigPlugin } from "@/config/plugin"
-import { ConfigPluginV1 } from "@open-for-atus/core/v1/config/plugin"
-import { createCommandShim } from "@open-for-atus/tui/plugin/command-shim"
+import { ConfigPluginV1 } from "@hostclube/core/v1/config/plugin"
+import { createCommandShim } from "@hostclube/tui/plugin/command-shim"
 import { RuntimeFlags } from "@/effect/runtime-flags"
 import { Effect } from "effect"
-import { createPluginRuntime, type PluginRuntime, type TuiPluginHost } from "@open-for-atus/tui/plugin/runtime"
+import { createPluginRuntime, type PluginRuntime, type TuiPluginHost } from "@hostclube/tui/plugin/runtime"
 
 ensureRuntimePluginSupport({ additional: keymapRuntimeModules })
 

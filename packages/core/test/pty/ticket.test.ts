@@ -1,8 +1,8 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { PtyID } from "@open-for-atus/core/pty/schema"
-import { PtyTicket } from "@open-for-atus/core/pty/ticket"
-import { WorkspaceV2 } from "@open-for-atus/core/workspace"
+import { PtyID } from "@hostclube/core/pty/schema"
+import { PtyTicket } from "@hostclube/core/pty/ticket"
+import { WorkspaceV2 } from "@hostclube/core/workspace"
 import { testEffect } from "../lib/effect"
 
 const it = testEffect(PtyTicket.layer)

@@ -1,6 +1,6 @@
-import { DataProvider } from "@open-for-atus/ui/context"
+import { DataProvider } from "@hostclube/ui/context"
 import { showToast } from "@/utils/toast"
-import { base64Encode } from "@open-for-atus/core/util/encode"
+import { base64Encode } from "@hostclube/core/util/encode"
 import { useLocation, useNavigate, useParams } from "@solidjs/router"
 import { createEffect, createMemo, createResource, type ParentProps, Show } from "solid-js"
 import { useLanguage } from "@/context/language"

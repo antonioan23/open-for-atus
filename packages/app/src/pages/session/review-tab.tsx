@@ -1,12 +1,12 @@
 import { createEffect, onCleanup, type JSX } from "solid-js"
 import { makeEventListener } from "@solid-primitives/event-listener"
-import type { SnapshotFileDiff, VcsFileDiff } from "@open-for-atus/sdk/v2"
-import { SessionReview } from "@open-for-atus/ui/session-review"
+import type { SnapshotFileDiff, VcsFileDiff } from "@hostclube/sdk/v2"
+import { SessionReview } from "@hostclube/ui/session-review"
 import type {
   SessionReviewCommentActions,
   SessionReviewCommentDelete,
   SessionReviewCommentUpdate,
-} from "@open-for-atus/ui/session-review"
+} from "@hostclube/ui/session-review"
 import type { SelectedLineRange } from "@/context/file"
 import { useSDK } from "@/context/sdk"
 import { useLayout } from "@/context/layout"

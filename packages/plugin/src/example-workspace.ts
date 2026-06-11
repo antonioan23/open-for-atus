@@ -1,4 +1,4 @@
-import type { Plugin } from "@open-for-atus/plugin"
+import type { Plugin } from "@hostclube/plugin"
 import { mkdir, rm } from "node:fs/promises"
 
 export const FolderWorkspacePlugin: Plugin = async ({ experimental_workspace }) => {

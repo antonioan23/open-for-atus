@@ -2,7 +2,7 @@
 
 import path from "path"
 import { pathToFileURL } from "bun"
-import { createOpencode } from "@open-for-atus/sdk"
+import { createOpencode } from "@hostclube/sdk"
 import { parseArgs } from "util"
 
 async function main() {

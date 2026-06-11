@@ -1,8 +1,8 @@
 import { Effect } from "effect"
-import { Fff } from "@open-for-atus/core/filesystem/fff.bun"
+import { Fff } from "@hostclube/core/filesystem/fff.bun"
 import { AppRuntime } from "@/effect/app-runtime"
-import { FileSystem } from "@open-for-atus/core/filesystem"
-import { AbsolutePath } from "@open-for-atus/core/schema"
+import { FileSystem } from "@hostclube/core/filesystem"
+import { AbsolutePath } from "@hostclube/core/schema"
 import { InstanceStore } from "@/project/instance-store"
 
 const dir = AbsolutePath.make(process.cwd())

@@ -1,9 +1,9 @@
 import { describe, expect, mock } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { CerebrasPlugin } from "@open-for-atus/core/plugin/provider/cerebras"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { CerebrasPlugin } from "@hostclube/core/plugin/provider/cerebras"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { it, model } from "./provider-helper"
 
 const cerebrasOptions: Record<string, unknown>[] = []

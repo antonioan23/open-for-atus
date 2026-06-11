@@ -1,5 +1,5 @@
 /// <reference path="../env.d.ts" />
-import { tool } from "@open-for-atus/plugin"
+import { tool } from "@hostclube/plugin"
 
 const TEAM = {
   tui: ["kommander", "simonklee"],

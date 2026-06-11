@@ -1,7 +1,7 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { PermissionV1 } from "@open-for-atus/core/v1/permission"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { PermissionV1 } from "@hostclube/core/v1/permission"
 import { Image } from "@/image/image"
-import { SessionV1 } from "@open-for-atus/core/v1/session"
+import { SessionV1 } from "@hostclube/core/v1/session"
 import { Cause, Deferred, Effect, Exit, Layer, Context, Scope, Schema } from "effect"
 import * as Stream from "effect/Stream"
 import { Agent } from "@/agent/agent"
@@ -23,14 +23,14 @@ import { Question } from "@/question"
 import { errorMessage } from "@/util/error"
 import { isRecord } from "@/util/record"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { Database } from "@open-for-atus/core/database/database"
-import { SessionEvent } from "@open-for-atus/core/session/event"
-import { SessionMessage } from "@open-for-atus/core/session/message"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Database } from "@hostclube/core/database/database"
+import { SessionEvent } from "@hostclube/core/session/event"
+import { SessionMessage } from "@hostclube/core/session/message"
+import { ModelV2 } from "@hostclube/core/model"
+import { ProviderV2 } from "@hostclube/core/provider"
 import * as DateTime from "effect/DateTime"
 import { RuntimeFlags } from "@/effect/runtime-flags"
-import { ToolOutput, Usage, type LLMEvent } from "@open-for-atus/llm"
+import { ToolOutput, Usage, type LLMEvent } from "@hostclube/llm"
 
 const DOOM_LOOP_THRESHOLD = 3
 export type Result = "compact" | "stop" | "continue"
@@ -87,7 +87,7 @@ interface ProcessorContext extends Input {
 
 type StreamEvent = LLMEvent
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/SessionProcessor") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/SessionProcessor") {}
 
 export const layer = Layer.effect(
   Service,

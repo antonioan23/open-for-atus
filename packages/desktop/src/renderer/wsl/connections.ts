@@ -1,4 +1,4 @@
-import type { WslServersState } from "@open-for-atus/app/wsl/types"
+import type { WslServersState } from "@hostclube/app/wsl/types"
 
 export function readyWslConnections(state?: WslServersState) {
   return (state?.servers ?? []).flatMap((item) => {

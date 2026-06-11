@@ -1,7 +1,7 @@
 import { Match, Show, Switch, createMemo } from "solid-js"
-import { Tooltip, type TooltipProps } from "@open-for-atus/ui/tooltip"
-import { ProgressCircle } from "@open-for-atus/ui/progress-circle"
-import { Button } from "@open-for-atus/ui/button"
+import { Tooltip, type TooltipProps } from "@hostclube/ui/tooltip"
+import { ProgressCircle } from "@hostclube/ui/progress-circle"
+import { Button } from "@hostclube/ui/button"
 
 import { useFile } from "@/context/file"
 import { useLayout } from "@/context/layout"

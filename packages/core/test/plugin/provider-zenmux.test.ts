@@ -1,10 +1,10 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { ProviderPlugins } from "@open-for-atus/core/plugin/provider"
-import { ZenmuxPlugin } from "@open-for-atus/core/plugin/provider/zenmux"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { ProviderPlugins } from "@hostclube/core/plugin/provider"
+import { ZenmuxPlugin } from "@hostclube/core/plugin/provider/zenmux"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { expectPluginRegistered, it, provider } from "./provider-helper"
 
 describe("ZenmuxPlugin", () => {

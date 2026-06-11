@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { Location } from "@open-for-atus/core/location"
-import { Project } from "@open-for-atus/core/project"
-import { AbsolutePath } from "@open-for-atus/core/schema"
-import { WorkspaceV2 } from "@open-for-atus/core/workspace"
+import { Location } from "@hostclube/core/location"
+import { Project } from "@hostclube/core/project"
+import { AbsolutePath } from "@hostclube/core/schema"
+import { WorkspaceV2 } from "@hostclube/core/workspace"
 import { testEffect } from "./lib/effect"
 
 const workspaceID = WorkspaceV2.ID.make("wrk_test")

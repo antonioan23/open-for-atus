@@ -1,5 +1,5 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { AppProcess } from "@open-for-atus/core/process"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { AppProcess } from "@hostclube/core/process"
 import { Effect, Layer, Context, Stream } from "effect"
 import { ChildProcess } from "effect/unstable/process"
 
@@ -98,7 +98,7 @@ const kind = (code: string): Kind => {
   return "modified"
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Git") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Git") {}
 
 export const layer = Layer.effect(
   Service,

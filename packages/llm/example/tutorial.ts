@@ -1,7 +1,7 @@
 import { Config, Effect, Formatter, Layer, Schema, Stream } from "effect"
-import { LLM, LLMClient, Message, ProviderID, Tool, ToolRuntime } from "@open-for-atus/llm"
-import { Route, Auth, Endpoint, Framing, Protocol, RequestExecutor, WebSocketExecutor } from "@open-for-atus/llm/route"
-import { OpenAI } from "@open-for-atus/llm/providers"
+import { LLM, LLMClient, Message, ProviderID, Tool, ToolRuntime } from "@hostclube/llm"
+import { Route, Auth, Endpoint, Framing, Protocol, RequestExecutor, WebSocketExecutor } from "@hostclube/llm/route"
+import { OpenAI } from "@hostclube/llm/providers"
 
 /**
  * A runnable walkthrough of the LLM package use-site API.

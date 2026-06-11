@@ -1,15 +1,15 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { llmClient } from "@open-for-atus/core/effect/layer-node-platform"
-import { PermissionV1 } from "@open-for-atus/core/v1/permission"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { llmClient } from "@hostclube/core/effect/layer-node-platform"
+import { PermissionV1 } from "@hostclube/core/v1/permission"
 import { Provider } from "@/provider/provider"
-import { SessionV1 } from "@open-for-atus/core/v1/session"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { SessionV1 } from "@hostclube/core/v1/session"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { Context, Effect, Layer } from "effect"
 import * as Stream from "effect/Stream"
 import { streamText, wrapLanguageModel, type ModelMessage, type Tool } from "ai"
-import type { LLMEvent } from "@open-for-atus/llm"
-import { LLMClient, RequestExecutor, WebSocketExecutor } from "@open-for-atus/llm/route"
-import type { LLMClientService } from "@open-for-atus/llm/route"
+import type { LLMEvent } from "@hostclube/llm"
+import { LLMClient, RequestExecutor, WebSocketExecutor } from "@hostclube/llm/route"
+import type { LLMClientService } from "@hostclube/llm/route"
 import { GitLabWorkflowLanguageModel } from "gitlab-ai-provider"
 import { ProviderTransform } from "@/provider/transform"
 import { Config } from "@/config/config"
@@ -18,7 +18,7 @@ import type { MessageV2 } from "./message-v2"
 import { Plugin } from "@/plugin"
 import { Permission } from "@/permission"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import { Wildcard } from "@/util/wildcard"
 import { SessionID } from "@/session/schema"
 import { Auth } from "@/auth"
@@ -55,7 +55,7 @@ export interface Interface {
   readonly stream: (input: StreamInput) => Stream.Stream<LLMEvent, unknown>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/LLM") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/LLM") {}
 
 export const use = serviceUse(Service)
 
@@ -221,7 +221,7 @@ const live: Layer.Layer<
           })
         : undefined
 
-      // Runtime seam: native is an opt-in adapter over @open-for-atus/llm. It
+      // Runtime seam: native is an opt-in adapter over @hostclube/llm. It
       // either returns a ready LLMEvent stream or a concrete fallback reason.
       if (flags.experimentalNativeLlm) {
         const native = LLMNativeRuntime.stream({

@@ -1,10 +1,10 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { InstanceState } from "@/effect/instance-state"
 import { SessionID } from "./schema"
-import { NonNegativeInt } from "@open-for-atus/core/schema"
+import { NonNegativeInt } from "@hostclube/core/schema"
 import { Effect, Layer, Context, Schema } from "effect"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 
 export const Info = Schema.Union([
   Schema.Struct({
@@ -55,7 +55,7 @@ export interface Interface {
   readonly set: (sessionID: SessionID, status: Info) => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/SessionStatus") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/SessionStatus") {}
 
 export const layer = Layer.effect(
   Service,

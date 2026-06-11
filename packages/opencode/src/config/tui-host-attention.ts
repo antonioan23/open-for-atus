@@ -1,5 +1,5 @@
-import { TuiConfig } from "@open-for-atus/tui/config"
-import { isRecord } from "@open-for-atus/tui/util/record"
+import { TuiConfig } from "@hostclube/tui/config"
+import { isRecord } from "@hostclube/tui/util/record"
 import { Filesystem } from "@/util/filesystem"
 import { Schema } from "effect"
 

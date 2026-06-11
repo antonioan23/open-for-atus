@@ -15,8 +15,8 @@ import {
   toDefinitions,
   type JsonSchema,
   type LLMEvent,
-} from "@open-for-atus/llm"
-import type { LLMClientShape } from "@open-for-atus/llm/route"
+} from "@hostclube/llm"
+import type { LLMClientShape } from "@hostclube/llm/route"
 import { LLMNative } from "./native-request"
 
 export type RuntimeStatus =
@@ -76,7 +76,7 @@ export function stream(input: StreamInput): StreamResult {
   const current = statusWithFetch(input, fetch)
   if (current.type === "unsupported") return current
 
-  // Integration point with @open-for-atus/llm: native-request lowers session data
+  // Integration point with @hostclube/llm: native-request lowers session data
   // into an LLMRequest, then LLMClient handles route selection and transport.
   //
   // ProviderTransform.providerOptions builds AI-SDK-shaped options for the
@@ -171,7 +171,7 @@ export function nativeTools(tools: Record<string, Tool>, input: Pick<StreamInput
     Object.entries(tools).map(([name, item]) => [
       name,
       // Tool execution remains open-for-atus-owned. The native runtime only adapts
-      // the @open-for-atus/llm tool call back into the AI SDK Tool.execute shape.
+      // the @hostclube/llm tool call back into the AI SDK Tool.execute shape.
       NativeTool.make({
         description: item.description ?? "",
         jsonSchema: nativeSchema(item.inputSchema),

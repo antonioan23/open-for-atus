@@ -1,10 +1,10 @@
 import path from "path"
 import { fileURLToPath } from "url"
 
-import { Flag } from "@open-for-atus/core/flag/flag"
-import { Global } from "@open-for-atus/core/global"
+import { Flag } from "@hostclube/core/flag/flag"
+import { Global } from "@hostclube/core/global"
 import { Filesystem } from "@/util/filesystem"
-import { Flock } from "@open-for-atus/core/util/flock"
+import { Flock } from "@hostclube/core/util/flock"
 
 import { parsePluginSpecifier, pluginSource } from "./shared"
 

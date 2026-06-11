@@ -13,8 +13,8 @@ import {
   ServerConnection,
   useCommand,
   useWslServers,
-} from "@open-for-atus/app"
-import type { UpdaterState } from "@open-for-atus/app/updater"
+} from "@hostclube/app"
+import type { UpdaterState } from "@hostclube/app/updater"
 import * as Sentry from "@sentry/solid"
 import type { AsyncStorage } from "@solid-primitives/storage"
 import { MemoryRouter } from "@solidjs/router"
@@ -26,8 +26,8 @@ import { initializationData, initializationReady } from "./initialization"
 import { resetZoom, setPinchZoomEnabled, webviewZoom, zoomIn, zoomOut } from "./webview-zoom"
 import { availableStartupServer, readyWslConnections } from "./wsl/connections"
 import "./styles.css"
-import { Splash } from "@open-for-atus/ui/logo"
-import { useTheme } from "@open-for-atus/ui/theme/context"
+import { Splash } from "@hostclube/ui/logo"
+import { useTheme } from "@hostclube/ui/theme/context"
 
 const root = document.getElementById("root")
 if (import.meta.env.DEV && !(root instanceof HTMLElement)) {

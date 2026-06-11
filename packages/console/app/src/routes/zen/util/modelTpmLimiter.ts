@@ -1,5 +1,5 @@
-import { and, Database, eq, inArray, sql } from "@open-for-atus/console-core/drizzle/index.js"
-import { ModelTpmRateLimitTable } from "@open-for-atus/console-core/schema/ip.sql.js"
+import { and, Database, eq, inArray, sql } from "@hostclube/console-core/drizzle/index.js"
+import { ModelTpmRateLimitTable } from "@hostclube/console-core/schema/ip.sql.js"
 import { UsageInfo } from "./provider/provider"
 
 export function createModelTpmLimiter(providers: { id: string; model: string; tpmLimit?: number }[]) {

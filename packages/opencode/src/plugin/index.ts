@@ -1,17 +1,17 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import type {
   Hooks,
   PluginInput,
   Plugin as PluginInstance,
   PluginModule,
   WorkspaceAdapter as PluginWorkspaceAdapter,
-} from "@open-for-atus/plugin"
+} from "@hostclube/plugin"
 import { Config } from "@/config/config"
-import { createOpencodeClient } from "@open-for-atus/sdk"
+import { createOpencodeClient } from "@hostclube/sdk"
 import { ServerAuth } from "@/server/auth"
 import { CodexAuthPlugin } from "./openai/codex"
 import { Session } from "@/session/session"
-import { NamedError } from "@open-for-atus/core/util/error"
+import { NamedError } from "@hostclube/core/util/error"
 import { CopilotAuthPlugin } from "./github-copilot/copilot"
 import { gitlabAuthPlugin as GitlabAuthPlugin } from "open-for-atus-gitlab-auth"
 import { PoeAuthPlugin } from "open-for-atus-poe-auth"
@@ -29,7 +29,7 @@ import { registerAdapter } from "@/control-plane/adapters"
 import type { WorkspaceAdapter } from "@/control-plane/types"
 import { RuntimeFlags } from "@/effect/runtime-flags"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { InstallationChannel } from "@open-for-atus/core/installation/version"
+import { InstallationChannel } from "@hostclube/core/installation/version"
 
 type State = {
   hooks: Hooks[]
@@ -54,7 +54,7 @@ export interface Interface {
   readonly init: () => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Plugin") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Plugin") {}
 
 export function experimentalWebSocketsEnabled(input: { enabled: boolean; channel?: string }) {
   return input.enabled || ["local", "dev", "beta"].includes(input.channel ?? InstallationChannel)

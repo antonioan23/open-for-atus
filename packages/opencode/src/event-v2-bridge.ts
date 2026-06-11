@@ -1,18 +1,18 @@
 // Opencode publish boundary for core events. Attach routed instance location
 // so direct EventV2 consumers can isolate directory/workspace streams.
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { InstanceRef, WorkspaceRef } from "@/effect/instance-ref"
 import { GlobalBus } from "@/bus/global"
-import { EventV2 } from "@open-for-atus/core/event"
-import { Location } from "@open-for-atus/core/location"
-import { Project } from "@open-for-atus/core/project"
-import { AbsolutePath } from "@open-for-atus/core/schema"
-import "@open-for-atus/core/account"
-import "@open-for-atus/core/catalog"
-import "@open-for-atus/core/session/event"
+import { EventV2 } from "@hostclube/core/event"
+import { Location } from "@hostclube/core/location"
+import { Project } from "@hostclube/core/project"
+import { AbsolutePath } from "@hostclube/core/schema"
+import "@hostclube/core/account"
+import "@hostclube/core/catalog"
+import "@hostclube/core/session/event"
 import { Context, Effect, Layer } from "effect"
 
-export class Service extends Context.Service<Service, EventV2.Interface>()("@open-for-atus/EventV2Bridge") {}
+export class Service extends Context.Service<Service, EventV2.Interface>()("@hostclube/EventV2Bridge") {}
 
 export const layer = Layer.effect(
   Service,

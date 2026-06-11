@@ -1,7 +1,7 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { httpClient } from "@open-for-atus/core/effect/layer-node-platform"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { httpClient } from "@hostclube/core/effect/layer-node-platform"
 import { Cache, Clock, Duration, Effect, Layer, Option, Schema, SchemaGetter, Context } from "effect"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import {
   FetchHttpClient,
   HttpClient,
@@ -182,7 +182,7 @@ export interface Interface {
   readonly poll: (input: Login) => Effect.Effect<PollResult, AccountError>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Account") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Account") {}
 
 export const use = serviceUse(Service)
 

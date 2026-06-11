@@ -1,4 +1,4 @@
-import { Flag } from "@open-for-atus/core/flag/flag"
+import { Flag } from "@hostclube/core/flag/flag"
 import { Effect } from "effect"
 import path from "path"
 

@@ -1,5 +1,5 @@
-import { Message, Model, Part, Session, SnapshotFileDiff } from "@open-for-atus/sdk/v2"
-import { iife } from "@open-for-atus/core/util/iife"
+import { Message, Model, Part, Session, SnapshotFileDiff } from "@hostclube/sdk/v2"
+import { iife } from "@hostclube/core/util/iife"
 import z from "zod"
 import { Storage } from "./storage"
 

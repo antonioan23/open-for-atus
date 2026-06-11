@@ -1,7 +1,7 @@
 import path from "path"
 import { writeHeapSnapshot } from "node:v8"
-import { Flag } from "@open-for-atus/core/flag/flag"
-import { Global } from "@open-for-atus/core/global"
+import { Flag } from "@hostclube/core/flag/flag"
+import { Global } from "@hostclube/core/global"
 const MINUTE = 60_000
 const LIMIT = 2 * 1024 * 1024 * 1024
 

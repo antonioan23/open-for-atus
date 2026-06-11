@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { VercelPlugin } from "@open-for-atus/core/plugin/provider/vercel"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { VercelPlugin } from "@hostclube/core/plugin/provider/vercel"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { it, model, provider } from "./provider-helper"
 
 describe("VercelPlugin", () => {

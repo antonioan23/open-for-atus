@@ -1,8 +1,8 @@
 import { Component, createMemo, Show } from "solid-js"
 import { useSync } from "@/context/sync"
-import { Dialog } from "@open-for-atus/ui/dialog"
-import { List } from "@open-for-atus/ui/list"
-import { Switch } from "@open-for-atus/ui/switch"
+import { Dialog } from "@hostclube/ui/dialog"
+import { List } from "@hostclube/ui/list"
+import { Switch } from "@hostclube/ui/switch"
 import { useLanguage } from "@/context/language"
 import { useMcpToggle } from "@/context/mcp"
 

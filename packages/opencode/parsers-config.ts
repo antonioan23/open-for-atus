@@ -1,1 +1,1 @@
-export { default } from "@open-for-atus/tui/parsers-config"
+export { default } from "@hostclube/tui/parsers-config"

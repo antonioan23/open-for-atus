@@ -7,20 +7,20 @@ import { ConfigParse } from "@/config/parse"
 import * as ConfigPaths from "@/config/paths"
 import { migrateTuiConfig } from "./tui-migrate"
 import { resolveHostAttentionSoundPaths } from "./tui-host-attention"
-import { Flag } from "@open-for-atus/core/flag/flag"
-import { isRecord } from "@open-for-atus/tui/util/record"
-import { Global } from "@open-for-atus/core/global"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { Flag } from "@hostclube/core/flag/flag"
+import { isRecord } from "@hostclube/tui/util/record"
+import { Global } from "@hostclube/core/global"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { CurrentWorkingDirectory } from "./tui-cwd"
 import { ConfigPlugin } from "@/config/plugin"
-import { TuiKeybind } from "@open-for-atus/tui/config/keybind"
-import { InstallationLocal, InstallationVersion } from "@open-for-atus/core/installation/version"
-import { makeRuntime } from "@open-for-atus/core/effect/runtime"
+import { TuiKeybind } from "@hostclube/tui/config/keybind"
+import { InstallationLocal, InstallationVersion } from "@hostclube/core/installation/version"
+import { makeRuntime } from "@hostclube/core/effect/runtime"
 import { Filesystem } from "@/util/filesystem"
 import { ConfigVariable } from "@/config/variable"
-import { Npm } from "@open-for-atus/core/npm"
+import { Npm } from "@hostclube/core/npm"
 import { FormatError, FormatUnknownError } from "@/cli/error"
-import { TuiConfig } from "@open-for-atus/tui/config"
+import { TuiConfig } from "@hostclube/tui/config"
 
 export const Info = TuiConfig.Info
 export type Info = TuiConfig.Info
@@ -42,7 +42,7 @@ export interface Interface {
   readonly waitForDependencies: () => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/TuiConfig") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/TuiConfig") {}
 
 function pluginScope(file: string, ctx: { directory: string }): ConfigPlugin.Scope {
   if (Filesystem.contains(ctx.directory, file)) return "local"
@@ -236,7 +236,7 @@ export const layer = Layer.effect(
           .install(dir, {
             add: [
               {
-                name: "@open-for-atus/plugin",
+                name: "@hostclube/plugin",
                 version: InstallationLocal ? undefined : InstallationVersion,
               },
             ],

@@ -1,7 +1,7 @@
 import { describe, expect, mock } from "bun:test"
 import { Effect } from "effect"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { CloudflareAIGatewayPlugin } from "@open-for-atus/core/plugin/provider/cloudflare-ai-gateway"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { CloudflareAIGatewayPlugin } from "@hostclube/core/plugin/provider/cloudflare-ai-gateway"
 import { it, model, withEnv } from "./provider-helper"
 
 const aiGatewayCalls: Record<string, unknown>[] = []

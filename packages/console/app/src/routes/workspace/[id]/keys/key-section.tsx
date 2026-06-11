@@ -1,11 +1,11 @@
 import { json, query, action, useParams, createAsync, useSubmission } from "@solidjs/router"
 import { createEffect, createSignal, For, Show } from "solid-js"
 import { IconCopy, IconCheck } from "~/component/icon"
-import { Key } from "@open-for-atus/console-core/key.js"
+import { Key } from "@hostclube/console-core/key.js"
 import { withActor } from "~/context/auth.withActor"
 import { createStore } from "solid-js/store"
 import styles from "./key-section.module.css"
-import { Actor } from "@open-for-atus/console-core/actor.js"
+import { Actor } from "@hostclube/console-core/actor.js"
 import { useI18n } from "~/context/i18n"
 import { formError, localizeError } from "~/lib/form-error"
 

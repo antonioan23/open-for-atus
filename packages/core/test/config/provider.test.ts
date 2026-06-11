@@ -1,11 +1,11 @@
 import { describe, expect } from "bun:test"
 import { Effect, Option, Schema } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { Config } from "@open-for-atus/core/config"
-import { ConfigProviderPlugin } from "@open-for-atus/core/config/plugin/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { Config } from "@hostclube/core/config"
+import { ConfigProviderPlugin } from "@hostclube/core/config/plugin/provider"
+import { ModelV2 } from "@hostclube/core/model"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { it } from "../plugin/provider-helper"
 
 function request(headers: Record<string, string>, variant?: string) {

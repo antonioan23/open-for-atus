@@ -1,4 +1,4 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import { Context, Effect, Layer } from "effect"
 
 import { InstanceState } from "@/effect/instance-state"
@@ -16,11 +16,11 @@ import type { Provider } from "@/provider/provider"
 import type { Agent } from "@/agent/agent"
 import { Permission } from "@/permission"
 import { Skill } from "@/skill"
-import { AbsolutePath } from "@open-for-atus/core/schema"
-import { Location } from "@open-for-atus/core/location"
-import { LocationServiceMap } from "@open-for-atus/core/location-layer"
-import { PluginBoot } from "@open-for-atus/core/plugin/boot"
-import { Reference } from "@open-for-atus/core/reference"
+import { AbsolutePath } from "@hostclube/core/schema"
+import { Location } from "@hostclube/core/location"
+import { LocationServiceMap } from "@hostclube/core/location-layer"
+import { PluginBoot } from "@hostclube/core/plugin/boot"
+import { Reference } from "@hostclube/core/reference"
 
 export function provider(model: Provider.Model) {
   if (model.api.id.includes("gpt-4") || model.api.id.includes("o1") || model.api.id.includes("o3"))
@@ -43,7 +43,7 @@ export interface Interface {
   readonly skills: (agent: Agent.Info) => Effect.Effect<string | undefined>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/SystemPrompt") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/SystemPrompt") {}
 
 export const layer = Layer.effect(
   Service,

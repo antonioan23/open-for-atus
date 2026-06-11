@@ -1,5 +1,5 @@
-import type { Event } from "@open-for-atus/sdk/v2"
-import type { TuiAttentionSoundName, TuiPlugin, TuiPluginApi } from "@open-for-atus/plugin/tui"
+import type { Event } from "@hostclube/sdk/v2"
+import type { TuiAttentionSoundName, TuiPlugin, TuiPluginApi } from "@hostclube/plugin/tui"
 import type { BuiltinTuiPlugin } from "../builtins"
 
 const id = "internal:notifications"

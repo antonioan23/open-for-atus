@@ -3,8 +3,8 @@ import { Effect, Layer } from "effect"
 import fs from "fs/promises"
 import path from "path"
 import { pathToFileURL } from "url"
-import { CrossSpawnSpawner } from "@open-for-atus/core/cross-spawn-spawner"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { CrossSpawnSpawner } from "@hostclube/core/cross-spawn-spawner"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { disposeAllInstances, provideInstance, testInstanceStoreLayer, tmpdirScoped } from "../fixture/fixture"
 import { testEffect } from "../lib/effect"
 
@@ -12,7 +12,7 @@ const { Plugin } = await import("../../src/plugin/index")
 const { PluginLoader } = await import("../../src/plugin/loader")
 const { readPackageThemes } = await import("../../src/plugin/shared")
 const { EventV2Bridge } = await import("../../src/event-v2-bridge")
-const { Npm } = await import("@open-for-atus/core/npm")
+const { Npm } = await import("@hostclube/core/npm")
 const { TestConfig } = await import("../fixture/config")
 const { RuntimeFlags } = await import("../../src/effect/runtime-flags")
 

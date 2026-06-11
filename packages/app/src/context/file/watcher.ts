@@ -1,4 +1,4 @@
-import type { FileNode } from "@open-for-atus/sdk/v2"
+import type { FileNode } from "@hostclube/sdk/v2"
 
 type WatcherEvent = {
   type: string

@@ -1,6 +1,6 @@
-import type { UpdaterState } from "@open-for-atus/app/updater"
+import type { UpdaterState } from "@hostclube/app/updater"
 
-export type { UpdaterState } from "@open-for-atus/app/updater"
+export type { UpdaterState } from "@hostclube/app/updater"
 
 export type UpdaterReadyRecord = { version: string }
 

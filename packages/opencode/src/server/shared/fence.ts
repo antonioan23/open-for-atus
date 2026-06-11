@@ -1,8 +1,8 @@
-import { Database } from "@open-for-atus/core/database/database"
+import { Database } from "@hostclube/core/database/database"
 import { inArray } from "drizzle-orm"
-import { EventSequenceTable } from "@open-for-atus/core/event/sql"
+import { EventSequenceTable } from "@hostclube/core/event/sql"
 import { Workspace } from "@/control-plane/workspace"
-import type { WorkspaceV2 } from "@open-for-atus/core/workspace"
+import type { WorkspaceV2 } from "@hostclube/core/workspace"
 import { Effect } from "effect"
 
 export const HEADER = "x-open-for-atus-sync"

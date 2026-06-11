@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package",
-  "name": "@open-for-atus/script",
+  "name": "@hostclube/script",
   "license": "MIT",
   "dependencies": {
     "semver": "^7.6.3"

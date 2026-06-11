@@ -1,4 +1,4 @@
-import { Npm } from "@open-for-atus/core/npm"
+import { Npm } from "@hostclube/core/npm"
 import { Effect, Layer } from "effect"
 
 export const noop = Layer.mock(Npm.Service)({

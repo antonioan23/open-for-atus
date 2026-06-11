@@ -1,5 +1,5 @@
-import { Location } from "@open-for-atus/core/location"
-import { Reference } from "@open-for-atus/core/reference"
+import { Location } from "@hostclube/core/location"
+import { Reference } from "@hostclube/core/reference"
 import { Schema } from "effect"
 import { HttpApiEndpoint, HttpApiGroup, OpenApi } from "effect/unstable/httpapi"
 import { LocationMiddleware, LocationQuery, locationQueryOpenApi } from "./location"

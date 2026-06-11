@@ -1,5 +1,5 @@
-import { getFilename } from "@open-for-atus/core/util/path"
-import { type AgentPartInput, type FilePartInput, type Part, type TextPartInput } from "@open-for-atus/sdk/v2/client"
+import { getFilename } from "@hostclube/core/util/path"
+import { type AgentPartInput, type FilePartInput, type Part, type TextPartInput } from "@hostclube/sdk/v2/client"
 import type { FileSelection } from "@/context/file"
 import { encodeFilePath } from "@/context/file/path"
 import type { AgentPart, FileAttachmentPart, ImageAttachmentPart, Prompt } from "@/context/prompt"

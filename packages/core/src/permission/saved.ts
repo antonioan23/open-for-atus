@@ -40,7 +40,7 @@ export interface Interface {
   readonly remove: (id: ID) => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/PermissionSaved") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/PermissionSaved") {}
 
 export const layer = Layer.effect(
   Service,

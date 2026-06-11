@@ -63,7 +63,7 @@ export interface Interface {
   readonly pull: (url: string) => Effect.Effect<AbsolutePath[]>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/SkillDiscovery") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/SkillDiscovery") {}
 
 export const layer = Layer.effect(
   Service,

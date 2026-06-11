@@ -1,7 +1,7 @@
-import type { Hooks, PluginInput } from "@open-for-atus/plugin"
+import type { Hooks, PluginInput } from "@hostclube/plugin"
 import { OAUTH_DUMMY_KEY } from "../auth"
 import { createServer } from "http"
-import { InstallationVersion } from "@open-for-atus/core/installation/version"
+import { InstallationVersion } from "@hostclube/core/installation/version"
 
 // Public Grok-CLI OAuth client. xAI's auth server rejects loopback OAuth from
 // non-allowlisted clients, so we reuse the Grok-CLI client_id that xAI ships

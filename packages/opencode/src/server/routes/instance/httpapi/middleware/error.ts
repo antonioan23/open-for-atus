@@ -1,5 +1,5 @@
-import { NamedError } from "@open-for-atus/core/util/error"
-import { ConfigErrorV1 } from "@open-for-atus/core/v1/config/error"
+import { NamedError } from "@hostclube/core/util/error"
+import { ConfigErrorV1 } from "@hostclube/core/v1/config/error"
 import { Cause, Effect } from "effect"
 import { HttpRouter, HttpServerError, HttpServerRespondable, HttpServerResponse } from "effect/unstable/http"
 

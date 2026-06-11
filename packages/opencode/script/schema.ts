@@ -1,8 +1,8 @@
 #!/usr/bin/env bun
 
 import { Config } from "@/config/config"
-import { ConfigV1 } from "@open-for-atus/core/v1/config/config"
-import { TuiConfig } from "@open-for-atus/tui/config"
+import { ConfigV1 } from "@hostclube/core/v1/config/config"
+import { TuiConfig } from "@hostclube/tui/config"
 import { Schema } from "effect"
 
 type JsonSchema = Record<string, unknown>

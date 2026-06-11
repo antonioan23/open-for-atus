@@ -1,7 +1,7 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { httpClient } from "@open-for-atus/core/effect/layer-node-platform"
-import type * as SDK from "@open-for-atus/sdk/v2"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { httpClient } from "@hostclube/core/effect/layer-node-platform"
+import type * as SDK from "@hostclube/sdk/v2"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { Effect, Exit, Layer, Option, Schema, Scope, Context, Stream } from "effect"
 import { FetchHttpClient, HttpClient, HttpClientRequest, HttpClientResponse } from "effect/unstable/http"
 import { Account } from "@/account/account"
@@ -12,13 +12,13 @@ import { Provider } from "@/provider/provider"
 import { Session } from "@/session/session"
 import { MessageV2 } from "@/session/message-v2"
 import type { SessionID } from "@/session/schema"
-import { Database } from "@open-for-atus/core/database/database"
+import { Database } from "@hostclube/core/database/database"
 import { eq } from "drizzle-orm"
 import { Config } from "@/config/config"
-import { SessionShareTable } from "@open-for-atus/core/share/sql"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { EventV2 } from "@open-for-atus/core/event"
+import { SessionShareTable } from "@hostclube/core/share/sql"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
+import { EventV2 } from "@hostclube/core/event"
 
 const disabled = process.env["ATUS_DISABLE_SHARE"] === "true" || process.env["ATUS_DISABLE_SHARE"] === "1"
 
@@ -78,7 +78,7 @@ export interface Interface {
   readonly remove: (sessionID: SessionID) => Effect.Effect<void, unknown>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/ShareNext") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/ShareNext") {}
 
 export const use = serviceUse(Service)
 

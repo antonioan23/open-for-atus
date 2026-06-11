@@ -1,4 +1,4 @@
-import type { TuiPluginApi } from "@open-for-atus/plugin/tui"
+import type { TuiPluginApi } from "@hostclube/plugin/tui"
 import { RGBA } from "@opentui/core"
 import { createTuiResolvedConfig } from "./tui-runtime"
 

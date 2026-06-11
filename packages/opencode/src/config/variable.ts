@@ -3,7 +3,7 @@ export * as ConfigVariable from "./variable"
 import path from "path"
 import os from "os"
 import { Filesystem } from "@/util/filesystem"
-import { InvalidError } from "@open-for-atus/core/v1/config/error"
+import { InvalidError } from "@hostclube/core/v1/config/error"
 
 type ParseSource =
   | {

@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test"
 import { Cause, Effect, Logger } from "effect"
-import { logFailure } from "@open-for-atus/core/session/logging"
-import { SessionSchema } from "@open-for-atus/core/session/schema"
+import { logFailure } from "@hostclube/core/session/logging"
+import { SessionSchema } from "@hostclube/core/session/schema"
 
 describe("Session logging", () => {
   for (const message of ["Failed to drain Session", "Failed to wake Session"] as const) {

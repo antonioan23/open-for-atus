@@ -1,4 +1,4 @@
-import type { UserMessage } from "@open-for-atus/sdk/v2"
+import type { UserMessage } from "@hostclube/sdk/v2"
 
 type Local = {
   session: {

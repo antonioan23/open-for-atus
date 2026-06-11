@@ -3,13 +3,13 @@ import {
   type SnapshotFileDiff,
   Message as MessageType,
   Part as PartType,
-} from "@open-for-atus/sdk/v2/client"
-import type { SessionStatus } from "@open-for-atus/sdk/v2"
+} from "@hostclube/sdk/v2/client"
+import type { SessionStatus } from "@hostclube/sdk/v2"
 import { useData } from "../context"
 import { useFileComponent } from "../context/file"
 
-import { Binary } from "@open-for-atus/core/util/binary"
-import { getDirectory, getFilename } from "@open-for-atus/core/util/path"
+import { Binary } from "@hostclube/core/util/binary"
+import { getDirectory, getFilename } from "@hostclube/core/util/path"
 import { createEffect, createMemo, createSignal, For, on, ParentProps, Show } from "solid-js"
 import { createStore } from "solid-js/store"
 import { Dynamic } from "solid-js/web"

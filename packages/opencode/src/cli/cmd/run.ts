@@ -1,4 +1,4 @@
-import type { PermissionV1 } from "@open-for-atus/core/v1/permission"
+import type { PermissionV1 } from "@hostclube/core/v1/permission"
 // CLI entry point for `open-for-atus run`.
 //
 // Handles three modes:
@@ -20,7 +20,7 @@ import { UI } from "../ui"
 import { effectCmd } from "../effect-cmd"
 import { EOL } from "os"
 import { Filesystem } from "@/util/filesystem"
-import { createOpencodeClient, type OpencodeClient, type ToolPart } from "@open-for-atus/sdk/v2"
+import { createOpencodeClient, type OpencodeClient, type ToolPart } from "@hostclube/sdk/v2"
 import { FormatError, FormatUnknownError } from "../error"
 import { INTERACTIVE_INPUT_ERROR, resolveInteractiveStdin } from "./run/runtime.stdin"
 

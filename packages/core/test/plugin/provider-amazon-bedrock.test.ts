@@ -1,9 +1,9 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { AmazonBedrockPlugin } from "@open-for-atus/core/plugin/provider/amazon-bedrock"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { AmazonBedrockPlugin } from "@hostclube/core/plugin/provider/amazon-bedrock"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { fakeSelectorSdk, it, model, provider, withEnv } from "./provider-helper"
 
 function bedrockBaseURL(sdk: unknown, modelID = "anthropic.claude-sonnet-4-5") {

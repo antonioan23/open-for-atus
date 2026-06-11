@@ -1,5 +1,5 @@
-import { and, Database, inArray } from "@open-for-atus/console-core/drizzle/index.js"
-import { ModelTpsRateLimitTable } from "@open-for-atus/console-core/schema/ip.sql.js"
+import { and, Database, inArray } from "@hostclube/console-core/drizzle/index.js"
+import { ModelTpsRateLimitTable } from "@hostclube/console-core/schema/ip.sql.js"
 
 type Result = Record<string, { interval: number; qualify: number; unqualify: number }[]>
 

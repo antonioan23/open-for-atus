@@ -1,20 +1,20 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
 import path from "path"
 import { pathToFileURL } from "url"
 import { Effect, Layer, Context, Schema } from "effect"
-import { NamedError } from "@open-for-atus/core/util/error"
+import { NamedError } from "@hostclube/core/util/error"
 import type { Agent } from "@/agent/agent"
 import { EventV2Bridge } from "@/event-v2-bridge"
 import { InstanceState } from "@/effect/instance-state"
-import { Global } from "@open-for-atus/core/global"
-import { SkillPlugin } from "@open-for-atus/core/plugin/skill"
+import { Global } from "@hostclube/core/global"
+import { SkillPlugin } from "@hostclube/core/plugin/skill"
 import { Permission } from "@/permission"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { Config } from "@/config/config"
-import { FrontmatterError } from "@open-for-atus/core/v1/config/error"
+import { FrontmatterError } from "@hostclube/core/v1/config/error"
 import { ConfigMarkdown } from "@/config/markdown"
 import { RuntimeFlags } from "@/effect/runtime-flags"
-import { Glob } from "@open-for-atus/core/util/glob"
+import { Glob } from "@hostclube/core/util/glob"
 import { Discovery } from "./discovery"
 import { isRecord } from "@/util/record"
 
@@ -245,7 +245,7 @@ const loadSkills = Effect.fnUntraced(function* (
   yield* Effect.logInfo("init", { count: Object.keys(state.skills).length })
 })
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Skill") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Skill") {}
 
 export const layer = Layer.effect(
   Service,

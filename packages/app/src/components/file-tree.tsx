@@ -1,8 +1,8 @@
 import { useFile } from "@/context/file"
 import { encodeFilePath } from "@/context/file/path"
-import { Collapsible } from "@open-for-atus/ui/collapsible"
-import { FileIcon } from "@open-for-atus/ui/file-icon"
-import { Icon } from "@open-for-atus/ui/icon"
+import { Collapsible } from "@hostclube/ui/collapsible"
+import { FileIcon } from "@hostclube/ui/file-icon"
+import { Icon } from "@hostclube/ui/icon"
 import {
   createEffect,
   createMemo,
@@ -17,7 +17,7 @@ import {
   type ParentProps,
 } from "solid-js"
 import { Dynamic } from "solid-js/web"
-import type { FileNode } from "@open-for-atus/sdk/v2"
+import type { FileNode } from "@hostclube/sdk/v2"
 
 const MAX_DEPTH = 128
 

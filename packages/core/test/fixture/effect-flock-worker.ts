@@ -1,9 +1,9 @@
 import fs from "fs/promises"
 import os from "os"
 import { Effect, Layer } from "effect"
-import { FSUtil } from "@open-for-atus/core/fs-util"
-import { EffectFlock } from "@open-for-atus/core/util/effect-flock"
-import { Global } from "@open-for-atus/core/global"
+import { FSUtil } from "@hostclube/core/fs-util"
+import { EffectFlock } from "@hostclube/core/util/effect-flock"
+import { Global } from "@hostclube/core/global"
 
 type Msg = {
   key: string

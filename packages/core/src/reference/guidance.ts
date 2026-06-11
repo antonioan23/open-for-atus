@@ -29,7 +29,7 @@ export interface Interface {
   readonly load: () => Effect.Effect<SystemContext.SystemContext>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/v2/ReferenceGuidance") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/v2/ReferenceGuidance") {}
 
 export const layer = Layer.effect(
   Service,

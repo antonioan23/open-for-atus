@@ -1,29 +1,29 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { httpClient } from "@open-for-atus/core/effect/layer-node-platform"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { httpClient } from "@hostclube/core/effect/layer-node-platform"
 import { Context, Effect, FiberMap, Iterable, Layer, Schema, Stream } from "effect"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import { FetchHttpClient, HttpBody, HttpClient, HttpClientError, HttpClientRequest } from "effect/unstable/http"
-import { Database } from "@open-for-atus/core/database/database"
+import { Database } from "@hostclube/core/database/database"
 import { asc } from "drizzle-orm"
 import { eq } from "drizzle-orm"
 import { inArray } from "drizzle-orm"
 import { Project } from "@/project/project"
 import { GlobalBus } from "@/bus/global"
 import { Auth } from "@/auth"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { EventSequenceTable, EventTable } from "@open-for-atus/core/event/sql"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { EventSequenceTable, EventTable } from "@hostclube/core/event/sql"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { RuntimeFlags } from "@/effect/runtime-flags"
-import { ProjectV2 } from "@open-for-atus/core/project"
-import { Slug } from "@open-for-atus/core/util/slug"
-import { WorkspaceTable } from "@open-for-atus/core/control-plane/workspace.sql"
+import { ProjectV2 } from "@hostclube/core/project"
+import { Slug } from "@hostclube/core/util/slug"
+import { WorkspaceTable } from "@hostclube/core/control-plane/workspace.sql"
 import { getAdapter, registeredAdapters } from "./adapters"
 import { type Target, type WorkspaceInfo, WorkspaceInfo as WorkspaceInfoSchema } from "./types"
-import { WorkspaceV2 } from "@open-for-atus/core/workspace"
+import { WorkspaceV2 } from "@hostclube/core/workspace"
 import { Session } from "@/session/session"
 import { SessionPrompt } from "@/session/prompt"
-import { SessionTable } from "@open-for-atus/core/session/sql"
+import { SessionTable } from "@hostclube/core/session/sql"
 import { SessionID } from "@/session/schema"
 import { NotFoundError } from "@/storage/storage"
 import { errorData } from "@/util/error"
@@ -162,7 +162,7 @@ export interface Interface {
   readonly startWorkspaceSyncing: (projectID: ProjectV2.ID) => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Workspace") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Workspace") {}
 
 export const use = serviceUse(Service)
 

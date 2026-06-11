@@ -1,9 +1,9 @@
 import { describe, expect, mock } from "bun:test"
 import { Effect, Layer } from "effect"
-import { AISDK } from "@open-for-atus/core/aisdk"
-import { EventV2 } from "@open-for-atus/core/event"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { DeepInfraPlugin } from "@open-for-atus/core/plugin/provider/deepinfra"
+import { AISDK } from "@hostclube/core/aisdk"
+import { EventV2 } from "@hostclube/core/event"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { DeepInfraPlugin } from "@hostclube/core/plugin/provider/deepinfra"
 import { testEffect } from "../lib/effect"
 import { it, model } from "./provider-helper"
 

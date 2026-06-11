@@ -1,5 +1,5 @@
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { Location } from "@open-for-atus/core/location"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { Location } from "@hostclube/core/location"
 import { Schema } from "effect"
 import { HttpApiEndpoint, HttpApiGroup, OpenApi } from "effect/unstable/httpapi"
 import { ProviderNotFoundError, ServiceUnavailableError } from "../errors"

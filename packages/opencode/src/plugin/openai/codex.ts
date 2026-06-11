@@ -1,5 +1,5 @@
-import type { Hooks, PluginInput } from "@open-for-atus/plugin"
-import { InstallationVersion } from "@open-for-atus/core/installation/version"
+import type { Hooks, PluginInput } from "@hostclube/plugin"
+import { InstallationVersion } from "@hostclube/core/installation/version"
 import { OAUTH_DUMMY_KEY } from "../../auth"
 import os from "os"
 import { setTimeout as sleep } from "node:timers/promises"

@@ -10,7 +10,7 @@ export class InstanceContextMiddleware extends HttpApiMiddleware.Service<
   {
     requires: WorkspaceRouteContext
   }
->()("@open-for-atus/ExperimentalHttpApiInstanceContext") {}
+>()("@hostclube/ExperimentalHttpApiInstanceContext") {}
 
 function decode(input: string): string {
   try {

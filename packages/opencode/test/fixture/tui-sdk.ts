@@ -1,5 +1,5 @@
-import type { GlobalEvent } from "@open-for-atus/sdk/v2"
-import type { EventSource } from "@open-for-atus/tui/context/sdk"
+import type { GlobalEvent } from "@hostclube/sdk/v2"
+import type { EventSource } from "@hostclube/tui/context/sdk"
 
 export const worktree = "/tmp/opencode"
 export const directory = `${worktree}/packages/opencode`

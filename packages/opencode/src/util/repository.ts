@@ -1,7 +1,7 @@
 import path from "path"
 import { fileURLToPath } from "url"
 import { Schema } from "effect"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 
 type BaseReference = {
   host: string

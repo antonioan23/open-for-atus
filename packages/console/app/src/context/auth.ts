@@ -1,8 +1,8 @@
 import { getRequestEvent } from "solid-js/web"
-import { and, Database, eq, inArray, isNull, sql } from "@open-for-atus/console-core/drizzle/index.js"
-import { UserTable } from "@open-for-atus/console-core/schema/user.sql.js"
+import { and, Database, eq, inArray, isNull, sql } from "@hostclube/console-core/drizzle/index.js"
+import { UserTable } from "@hostclube/console-core/schema/user.sql.js"
 import { redirect } from "@solidjs/router"
-import { Actor } from "@open-for-atus/console-core/actor.js"
+import { Actor } from "@hostclube/console-core/actor.js"
 
 import { createClient } from "@openauthjs/openauth/client"
 
@@ -12,7 +12,7 @@ export const AuthClient = createClient({
 })
 
 import { useSession } from "@solidjs/start/http"
-import { Resource } from "@open-for-atus/console-resource"
+import { Resource } from "@hostclube/console-resource"
 
 export interface AuthSession {
   account?: Record<

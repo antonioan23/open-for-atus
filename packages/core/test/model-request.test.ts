@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import { ModelRequest } from "@open-for-atus/core/model-request"
+import { ModelRequest } from "@hostclube/core/model-request"
 
 describe("ModelRequest", () => {
   test("partitions AI SDK model and models.dev mode options", () => {

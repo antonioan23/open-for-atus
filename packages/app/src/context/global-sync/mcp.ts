@@ -1,4 +1,4 @@
-import type { McpStatus } from "@open-for-atus/sdk/v2/client"
+import type { McpStatus } from "@hostclube/sdk/v2/client"
 
 export async function toggleMcp(input: {
   status: McpStatus["status"]

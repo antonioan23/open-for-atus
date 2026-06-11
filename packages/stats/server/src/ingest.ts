@@ -24,7 +24,7 @@ export declare namespace Ingest {
   }
 }
 
-export class Ingest extends Context.Service<Ingest, Ingest.Service>()("@open-for-atus/stats/Ingest") {
+export class Ingest extends Context.Service<Ingest, Ingest.Service>()("@hostclube/stats/Ingest") {
   static readonly layer: Layer.Layer<Ingest> = Layer.effect(
     Ingest,
     Effect.sync(() => {

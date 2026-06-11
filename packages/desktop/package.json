@@ -1,5 +1,5 @@
 {
-  "name": "@open-for-atus/desktop",
+  "name": "@hostclube/desktop",
   "private": true,
   "version": "1.17.3",
   "type": "module",
@@ -36,8 +36,8 @@
   "devDependencies": {
     "@actions/artifact": "4.0.0",
     "@lydell/node-pty": "catalog:",
-    "@open-for-atus/app": "workspace:*",
-    "@open-for-atus/ui": "workspace:*",
+    "@hostclube/app": "workspace:*",
+    "@hostclube/ui": "workspace:*",
     "@sentry/solid": "catalog:",
     "@sentry/vite-plugin": "catalog:",
     "@solid-primitives/i18n": "2.2.1",

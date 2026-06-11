@@ -1,5 +1,5 @@
-import { NonNegativeInt } from "@open-for-atus/core/schema"
-import { EventV2 } from "@open-for-atus/core/event"
+import { NonNegativeInt } from "@hostclube/core/schema"
+import { EventV2 } from "@hostclube/core/event"
 import { SessionID } from "@/session/schema"
 import { Schema } from "effect"
 import { HttpApi, HttpApiEndpoint, HttpApiError, HttpApiGroup, OpenApi } from "effect/unstable/httpapi"

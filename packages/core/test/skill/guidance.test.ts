@@ -1,12 +1,12 @@
 import path from "path"
 import { describe, expect } from "bun:test"
 import { Effect, Layer } from "effect"
-import { AgentV2 } from "@open-for-atus/core/agent"
-import { PluginBoot } from "@open-for-atus/core/plugin/boot"
-import { AbsolutePath } from "@open-for-atus/core/schema"
-import { SkillV2 } from "@open-for-atus/core/skill"
-import { SystemContext } from "@open-for-atus/core/system-context"
-import { SkillGuidance } from "@open-for-atus/core/skill/guidance"
+import { AgentV2 } from "@hostclube/core/agent"
+import { PluginBoot } from "@hostclube/core/plugin/boot"
+import { AbsolutePath } from "@hostclube/core/schema"
+import { SkillV2 } from "@hostclube/core/skill"
+import { SystemContext } from "@hostclube/core/system-context"
+import { SkillGuidance } from "@hostclube/core/skill/guidance"
 import { it } from "../lib/effect"
 
 const build = AgentV2.ID.make("build")

@@ -1,10 +1,10 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { GithubCopilotPlugin } from "@open-for-atus/core/plugin/provider/github-copilot"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { ModelV2 } from "@hostclube/core/model"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { GithubCopilotPlugin } from "@hostclube/core/plugin/provider/github-copilot"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { fakeSelectorSdk, it, model } from "./provider-helper"
 
 describe("GithubCopilotPlugin", () => {

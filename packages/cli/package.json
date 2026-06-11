@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@open-for-atus/cli",
+  "name": "@hostclube/cli",
   "version": "1.17.3",
   "type": "module",
   "license": "MIT",
@@ -17,10 +17,10 @@
   },
   "dependencies": {
     "@effect/platform-node": "catalog:",
-    "@open-for-atus/core": "workspace:*",
-    "@open-for-atus/sdk": "workspace:*",
-    "@open-for-atus/server": "workspace:*",
-    "@open-for-atus/tui": "workspace:*",
+    "@hostclube/core": "workspace:*",
+    "@hostclube/sdk": "workspace:*",
+    "@hostclube/server": "workspace:*",
+    "@hostclube/tui": "workspace:*",
     "@opentui/core": "catalog:",
     "@opentui/solid": "catalog:",
     "@parcel/watcher": "2.5.1",
@@ -28,7 +28,7 @@
     "solid-js": "catalog:"
   },
   "devDependencies": {
-    "@open-for-atus/script": "workspace:*",
+    "@hostclube/script": "workspace:*",
     "@tsconfig/bun": "catalog:",
     "@types/bun": "catalog:",
     "@typescript/native-preview": "catalog:"

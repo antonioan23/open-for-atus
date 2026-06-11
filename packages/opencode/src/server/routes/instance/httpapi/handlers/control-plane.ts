@@ -1,5 +1,5 @@
-import { MoveSession } from "@open-for-atus/core/control-plane/move-session"
-import { SessionV2 } from "@open-for-atus/core/session"
+import { MoveSession } from "@hostclube/core/control-plane/move-session"
+import { SessionV2 } from "@hostclube/core/session"
 import { Effect } from "effect"
 import { HttpApiBuilder } from "effect/unstable/httpapi"
 import { RootHttpApi } from "../api"

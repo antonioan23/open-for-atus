@@ -1,8 +1,8 @@
 import { For, Show } from "solid-js"
-import type { PermissionRequest } from "@open-for-atus/sdk/v2"
-import { Button } from "@open-for-atus/ui/button"
-import { DockPrompt } from "@open-for-atus/ui/dock-prompt"
-import { Icon } from "@open-for-atus/ui/icon"
+import type { PermissionRequest } from "@hostclube/sdk/v2"
+import { Button } from "@hostclube/ui/button"
+import { DockPrompt } from "@hostclube/ui/dock-prompt"
+import { Icon } from "@hostclube/ui/icon"
 import { useLanguage } from "@/context/language"
 
 export function SessionPermissionDock(props: {

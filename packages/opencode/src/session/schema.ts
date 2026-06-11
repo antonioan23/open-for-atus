@@ -1,8 +1,8 @@
 import { Schema } from "effect"
 
 import { Identifier } from "@/id/id"
-import { SessionV2 } from "@open-for-atus/core/session"
-import { withStatics } from "@open-for-atus/core/schema"
+import { SessionV2 } from "@hostclube/core/session"
+import { withStatics } from "@hostclube/core/schema"
 
 export const SessionID = SessionV2.ID
 export type SessionID = Schema.Schema.Type<typeof SessionID>

@@ -106,7 +106,7 @@ export interface Interface {
   readonly refresh: (input: RefreshInput) => Effect.Effect<void, Error>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/ProjectCopy") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/ProjectCopy") {}
 
 export const layer = Layer.effect(
   Service,

@@ -1,31 +1,31 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { httpClient } from "@open-for-atus/core/effect/layer-node-platform"
-import { serviceUse } from "@open-for-atus/core/effect/service-use"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { httpClient } from "@hostclube/core/effect/layer-node-platform"
+import { serviceUse } from "@hostclube/core/effect/service-use"
 import path from "path"
 import { pathToFileURL } from "url"
 import os from "os"
 import { mergeDeep } from "remeda"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 import fsNode from "fs/promises"
-import { Flag } from "@open-for-atus/core/flag/flag"
+import { Flag } from "@hostclube/core/flag/flag"
 import { Auth } from "../auth"
 import { Env } from "../env"
 import { applyEdits, modify } from "jsonc-parser"
-import { InstallationLocal, InstallationVersion } from "@open-for-atus/core/installation/version"
+import { InstallationLocal, InstallationVersion } from "@hostclube/core/installation/version"
 import { existsSync } from "fs"
 import { Account } from "@/account/account"
 import { isRecord } from "@/util/record"
-import type { ConsoleState } from "@open-for-atus/core/v1/config/console-state"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import type { ConsoleState } from "@hostclube/core/v1/config/console-state"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { InstanceState } from "@/effect/instance-state"
 import { Context, Duration, Effect, Exit, Fiber, Layer, Option, Schema } from "effect"
 import { FetchHttpClient, HttpClient, HttpClientRequest } from "effect/unstable/http"
-import { EffectFlock } from "@open-for-atus/core/util/effect-flock"
+import { EffectFlock } from "@hostclube/core/util/effect-flock"
 import { containsPath, type InstanceContext } from "../project/instance-context"
-import { ConfigV1 } from "@open-for-atus/core/v1/config/config"
-import { RemoteAuthError } from "@open-for-atus/core/v1/config/error"
-import { ConfigPermissionV1 } from "@open-for-atus/core/v1/config/permission"
-import { ConfigPluginV1 } from "@open-for-atus/core/v1/config/plugin"
+import { ConfigV1 } from "@hostclube/core/v1/config/config"
+import { RemoteAuthError } from "@hostclube/core/v1/config/error"
+import { ConfigPermissionV1 } from "@hostclube/core/v1/config/permission"
+import { ConfigPluginV1 } from "@hostclube/core/v1/config/plugin"
 import { ConfigAgent } from "./agent"
 import { ConfigCommand } from "./command"
 import { ConfigManaged } from "./managed"
@@ -33,7 +33,7 @@ import { ConfigParse } from "./parse"
 import { ConfigPaths } from "./paths"
 import { ConfigPlugin } from "./plugin"
 import { ConfigVariable } from "./variable"
-import { Npm } from "@open-for-atus/core/npm"
+import { Npm } from "@hostclube/core/npm"
 import { withTransientReadRetry } from "@/util/effect-http-client"
 
 // Custom merge function that concatenates array fields instead of replacing them
@@ -132,7 +132,7 @@ export interface Interface {
   readonly waitForDependencies: () => Effect.Effect<void>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Config") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Config") {}
 
 export const use = serviceUse(Service)
 
@@ -438,7 +438,7 @@ export const layer = Layer.effect(
             .install(dir, {
               add: [
                 {
-                  name: "@open-for-atus/plugin",
+                  name: "@hostclube/plugin",
                   version: InstallationLocal ? undefined : InstallationVersion,
                 },
               ],

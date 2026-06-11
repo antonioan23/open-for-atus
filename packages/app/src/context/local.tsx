@@ -1,5 +1,5 @@
-import { createSimpleContext } from "@open-for-atus/ui/context"
-import { base64Encode } from "@open-for-atus/core/util/encode"
+import { createSimpleContext } from "@hostclube/ui/context"
+import { base64Encode } from "@hostclube/core/util/encode"
 import { useParams } from "@solidjs/router"
 import { batch, createEffect, createMemo } from "solid-js"
 import { createStore } from "solid-js/store"

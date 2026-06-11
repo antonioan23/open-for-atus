@@ -1,12 +1,12 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { ConfigPermissionV1 } from "@open-for-atus/core/v1/config/permission"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { ConfigPermissionV1 } from "@hostclube/core/v1/config/permission"
 import { InstanceState } from "@/effect/instance-state"
-import { Wildcard } from "@open-for-atus/core/util/wildcard"
+import { Wildcard } from "@hostclube/core/util/wildcard"
 import { Deferred, Effect, Layer, Context } from "effect"
 import os from "os"
-import { PermissionV1 } from "@open-for-atus/core/v1/permission"
+import { PermissionV1 } from "@hostclube/core/v1/permission"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 
 export const Event = {
   Asked: EventV2.define({ type: "permission.asked", schema: PermissionV1.Request.fields }),
@@ -48,7 +48,7 @@ export function evaluate(permission: string, pattern: string, ...rulesets: Permi
   )
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Permission") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Permission") {}
 
 export const layer = Layer.effect(
   Service,

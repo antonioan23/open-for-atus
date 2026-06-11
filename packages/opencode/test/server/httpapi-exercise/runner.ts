@@ -1,6 +1,6 @@
-import { Flag } from "@open-for-atus/core/flag/flag"
-import { ConfigV1 } from "@open-for-atus/core/v1/config/config"
-import { SessionV1 } from "@open-for-atus/core/v1/session"
+import { Flag } from "@hostclube/core/flag/flag"
+import { ConfigV1 } from "@hostclube/core/v1/config/config"
+import { SessionV1 } from "@hostclube/core/v1/session"
 import { Cause, Duration, Effect, Layer, Scope } from "effect"
 import { TestLLMServer } from "../../lib/llm-server"
 import type { Config } from "../../../src/config/config"
@@ -11,8 +11,8 @@ import { call, callAuthProbe, disposeApps } from "./backend"
 import { original } from "./environment"
 import { runtime } from "./runtime"
 import type { ActiveScenario, Options, ProjectOptions, Result, Scenario, ScenarioContext, SeededContext } from "./types"
-import { ProviderV2 } from "@open-for-atus/core/provider"
-import { ModelV2 } from "@open-for-atus/core/model"
+import { ProviderV2 } from "@hostclube/core/provider"
+import { ModelV2 } from "@hostclube/core/model"
 
 export function runScenario(options: Options) {
   return (scenario: Scenario) => {

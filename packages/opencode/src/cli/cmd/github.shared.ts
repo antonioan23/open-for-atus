@@ -1,4 +1,4 @@
-import type { SessionV1 } from "@open-for-atus/core/v1/session"
+import type { SessionV1 } from "@hostclube/core/v1/session"
 
 export { parseGitHubRemote } from "@/util/repository"
 

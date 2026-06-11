@@ -1,4 +1,4 @@
-import { createOpencodeClient, createOpencodeServer } from "@open-for-atus/sdk"
+import { createOpencodeClient, createOpencodeServer } from "@hostclube/sdk"
 import { pathToFileURL } from "bun"
 
 const server = await createOpencodeServer()

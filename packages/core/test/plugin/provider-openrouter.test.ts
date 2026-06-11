@@ -1,11 +1,11 @@
 import { describe, expect } from "bun:test"
 import { Effect } from "effect"
-import { Catalog } from "@open-for-atus/core/catalog"
-import { ModelV2 } from "@open-for-atus/core/model"
-import { PluginV2 } from "@open-for-atus/core/plugin"
-import { ProviderPlugins } from "@open-for-atus/core/plugin/provider"
-import { OpenRouterPlugin } from "@open-for-atus/core/plugin/provider/openrouter"
-import { ProviderV2 } from "@open-for-atus/core/provider"
+import { Catalog } from "@hostclube/core/catalog"
+import { ModelV2 } from "@hostclube/core/model"
+import { PluginV2 } from "@hostclube/core/plugin"
+import { ProviderPlugins } from "@hostclube/core/plugin/provider"
+import { OpenRouterPlugin } from "@hostclube/core/plugin/provider/openrouter"
+import { ProviderV2 } from "@hostclube/core/provider"
 import { expectPluginRegistered, it, model, provider } from "./provider-helper"
 
 describe("OpenRouterPlugin", () => {

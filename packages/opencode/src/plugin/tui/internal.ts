@@ -1,4 +1,4 @@
-import { createBuiltinPlugins, type BuiltinTuiPlugin } from "@open-for-atus/tui/builtins"
+import { createBuiltinPlugins, type BuiltinTuiPlugin } from "@hostclube/tui/builtins"
 import type { RuntimeFlags } from "@/effect/runtime-flags"
 
 export type InternalTuiPlugin = BuiltinTuiPlugin

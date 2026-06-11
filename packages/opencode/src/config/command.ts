@@ -2,10 +2,10 @@ export * as ConfigCommand from "./command"
 
 import path from "path"
 import { Cause, Exit, Schema } from "effect"
-import { Glob } from "@open-for-atus/core/util/glob"
-import { ConfigCommandV1 } from "@open-for-atus/core/v1/config/command"
+import { Glob } from "@hostclube/core/util/glob"
+import { ConfigCommandV1 } from "@hostclube/core/v1/config/command"
 import { configEntryNameFromPath } from "./entry-name"
-import { InvalidError } from "@open-for-atus/core/v1/config/error"
+import { InvalidError } from "@hostclube/core/v1/config/error"
 import * as ConfigMarkdown from "./markdown"
 
 const decodeInfo = Schema.decodeUnknownExit(ConfigCommandV1.Info)

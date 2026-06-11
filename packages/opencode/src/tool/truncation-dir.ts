@@ -1,4 +1,4 @@
 import path from "path"
-import { Global } from "@open-for-atus/core/global"
+import { Global } from "@hostclube/core/global"
 
 export const TRUNCATION_DIR = path.join(Global.Path.data, "tool-output")

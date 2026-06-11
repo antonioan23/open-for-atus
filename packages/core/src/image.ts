@@ -41,7 +41,7 @@ export interface Interface {
   >
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/Image") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/Image") {}
 
 export const layer = Layer.effect(
   Service,

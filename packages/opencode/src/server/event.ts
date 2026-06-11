@@ -1,4 +1,4 @@
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import { Schema } from "effect"
 
 export const Event = {

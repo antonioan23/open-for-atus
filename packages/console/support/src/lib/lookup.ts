@@ -1,8 +1,8 @@
 "use server"
 
-import { Database, and, eq, isNull, sql } from "@open-for-atus/console-core/drizzle/index.js"
-import { AuthTable } from "@open-for-atus/console-core/schema/auth.sql.js"
-import { UserTable } from "@open-for-atus/console-core/schema/user.sql.js"
+import { Database, and, eq, isNull, sql } from "@hostclube/console-core/drizzle/index.js"
+import { AuthTable } from "@hostclube/console-core/schema/auth.sql.js"
+import { UserTable } from "@hostclube/console-core/schema/user.sql.js"
 import {
   BillingTable,
   PaymentTable,
@@ -10,15 +10,15 @@ import {
   BlackPlans,
   UsageTable,
   LiteTable,
-} from "@open-for-atus/console-core/schema/billing.sql.js"
-import { WorkspaceTable } from "@open-for-atus/console-core/schema/workspace.sql.js"
-import { KeyTable } from "@open-for-atus/console-core/schema/key.sql.js"
-import { ModelTable } from "@open-for-atus/console-core/schema/model.sql.js"
-import { BlackData } from "@open-for-atus/console-core/black.js"
-import { LiteData } from "@open-for-atus/console-core/lite.js"
-import { Subscription } from "@open-for-atus/console-core/subscription.js"
-import { centsToMicroCents } from "@open-for-atus/console-core/util/price.js"
-import { getWeekBounds } from "@open-for-atus/console-core/util/date.js"
+} from "@hostclube/console-core/schema/billing.sql.js"
+import { WorkspaceTable } from "@hostclube/console-core/schema/workspace.sql.js"
+import { KeyTable } from "@hostclube/console-core/schema/key.sql.js"
+import { ModelTable } from "@hostclube/console-core/schema/model.sql.js"
+import { BlackData } from "@hostclube/console-core/black.js"
+import { LiteData } from "@hostclube/console-core/lite.js"
+import { Subscription } from "@hostclube/console-core/subscription.js"
+import { centsToMicroCents } from "@hostclube/console-core/util/price.js"
+import { getWeekBounds } from "@hostclube/console-core/util/date.js"
 
 export type LookupResult = {
   identifier: string

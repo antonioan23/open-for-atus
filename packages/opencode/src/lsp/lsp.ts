@@ -1,7 +1,7 @@
-import { LayerNode } from "@open-for-atus/core/effect/layer-node"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { LayerNode } from "@hostclube/core/effect/layer-node"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { EventV2Bridge } from "@/event-v2-bridge"
-import { EventV2 } from "@open-for-atus/core/event"
+import { EventV2 } from "@hostclube/core/event"
 import * as LSPClient from "./client"
 import path from "path"
 import { pathToFileURL, fileURLToPath } from "url"
@@ -12,7 +12,7 @@ import { spawn as lspspawn } from "./launch"
 import { Effect, Layer, Context, Schema } from "effect"
 import { InstanceState } from "@/effect/instance-state"
 import { containsPath } from "@/project/instance-context"
-import { NonNegativeInt } from "@open-for-atus/core/schema"
+import { NonNegativeInt } from "@hostclube/core/schema"
 import { RuntimeFlags } from "@/effect/runtime-flags"
 
 export const Event = {
@@ -135,7 +135,7 @@ export interface Interface {
   readonly outgoingCalls: (input: LocInput) => Effect.Effect<any[]>
 }
 
-export class Service extends Context.Service<Service, Interface>()("@open-for-atus/LSP") {}
+export class Service extends Context.Service<Service, Interface>()("@hostclube/LSP") {}
 
 export const layer = Layer.effect(
   Service,

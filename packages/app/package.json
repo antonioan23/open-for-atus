@@ -1,5 +1,5 @@
 {
-  "name": "@open-for-atus/app",
+  "name": "@hostclube/app",
   "version": "1.17.3",
   "description": "",
   "type": "module",
@@ -43,9 +43,9 @@
   },
   "dependencies": {
     "@kobalte/core": "catalog:",
-    "@open-for-atus/core": "workspace:*",
-    "@open-for-atus/sdk": "workspace:*",
-    "@open-for-atus/ui": "workspace:*",
+    "@hostclube/core": "workspace:*",
+    "@hostclube/sdk": "workspace:*",
+    "@hostclube/ui": "workspace:*",
     "@sentry/solid": "catalog:",
     "@shikijs/transformers": "3.9.2",
     "@solid-primitives/active-element": "2.1.3",

@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test"
-import { Ignore } from "@open-for-atus/core/filesystem/ignore"
+import { Ignore } from "@hostclube/core/filesystem/ignore"
 
 test("match nested and non-nested", () => {
   expect(Ignore.match("node_modules/index.js")).toBe(true)

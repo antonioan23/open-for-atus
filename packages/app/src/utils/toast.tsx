@@ -1,6 +1,6 @@
-import { Icon, type IconProps } from "@open-for-atus/ui/icon"
-import { Toast, showToast as showLegacyToast, type ToastOptions, type ToastVariant } from "@open-for-atus/ui/toast"
-import { ToastV2, showToastV2 } from "@open-for-atus/ui/v2/toast-v2"
+import { Icon, type IconProps } from "@hostclube/ui/icon"
+import { Toast, showToast as showLegacyToast, type ToastOptions, type ToastVariant } from "@hostclube/ui/toast"
+import { ToastV2, showToastV2 } from "@hostclube/ui/v2/toast-v2"
 
 let v2 = false
 

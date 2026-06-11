@@ -4,8 +4,8 @@ import { realpathSync } from "fs"
 import { dirname, isAbsolute, join, resolve as pathResolve, win32 } from "path"
 import { Readable } from "stream"
 import { pipeline } from "stream/promises"
-import { Glob } from "@open-for-atus/core/util/glob"
-import { FSUtil } from "@open-for-atus/core/fs-util"
+import { Glob } from "@hostclube/core/util/glob"
+import { FSUtil } from "@hostclube/core/fs-util"
 import { fileURLToPath } from "url"
 
 // Fast sync version for metadata checks

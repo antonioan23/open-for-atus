@@ -1,5 +1,5 @@
-import { SkillV2 } from "@open-for-atus/core/skill"
-import { Location } from "@open-for-atus/core/location"
+import { SkillV2 } from "@hostclube/core/skill"
+import { Location } from "@hostclube/core/location"
 import { Schema } from "effect"
 import { HttpApiEndpoint, HttpApiGroup, OpenApi } from "effect/unstable/httpapi"
 import { LocationQuery, locationQueryOpenApi, LocationMiddleware } from "./location"

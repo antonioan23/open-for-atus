@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, mock, spyOn, test } from "bun:test"
-import { OpencodeClient, type Provider } from "@open-for-atus/sdk/v2"
-import type { Resolved } from "@open-for-atus/tui/config"
+import { OpencodeClient, type Provider } from "@hostclube/sdk/v2"
+import type { Resolved } from "@hostclube/tui/config"
 import { TuiConfig } from "@/config/tui"
 import { resolveDiffStyle, resolveModelInfo, resolveRunTuiConfig } from "@/cli/cmd/run/runtime.boot"
 import { createTuiResolvedConfig } from "../../fixture/tui-runtime"
